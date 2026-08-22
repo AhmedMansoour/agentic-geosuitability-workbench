@@ -101,7 +101,57 @@ async function loadMerced(){try{state.mode='merced';const d=await api('/api/demo
 function renderResults(){const d=state.merced;if(d){$('metrics').innerHTML=d.published_metrics.map(m=>`<div class="metric-card"><div class="m-label">${esc(m.Metric)}</div><div class="m-val">${esc(m.Value)}</div></div>`).join('');if(!$('publicationFigure').src)$('publicationFigure').src=d.publication_figure}const r=state.executionRun;if(r&&r.profile==='generic_bound'){const cards=[['Analysis cells',r.metrics?.analysis_cell_count],['Eligible cells',r.metrics?.eligible_cell_count],['Comparative criteria',r.metrics?.criteria_count],['Mandatory constraints',r.metrics?.constraint_count],['Selected sites',r.metrics?.selected_count],['Grid size (m)',Math.round(r.metrics?.grid_size_m||0)]];$('liveMetrics').innerHTML=cards.map(([a,b])=>`<div class="metric-card"><div class="m-label">${esc(a)}</div><div class="m-val">${esc(b??'—')}</div></div>`).join('')+`<div class="live-note">${esc(r.interpretation_boundary||'')}</div>`}else if(r){const mi=r.metrics?.live_initial||{},mr=r.metrics?.live_revised||{},cards=[['Live analysis cells',r.metrics?.analysis_cell_count],['Initial negative-CNIM2 sites',r.lineage?.find(x=>x.id==='initial_select')?.outputs?.negative_cnim2_selected],['Revised negative-CNIM2 sites',r.lineage?.find(x=>x.id==='revision')?.outputs?.negative_cnim2_selected],['Initial weighted mean distance (m)',mi.mean_distance_m?.toFixed(1)],['Revised weighted mean distance (m)',mr.mean_distance_m?.toFixed(1)],['Initial weighted P90 (m)',mi.p90_distance_m?.toFixed(1)],['Revised weighted P90 (m)',mr.p90_distance_m?.toFixed(1)],['Live selected-set Jaccard',r.metrics?.selected_set_jaccard?.toFixed(3)],['Sensitivity scenarios',String(r.metrics?.corrected_weight_sensitivity?.length||0)]];$('liveMetrics').innerHTML=cards.map(([a,b])=>`<div class="metric-card"><div class="m-label">${esc(a)}</div><div class="m-val">${esc(b??'—')}</div></div>`).join('')+`<div class="live-note">${esc(r.interpretation_boundary||'')}</div>`}renderRecord()}
 function renderRecord(){if(!$('recordSnapshot'))return;const rows=[['Question',state.question||'—'],['Sector',state.sector?sectorName(state.sector):'—'],['Area',state.area?.display_name||'—'],['Factors',String(state.factors.length)],['Constraints',String(state.constraints.length)],['Workflow',state.workflow?state.workflow.steps.length+' stages':'not built'],['Check',state.checks?.status||'not run'],['Diagnosis',state.diagnosis?.plausible_source||'—'],['Human gates',String(state.humanGates.length)]];$('recordSnapshot').innerHTML=rows.map(([a,b])=>`<div class="record-row"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}
 
-async function drawRelations(){if(!state.knowledge)return;const th=+$('phiThreshold').value;$('phiValue').textContent=th.toFixed(2);let d;try{d=await api(`/api/knowledge/relationships?min_phi=${th}&limit=85`)}catch(e){return}const svg=$('relationSvg'),box=$('relationCanvas').getBoundingClientRect(),w=Math.max(500,box.width),h=Math.max(400,box.height);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const pairs=d.pairs.slice(0,65),names=[...new Set(pairs.flatMap(p=>[p.factor_a,p.factor_b]))].slice(0,32),cx=w/2,cy=h/2,r=Math.min(w,h)*.36,pos=new Map();names.forEach((n,i)=>{const a=2*Math.PI*i/names.length-Math.PI/2;pos.set(n,{x:cx+r*Math.cos(a),y:cy+r*Math.sin(a)})});let html='';pairs.forEach((p,i)=>{if(!pos.has(p.factor_a)||!pos.has(p.factor_b))return;const a=pos.get(p.factor_a),b=pos.get(p.factor_b),phi=Number(p.phi);html+=`<line data-link="${i}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${phi>=0?'#7aa5a2':'#c59a7b'}" stroke-opacity="${Math.min(.75,.18+Math.abs(phi))}" stroke-width="${1+Math.abs(phi)*4}" />`});names.forEach((n,i)=>{const p=pos.get(n),f=state.knowledge.factors.find(x=>x.name===n),sel=isSelected(f?.code);html+=`<g data-node="${esc(n)}" class="rnode"><circle cx="${p.x}" cy="${p.y}" r="${sel?10:8}" fill="${sel?'#0d746f':'#fff'}" stroke="#0d746f" stroke-width="2"/><text x="${p.x}" y="${p.y+18}" text-anchor="middle" font-size="8" fill="#435557">${esc(n.length>25?n.slice(0,24)+'…':n)}</text></g>`});svg.innerHTML=html;[...svg.querySelectorAll('[data-link]')].forEach(el=>el.onclick=()=>{const p=pairs[+el.dataset.link];$('relationDetail').innerHTML=`<b>${esc(p.factor_a)} ↔ ${esc(p.factor_b)}</b> · φ ${Number(p.phi).toFixed(3)} · co-selected in ${p.n_ab} reviewed studies. <span>This is a review-level co-selection signal only, not spatial correlation, redundancy, or causation.</span>`});[...svg.querySelectorAll('[data-node]')].forEach(el=>el.onclick=()=>{const n=el.dataset.node,f=state.knowledge.factors.find(x=>x.name===n);$('relationDetail').innerHTML=`<b>${esc(n)}</b> · ${f?.review_frequency||0}/199 studies. ${esc(f?.boundary||'')}`})}
+async function drawRelations(){
+  if(!state.knowledge)return;
+  const threshold=+$('phiThreshold').value;
+  $('phiValue').textContent=threshold.toFixed(2);
+  let data;
+  try{data=await api(`/api/knowledge/relationships?min_phi=${threshold}&limit=2000`)}catch(e){return}
+
+  const colors={T1:'#005A9C',T2:'#B2182B',T3:'#B35800',T4:'#1B7837',T5:'#762A83'};
+  const domains=['T1','T2','T3','T4','T5'];
+  const factors=domains.flatMap(domain=>state.knowledge.factors.filter(f=>f.domain_code===domain));
+  const pairs=data.pairs.filter(p=>Number(p.n_ab)>1);
+  const maximum=Math.max(1,...pairs.map(p=>Number(p.n_ab)||0));
+  const svg=$('relationSvg'),cx=600,cy=600,nodeRadius=360,labelRadius=395;
+  svg.setAttribute('viewBox','0 0 1200 1200');
+  svg.setAttribute('preserveAspectRatio','xMidYMid meet');
+
+  const positions=new Map();
+  factors.forEach((factor,index)=>{
+    const angle=2*Math.PI*index/factors.length-Math.PI/2;
+    positions.set(factor.name,{x:cx+nodeRadius*Math.cos(angle),y:cy+nodeRadius*Math.sin(angle),angle,index});
+  });
+
+  let markup='<g class="relationship-links">';
+  pairs.forEach((pair,index)=>{
+    const start=positions.get(pair.factor_a),end=positions.get(pair.factor_b);
+    if(!start||!end)return;
+    const midX=(start.x+end.x)/2,midY=(start.y+end.y)/2;
+    const controlX=cx+(midX-cx)*.15,controlY=cy+(midY-cy)*.15;
+    const strength=Math.pow((Number(pair.n_ab)||0)/maximum,.6);
+    markup+=`<path class="relationship-link" data-link="${index}" data-a="${start.index}" data-b="${end.index}" d="M ${start.x.toFixed(2)} ${start.y.toFixed(2)} Q ${controlX.toFixed(2)} ${controlY.toFixed(2)} ${end.x.toFixed(2)} ${end.y.toFixed(2)}" stroke-width="${(.8+5*strength).toFixed(2)}" stroke-opacity="${(.05+.32*strength).toFixed(3)}"/>`;
+  });
+  markup+='</g><g class="relationship-nodes">';
+  factors.forEach((factor,index)=>{
+    const point=positions.get(factor.name),color=colors[factor.domain_code]||'#566';
+    const degrees=point.angle*180/Math.PI;
+    const labelX=cx+labelRadius*Math.cos(point.angle),labelY=cy+labelRadius*Math.sin(point.angle);
+    const onLeft=Math.cos(point.angle)<0,rotation=onLeft?degrees+180:degrees;
+    const lines=factor.name.split(' / ');
+    const label=lines.map((line,lineIndex)=>`<tspan x="${labelX.toFixed(2)}" dy="${lineIndex?13:0}">${esc(line)}</tspan>`).join('');
+    markup+=`<g class="relationship-node" data-node="${index}" tabindex="0" role="button" aria-label="${esc(factor.name)}"><circle class="node-ring" cx="${point.x.toFixed(2)}" cy="${point.y.toFixed(2)}" r="10" stroke="${color}"/><circle class="node-dot" cx="${point.x.toFixed(2)}" cy="${point.y.toFixed(2)}" r="6.5" fill="${color}"/><text x="${labelX.toFixed(2)}" y="${labelY.toFixed(2)}" fill="${color}" text-anchor="${onLeft?'end':'start'}" transform="rotate(${rotation.toFixed(2)} ${labelX.toFixed(2)} ${labelY.toFixed(2)})">${label}</text></g>`;
+  });
+  svg.innerHTML=markup+'</g>';
+
+  const links=[...svg.querySelectorAll('.relationship-link')],nodes=[...svg.querySelectorAll('.relationship-node')];
+  const reset=()=>{links.forEach(link=>link.classList.remove('is-active','is-muted'));nodes.forEach(node=>node.classList.remove('is-active','is-muted'))};
+  const focusNode=index=>{links.forEach(link=>{const connected=+link.dataset.a===index||+link.dataset.b===index;link.classList.toggle('is-active',connected);link.classList.toggle('is-muted',!connected)});nodes.forEach((node,nodeIndex)=>{const connected=nodeIndex===index||links.some(link=>link.classList.contains('is-active')&&(+link.dataset.a===nodeIndex||+link.dataset.b===nodeIndex));node.classList.toggle('is-active',nodeIndex===index);node.classList.toggle('is-muted',!connected)})};
+  const showFactor=index=>{const factor=factors[index];$('relationDetail').innerHTML=`<b>${esc(factor.name)}</b> · ${esc(factor.domain_code)} ${esc(factor.domain)} · found in ${factor.review_frequency||0}/199 reviewed studies. <span>${esc(factor.boundary||'')}</span>`};
+  const showPair=index=>{const pair=pairs[index];$('relationDetail').innerHTML=`<b>${esc(pair.factor_a)} ↔ ${esc(pair.factor_b)}</b> · φ ${Number(pair.phi).toFixed(3)} · co-selected in ${pair.n_ab} reviewed studies. <span>This is a review-level co-selection signal only, not spatial correlation, redundancy, or causation.</span>`};
+  nodes.forEach((node,index)=>{node.onmouseenter=()=>{focusNode(index);showFactor(index)};node.onmouseleave=reset;node.onclick=()=>{focusNode(index);showFactor(index)};node.onkeydown=event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();focusNode(index);showFactor(index)}}});
+  links.forEach(link=>{const index=+link.dataset.link;link.onmouseenter=()=>{links.forEach(other=>other.classList.toggle('is-muted',other!==link));link.classList.add('is-active');nodes.forEach((node,nodeIndex)=>node.classList.toggle('is-muted',nodeIndex!==+link.dataset.a&&nodeIndex!==+link.dataset.b));showPair(index)};link.onmouseleave=reset;link.onclick=()=>{showPair(index)}});
+}
 
 function exportState(){const clean={version:state.version,mode:state.mode,projectId:state.projectId,temporaryRetentionHours:state.retentionHours,executionRun:state.executionRun,question:state.question,sector:state.sector,decisionOutput:state.decisionOutput,area:state.area,uploads:state.uploads,factors:state.factors,constraints:state.constraints,bindings:state.bindings,bindingStatus:state.bindingStatus,workflow:state.workflow,checks:state.checks,diagnosis:state.diagnosis,revision:state.revision,humanGates:state.humanGates,provider:{provider:state.provider.provider,model:state.provider.model},knowledge:{manifest:state.knowledge?.manifest},merced:state.merced?{decision_logic:state.merced.decision_logic,published_metrics:state.merced.published_metrics}:null};const blob=new Blob([JSON.stringify(clean,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='agentic_geosuitability_decision_record_v1.0.0.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 

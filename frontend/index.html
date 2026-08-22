@@ -129,10 +129,13 @@
       </div>
 
       <div class="center-view" id="view-relations">
-        <div class="view-head"><div><h2>Factor relationship explorer</h2><p>Study co-selection patterns for dependence and completeness prompts.</p></div><div class="threshold"><span>|φ| ≥</span><input id="phiThreshold" type="range" min="0.05" max="0.6" step="0.01" value="0.22"><b id="phiValue">0.22</b></div></div>
+        <div class="view-head"><div><h2>59-factor circular relationship explorer</h2><p>Domain-ordered study co-selection patterns for dependence and completeness prompts.</p></div><div class="threshold"><span>|φ| ≥</span><input id="phiThreshold" type="range" min="0.05" max="0.6" step="0.01" value="0.22"><b id="phiValue">0.22</b></div></div>
         <div class="warning-strip"><i class="fa-solid fa-triangle-exclamation"></i> Co-selection does not establish spatial correlation, multicollinearity, redundancy, causal dependence, or required joint use.</div>
-        <div id="relationCanvas" class="relation-canvas"><svg id="relationSvg"></svg></div>
-        <div id="relationDetail" class="relation-detail">Select a node or link to inspect its review basis.</div>
+        <div class="relation-key" aria-label="Factor domain legend">
+          <span><i style="--key:#005A9C"></i>T1 Physical</span><span><i style="--key:#B2182B"></i>T2 Infrastructure</span><span><i style="--key:#B35800"></i>T3 Socioeconomic</span><span><i style="--key:#1B7837"></i>T4 Environmental</span><span><i style="--key:#762A83"></i>T5 Policy and risk</span><span class="link-key"><i></i>Link strength = co-selection count</span>
+        </div>
+        <div id="relationCanvas" class="relation-canvas"><svg id="relationSvg" role="img" aria-label="Circular network of 59 suitability factors"></svg></div>
+        <div id="relationDetail" class="relation-detail">Select or hover over a factor or relationship to inspect its review basis.</div>
       </div>
 
       <div class="center-view" id="view-workflow">
