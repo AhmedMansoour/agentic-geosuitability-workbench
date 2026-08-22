@@ -1,0 +1,261 @@
+{
+  "source": "SM3 method summary",
+  "methods": [
+    {
+      "signal": "AHP",
+      "workflow_function": "Structured weight derivation",
+      "minimum_qualifying_rule": "Pairwise judgments were used to derive criterion weights.",
+      "n": 174,
+      "share": "87.4%",
+      "sector_counts": {
+        "UE": 113,
+        "TH": 20,
+        "DS": 18,
+        "EV": 14,
+        "RN": 8,
+        "MU": 1
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "Overlay/WLC",
+      "workflow_function": "Comparative-criterion aggregation",
+      "minimum_qualifying_rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule.",
+      "n": 85,
+      "share": "42.7%",
+      "sector_counts": {
+        "UE": 56,
+        "TH": 9,
+        "DS": 9,
+        "EV": 7,
+        "RN": 4,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "Fuzzy",
+      "workflow_function": "Preference or uncertainty representation",
+      "minimum_qualifying_rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented.",
+      "n": 63,
+      "share": "31.7%",
+      "sector_counts": {
+        "UE": 35,
+        "TH": 10,
+        "DS": 7,
+        "EV": 10,
+        "RN": 1,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "TOPSIS",
+      "workflow_function": "Alternative ranking",
+      "minimum_qualifying_rule": "A finite alternative set was ranked by distance from ideal and undesirable solutions.",
+      "n": 26,
+      "share": "13.1%",
+      "sector_counts": {
+        "UE": 5,
+        "TH": 7,
+        "DS": 4,
+        "EV": 10,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "minimum_qualifying_rule": "Pairwise weighting explicitly represented dependence or feedback among criteria.",
+      "n": 16,
+      "share": "8.0%",
+      "sector_counts": {
+        "UE": 7,
+        "TH": 5,
+        "DS": 0,
+        "EV": 3,
+        "RN": 1,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "Entropy/MIF",
+      "workflow_function": "Data-derived or hybrid weight derivation",
+      "minimum_qualifying_rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights.",
+      "n": 15,
+      "share": "7.5%",
+      "sector_counts": {
+        "UE": 4,
+        "TH": 5,
+        "DS": 1,
+        "EV": 4,
+        "RN": 0,
+        "MU": 1
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "Machine learning",
+      "workflow_function": "Predictive modeling",
+      "minimum_qualifying_rule": "A learned model estimated suitability, class membership, factor influence, or another spatial outcome.",
+      "n": 14,
+      "share": "7.0%",
+      "sector_counts": {
+        "UE": 10,
+        "TH": 1,
+        "DS": 2,
+        "EV": 1,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "PROMETHEE",
+      "workflow_function": "Outranking",
+      "minimum_qualifying_rule": "Finite alternatives were compared through preference flows.",
+      "n": 13,
+      "share": "6.5%",
+      "sector_counts": {
+        "UE": 2,
+        "TH": 5,
+        "DS": 0,
+        "EV": 6,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "VIKOR",
+      "workflow_function": "Compromise ranking",
+      "minimum_qualifying_rule": "Finite alternatives were ordered through a compromise-ranking procedure.",
+      "n": 13,
+      "share": "6.5%",
+      "sector_counts": {
+        "UE": 3,
+        "TH": 5,
+        "DS": 0,
+        "EV": 5,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "BWM",
+      "workflow_function": "Structured weight derivation",
+      "minimum_qualifying_rule": "Weights were derived from comparisons with best and worst criteria.",
+      "n": 11,
+      "share": "5.5%",
+      "sector_counts": {
+        "UE": 2,
+        "TH": 4,
+        "DS": 2,
+        "EV": 3,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "CA/Markov",
+      "workflow_function": "Spatial simulation",
+      "minimum_qualifying_rule": "Cellular automata, Markov transitions, or their combination simulated spatial change.",
+      "n": 9,
+      "share": "4.5%",
+      "sector_counts": {
+        "UE": 9,
+        "TH": 0,
+        "DS": 0,
+        "EV": 0,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "ELECTRE",
+      "workflow_function": "Outranking",
+      "minimum_qualifying_rule": "Finite alternatives were screened or ordered using concordance and discordance.",
+      "n": 8,
+      "share": "4.0%",
+      "sector_counts": {
+        "UE": 1,
+        "TH": 4,
+        "DS": 0,
+        "EV": 3,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "SWARA",
+      "workflow_function": "Structured weight derivation",
+      "minimum_qualifying_rule": "Weights were derived through stepwise expert comparison.",
+      "n": 6,
+      "share": "3.0%",
+      "sector_counts": {
+        "UE": 2,
+        "TH": 1,
+        "DS": 0,
+        "EV": 3,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "Deep learning",
+      "workflow_function": "Predictive modeling",
+      "minimum_qualifying_rule": "A deep learned model estimated a spatial outcome or suitability relationship.",
+      "n": 5,
+      "share": "2.5%",
+      "sector_counts": {
+        "UE": 3,
+        "TH": 0,
+        "DS": 0,
+        "EV": 2,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "FUCOM",
+      "workflow_function": "Consistency-controlled weight derivation",
+      "minimum_qualifying_rule": "Weights were derived while explicitly controlling full consistency among comparisons.",
+      "n": 3,
+      "share": "1.5%",
+      "sector_counts": {
+        "UE": 1,
+        "TH": 1,
+        "DS": 0,
+        "EV": 1,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    },
+    {
+      "signal": "XAI",
+      "workflow_function": "Model explanation",
+      "minimum_qualifying_rule": "An explicit explainability procedure was used to interpret a learned model.",
+      "n": 2,
+      "share": "1.0%",
+      "sector_counts": {
+        "UE": 2,
+        "TH": 0,
+        "DS": 0,
+        "EV": 0,
+        "RN": 0,
+        "MU": 0
+      },
+      "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation."
+    }
+  ]
+}

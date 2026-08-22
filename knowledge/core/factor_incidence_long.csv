@@ -1,0 +1,2654 @@
+﻿key,domain,year,factor
+abdelkarim2020mapping,Urban_expansion,2020,Elevation / DEM
+abdelkarim2020mapping,Urban_expansion,2020,Aspect
+abdelkarim2020mapping,Urban_expansion,2020,Land use / Land cover
+abdelkarim2020mapping,Urban_expansion,2020,Soil type
+abdelkarim2020mapping,Urban_expansion,2020,Geology / Lithology
+abdelkarim2020mapping,Urban_expansion,2020,Accessibility index
+abdelkarim2020mapping,Urban_expansion,2020,Population count
+abdelkarim2020mapping,Urban_expansion,2020,Income level
+abdelkarim2020mapping,Urban_expansion,2020,Poverty index
+abdelkarim2020mapping,Urban_expansion,2020,Migration / growth rate
+abdelkarim2020mapping,Urban_expansion,2020,Flood risk
+abdelkarim2020mapping,Urban_expansion,2020,Biodiversity / Habitat
+abdelkarim2020mapping,Urban_expansion,2020,Zoning regulations
+abdelkarim2022temporal,Urban_expansion,2022,Elevation / DEM
+abdelkarim2022temporal,Urban_expansion,2022,Aspect
+abdelkarim2022temporal,Urban_expansion,2022,Land use / Land cover
+abdelkarim2022temporal,Urban_expansion,2022,Soil type
+abdelkarim2022temporal,Urban_expansion,2022,Geology / Lithology
+abdelkarim2022temporal,Urban_expansion,2022,Distance to roads
+abdelkarim2022temporal,Urban_expansion,2022,Distance to railways
+abdelkarim2022temporal,Urban_expansion,2022,Accessibility index
+abdelkarim2022temporal,Urban_expansion,2022,Population count
+abdelkarim2022temporal,Urban_expansion,2022,Income level
+abdelkarim2022temporal,Urban_expansion,2022,Migration / growth rate
+abdelkarim2022temporal,Urban_expansion,2022,Flood risk
+abdelkarim2022temporal,Urban_expansion,2022,Biodiversity / Habitat
+abdelkarim2022temporal,Urban_expansion,2022,Zoning regulations
+abdelkarim2024index,Urban_expansion,2024,Slope
+abdelkarim2024index,Urban_expansion,2024,Elevation / DEM
+abdelkarim2024index,Urban_expansion,2024,Aspect
+abdelkarim2024index,Urban_expansion,2024,Land use / Land cover
+abdelkarim2024index,Urban_expansion,2024,Soil type
+abdelkarim2024index,Urban_expansion,2024,Geology / Lithology
+abdelkarim2024index,Urban_expansion,2024,Proximity to water bodies
+abdelkarim2024index,Urban_expansion,2024,Accessibility index
+abdelkarim2024index,Urban_expansion,2024,Travel time / distance
+abdelkarim2024index,Urban_expansion,2024,Population density
+abdelkarim2024index,Urban_expansion,2024,Population count
+abdelkarim2024index,Urban_expansion,2024,Poverty index
+abdelkarim2024index,Urban_expansion,2024,Migration / growth rate
+abdelkarim2024index,Urban_expansion,2024,Flood risk
+abdelkarim2024index,Urban_expansion,2024,Landslide risk
+abdelkarim2024index,Urban_expansion,2024,Wind conditions
+abdelkarim2024index,Urban_expansion,2024,Protected areas
+abdullahi2013modelling,Urban_expansion,2013,Slope
+abdullahi2013modelling,Urban_expansion,2013,Land use / Land cover
+abdullahi2013modelling,Urban_expansion,2013,Soil type
+abdullahi2013modelling,Urban_expansion,2013,Proximity to water bodies
+abdullahi2013modelling,Urban_expansion,2013,Distance to transit stops
+abdullahi2013modelling,Urban_expansion,2013,Accessibility index
+abdullahi2013modelling,Urban_expansion,2013,Distance to utilities
+abdullahi2013modelling,Urban_expansion,2013,Travel time / distance
+abdullahi2013modelling,Urban_expansion,2013,Service coverage area
+abdullahi2013modelling,Urban_expansion,2013,Population density
+abdullahi2013modelling,Urban_expansion,2013,Population count
+abdullahi2013modelling,Urban_expansion,2013,Hospital proximity
+abdullahi2013modelling,Urban_expansion,2013,Migration / growth rate
+abdullahi2013modelling,Urban_expansion,2013,Landslide risk
+abdullahi2013modelling,Urban_expansion,2013,Air quality / pollution
+abdullahi2013modelling,Urban_expansion,2013,Planning policy
+ahmed2024hybrid,Urban_expansion,2024,Slope
+ahmed2024hybrid,Urban_expansion,2024,Elevation / DEM
+ahmed2024hybrid,Urban_expansion,2024,Land use / Land cover
+ahmed2024hybrid,Urban_expansion,2024,Proximity to water bodies
+ahmed2024hybrid,Urban_expansion,2024,Distance to roads
+ahmed2024hybrid,Urban_expansion,2024,Accessibility index
+ahmed2024hybrid,Urban_expansion,2024,Service coverage area
+ahmed2024hybrid,Urban_expansion,2024,Population density
+ahmed2024hybrid,Urban_expansion,2024,Population count
+ahmed2024hybrid,Urban_expansion,2024,Land value / price
+ahmed2024hybrid,Urban_expansion,2024,Poverty index
+ahmed2024hybrid,Urban_expansion,2024,Social vulnerability
+ahmed2024hybrid,Urban_expansion,2024,Hospital proximity
+ahmed2024hybrid,Urban_expansion,2024,Migration / growth rate
+ahmed2024hybrid,Urban_expansion,2024,Green space proximity
+ahmed2024hybrid,Urban_expansion,2024,Land ownership
+ahmed2025adaptive,Urban_expansion,2025,Land use / Land cover
+ahmed2025adaptive,Urban_expansion,2025,Accessibility index
+ahmed2025adaptive,Urban_expansion,2025,Population count
+ahmed2025adaptive,Urban_expansion,2025,Employment / jobs
+ahmed2025adaptive,Urban_expansion,2025,Green space proximity
+ahmed2025adaptive,Urban_expansion,2025,Biodiversity / Habitat
+ahmed2025adaptive,Urban_expansion,2025,Carbon emissions
+ahmed2025adaptive,Urban_expansion,2025,Temperature / Thermal
+ahmed2025adaptive,Urban_expansion,2025,Zoning regulations
+ahmed2025adaptive,Urban_expansion,2025,Protected areas
+ahmed2025adaptive,Urban_expansion,2025,Cultural heritage
+ahmed2025adaptive,Urban_expansion,2025,Planning policy
+akbari2019evaluating,Urban_expansion,2019,Slope
+akbari2019evaluating,Urban_expansion,2019,Elevation / DEM
+akbari2019evaluating,Urban_expansion,2019,Aspect
+akbari2019evaluating,Urban_expansion,2019,Land use / Land cover
+akbari2019evaluating,Urban_expansion,2019,Soil type
+akbari2019evaluating,Urban_expansion,2019,Geology / Lithology
+akbari2019evaluating,Urban_expansion,2019,Proximity to water bodies
+akbari2019evaluating,Urban_expansion,2019,Floodplain
+akbari2019evaluating,Urban_expansion,2019,Population count
+akbari2019evaluating,Urban_expansion,2019,Migration / growth rate
+akbari2019evaluating,Urban_expansion,2019,Flood risk
+akbari2019evaluating,Urban_expansion,2019,Biodiversity / Habitat
+akbari2019evaluating,Urban_expansion,2019,Solar radiation
+akbari2019evaluating,Urban_expansion,2019,Drought risk
+akbari2019evaluating,Urban_expansion,2019,Erosion risk
+akbulut2018evaluating,Urban_expansion,2018,Slope
+akbulut2018evaluating,Urban_expansion,2018,Aspect
+akbulut2018evaluating,Urban_expansion,2018,Land use / Land cover
+akbulut2018evaluating,Urban_expansion,2018,Floodplain
+akbulut2018evaluating,Urban_expansion,2018,Population count
+akbulut2018evaluating,Urban_expansion,2018,Migration / growth rate
+akbulut2018evaluating,Urban_expansion,2018,Landslide risk
+akbulut2018evaluating,Urban_expansion,2018,Biodiversity / Habitat
+akbulut2018evaluating,Urban_expansion,2018,Protected areas
+akbulut2018evaluating,Urban_expansion,2018,Exclusion / buffer zones
+alam2023settlement,Urban_expansion,2023,Slope
+alam2023settlement,Urban_expansion,2023,Elevation / DEM
+alam2023settlement,Urban_expansion,2023,Aspect
+alam2023settlement,Urban_expansion,2023,Land use / Land cover
+alam2023settlement,Urban_expansion,2023,Soil type
+alam2023settlement,Urban_expansion,2023,Geology / Lithology
+alam2023settlement,Urban_expansion,2023,Proximity to water bodies
+alam2023settlement,Urban_expansion,2023,Floodplain
+alam2023settlement,Urban_expansion,2023,Distance to roads
+alam2023settlement,Urban_expansion,2023,Distance to railways
+alam2023settlement,Urban_expansion,2023,Accessibility index
+alam2023settlement,Urban_expansion,2023,Population density
+alam2023settlement,Urban_expansion,2023,Population count
+alam2023settlement,Urban_expansion,2023,Social vulnerability
+alam2023settlement,Urban_expansion,2023,Migration / growth rate
+alam2023settlement,Urban_expansion,2023,Flood risk
+alam2023settlement,Urban_expansion,2023,Air quality / pollution
+alam2023settlement,Urban_expansion,2023,NDVI / Vegetation index
+alam2023settlement,Urban_expansion,2023,Biodiversity / Habitat
+alam2023settlement,Urban_expansion,2023,Wind conditions
+alam2023settlement,Urban_expansion,2023,Temperature / Thermal
+alam2023settlement,Urban_expansion,2023,Erosion risk
+alam2023settlement,Urban_expansion,2023,Exclusion / buffer zones
+aliani2021developmen,Urban_expansion,2021,Slope
+aliani2021developmen,Urban_expansion,2021,Elevation / DEM
+aliani2021developmen,Urban_expansion,2021,Aspect
+aliani2021developmen,Urban_expansion,2021,Land use / Land cover
+aliani2021developmen,Urban_expansion,2021,Soil type
+aliani2021developmen,Urban_expansion,2021,Geology / Lithology
+aliani2021developmen,Urban_expansion,2021,Proximity to water bodies
+aliani2021developmen,Urban_expansion,2021,Floodplain
+aliani2021developmen,Urban_expansion,2021,Service coverage area
+aliani2021developmen,Urban_expansion,2021,Population count
+aliani2021developmen,Urban_expansion,2021,Migration / growth rate
+aliani2021developmen,Urban_expansion,2021,Flood risk
+aliani2021developmen,Urban_expansion,2021,Noise level
+aliani2021developmen,Urban_expansion,2021,Biodiversity / Habitat
+aliani2021developmen,Urban_expansion,2021,Erosion risk
+aliani2021developmen,Urban_expansion,2021,Protected areas
+almamany2022growth,Urban_expansion,2022,Slope
+almamany2022growth,Urban_expansion,2022,Elevation / DEM
+almamany2022growth,Urban_expansion,2022,Aspect
+almamany2022growth,Urban_expansion,2022,Land use / Land cover
+almamany2022growth,Urban_expansion,2022,Soil type
+almamany2022growth,Urban_expansion,2022,Geology / Lithology
+almamany2022growth,Urban_expansion,2022,Proximity to water bodies
+almamany2022growth,Urban_expansion,2022,Topographic Wetness Index
+almamany2022growth,Urban_expansion,2022,Drainage density
+almamany2022growth,Urban_expansion,2022,Distance to roads
+almamany2022growth,Urban_expansion,2022,Population count
+almamany2022growth,Urban_expansion,2022,Land value / price
+almamany2022growth,Urban_expansion,2022,Temperature / Thermal
+almasi2022investigat,Urban_expansion,2022,Slope
+almasi2022investigat,Urban_expansion,2022,Land use / Land cover
+almasi2022investigat,Urban_expansion,2022,Accessibility index
+almasi2022investigat,Urban_expansion,2022,Service coverage area
+almasi2022investigat,Urban_expansion,2022,Population density
+almasi2022investigat,Urban_expansion,2022,Population count
+almasi2022investigat,Urban_expansion,2022,Land value / price
+almasi2022investigat,Urban_expansion,2022,Migration / growth rate
+almasi2022investigat,Urban_expansion,2022,Landslide risk
+alogayell2024geospatial,Urban_expansion,2024,Slope
+alogayell2024geospatial,Urban_expansion,2024,Elevation / DEM
+alogayell2024geospatial,Urban_expansion,2024,Aspect
+alogayell2024geospatial,Urban_expansion,2024,Land use / Land cover
+alogayell2024geospatial,Urban_expansion,2024,Soil type
+alogayell2024geospatial,Urban_expansion,2024,Proximity to water bodies
+alogayell2024geospatial,Urban_expansion,2024,Coastline proximity
+alogayell2024geospatial,Urban_expansion,2024,Distance to roads
+alogayell2024geospatial,Urban_expansion,2024,Accessibility index
+alogayell2024geospatial,Urban_expansion,2024,Poverty index
+alogayell2024geospatial,Urban_expansion,2024,Social vulnerability
+alogayell2024geospatial,Urban_expansion,2024,Employment / jobs
+alogayell2024geospatial,Urban_expansion,2024,Biodiversity / Habitat
+alogayell2024geospatial,Urban_expansion,2024,Climate risk
+alogayell2024geospatial,Urban_expansion,2024,Solar radiation
+alogayell2024geospatial,Urban_expansion,2024,Drought risk
+alogayell2024geospatial,Urban_expansion,2024,Exclusion / buffer zones
+alogayell2024geospatial,Urban_expansion,2024,Cultural heritage
+alqahtani2024residentia,Urban_expansion,2024,Slope
+alqahtani2024residentia,Urban_expansion,2024,Elevation / DEM
+alqahtani2024residentia,Urban_expansion,2024,Aspect
+alqahtani2024residentia,Urban_expansion,2024,Land use / Land cover
+alqahtani2024residentia,Urban_expansion,2024,Soil type
+alqahtani2024residentia,Urban_expansion,2024,Geology / Lithology
+alqahtani2024residentia,Urban_expansion,2024,Proximity to water bodies
+alqahtani2024residentia,Urban_expansion,2024,Floodplain
+alqahtani2024residentia,Urban_expansion,2024,Drainage density
+alqahtani2024residentia,Urban_expansion,2024,Distance to roads
+alqahtani2024residentia,Urban_expansion,2024,Accessibility index
+alqahtani2024residentia,Urban_expansion,2024,Distance to airports
+alqahtani2024residentia,Urban_expansion,2024,Travel time / distance
+alqahtani2024residentia,Urban_expansion,2024,Population count
+alqahtani2024residentia,Urban_expansion,2024,Migration / growth rate
+alqahtani2024residentia,Urban_expansion,2024,Flood risk
+alqahtani2024residentia,Urban_expansion,2024,Landslide risk
+alqahtani2024residentia,Urban_expansion,2024,Air quality / pollution
+alqahtani2024residentia,Urban_expansion,2024,NDVI / Vegetation index
+alqahtani2024residentia,Urban_expansion,2024,Green space proximity
+alqahtani2024residentia,Urban_expansion,2024,Biodiversity / Habitat
+alqahtani2024residentia,Urban_expansion,2024,Drought risk
+alqahtani2024residentia,Urban_expansion,2024,Erosion risk
+alqahtani2024residentia,Urban_expansion,2024,Zoning regulations
+alqahtani2024residentia,Urban_expansion,2024,Protected areas
+alqahtani2024residentia,Urban_expansion,2024,Exclusion / buffer zones
+alqahtani2024residentia,Urban_expansion,2024,Disaster risk zone
+aly2005minia,Urban_expansion,2005,Slope
+aly2005minia,Urban_expansion,2005,Elevation / DEM
+aly2005minia,Urban_expansion,2005,Land use / Land cover
+aly2005minia,Urban_expansion,2005,Soil type
+aly2005minia,Urban_expansion,2005,Geology / Lithology
+aly2005minia,Urban_expansion,2005,Population count
+aly2005minia,Urban_expansion,2005,Landslide risk
+anikvegaviti2024mapping,Urban_expansion,2024,Slope
+anikvegaviti2024mapping,Urban_expansion,2024,Land use / Land cover
+anikvegaviti2024mapping,Urban_expansion,2024,Soil type
+anikvegaviti2024mapping,Urban_expansion,2024,Distance to roads
+anikvegaviti2024mapping,Urban_expansion,2024,Distance to transit stops
+anikvegaviti2024mapping,Urban_expansion,2024,Accessibility index
+anikvegaviti2024mapping,Urban_expansion,2024,Population count
+anikvegaviti2024mapping,Urban_expansion,2024,Land value / price
+anikvegaviti2024mapping,Urban_expansion,2024,Hospital proximity
+anikvegaviti2024mapping,Urban_expansion,2024,Migration / growth rate
+anugya2016developmen,Urban_expansion,2016,Slope
+anugya2016developmen,Urban_expansion,2016,Elevation / DEM
+anugya2016developmen,Urban_expansion,2016,Land use / Land cover
+anugya2016developmen,Urban_expansion,2016,Soil type
+anugya2016developmen,Urban_expansion,2016,Geology / Lithology
+anugya2016developmen,Urban_expansion,2016,Population count
+anugya2016developmen,Urban_expansion,2016,Flood risk
+anugya2016developmen,Urban_expansion,2016,Landslide risk
+anugya2016developmen,Urban_expansion,2016,Biodiversity / Habitat
+arabsheibani2016locating,Urban_expansion,2016,Slope
+arabsheibani2016locating,Urban_expansion,2016,Elevation / DEM
+arabsheibani2016locating,Urban_expansion,2016,Aspect
+arabsheibani2016locating,Urban_expansion,2016,Land use / Land cover
+arabsheibani2016locating,Urban_expansion,2016,Proximity to water bodies
+arabsheibani2016locating,Urban_expansion,2016,Accessibility index
+arabsheibani2016locating,Urban_expansion,2016,Population count
+arabsheibani2016locating,Urban_expansion,2016,Employment / jobs
+arabsheibani2016locating,Urban_expansion,2016,Landslide risk
+arabsheibani2016locating,Urban_expansion,2016,Noise level
+arabsheibani2016locating,Urban_expansion,2016,Protected areas
+arfiansyah2024residentia,Urban_expansion,2024,Slope
+arfiansyah2024residentia,Urban_expansion,2024,Elevation / DEM
+arfiansyah2024residentia,Urban_expansion,2024,Land use / Land cover
+arfiansyah2024residentia,Urban_expansion,2024,Soil type
+arfiansyah2024residentia,Urban_expansion,2024,Geology / Lithology
+arfiansyah2024residentia,Urban_expansion,2024,Proximity to water bodies
+arfiansyah2024residentia,Urban_expansion,2024,Coastline proximity
+arfiansyah2024residentia,Urban_expansion,2024,Accessibility index
+arfiansyah2024residentia,Urban_expansion,2024,Population count
+arfiansyah2024residentia,Urban_expansion,2024,Migration / growth rate
+arfiansyah2024residentia,Urban_expansion,2024,Flood risk
+arfiansyah2024residentia,Urban_expansion,2024,Landslide risk
+arfiansyah2024residentia,Urban_expansion,2024,Air quality / pollution
+arfiansyah2024residentia,Urban_expansion,2024,Green space proximity
+arfiansyah2024residentia,Urban_expansion,2024,Biodiversity / Habitat
+arfiansyah2024residentia,Urban_expansion,2024,Climate risk
+arfiansyah2024residentia,Urban_expansion,2024,Drought risk
+arfiansyah2024residentia,Urban_expansion,2024,Erosion risk
+arfiansyah2024residentia,Urban_expansion,2024,Protected areas
+arfiansyah2024residentia,Urban_expansion,2024,Exclusion / buffer zones
+arfiansyah2024residentia,Urban_expansion,2024,Cultural heritage
+badwi2024multicrite,Urban_expansion,2024,Slope
+badwi2024multicrite,Urban_expansion,2024,Elevation / DEM
+badwi2024multicrite,Urban_expansion,2024,Land use / Land cover
+badwi2024multicrite,Urban_expansion,2024,Soil type
+badwi2024multicrite,Urban_expansion,2024,Distance to roads
+badwi2024multicrite,Urban_expansion,2024,Accessibility index
+badwi2024multicrite,Urban_expansion,2024,Population density
+badwi2024multicrite,Urban_expansion,2024,Population count
+badwi2024multicrite,Urban_expansion,2024,Migration / growth rate
+badwi2024multicrite,Urban_expansion,2024,Air quality / pollution
+badwi2024multicrite,Urban_expansion,2024,Green space proximity
+bagheri2012geographic,Urban_expansion,2012,Slope
+bagheri2012geographic,Urban_expansion,2012,Land use / Land cover
+bagheri2012geographic,Urban_expansion,2012,Proximity to water bodies
+bagheri2012geographic,Urban_expansion,2012,Accessibility index
+bagheri2012geographic,Urban_expansion,2012,Population count
+bagheri2012geographic,Urban_expansion,2012,Protected areas
+bagheri2021use,Urban_expansion,2021,Slope
+bagheri2021use,Urban_expansion,2021,Elevation / DEM
+bagheri2021use,Urban_expansion,2021,Aspect
+bagheri2021use,Urban_expansion,2021,Land use / Land cover
+bagheri2021use,Urban_expansion,2021,Soil type
+bagheri2021use,Urban_expansion,2021,Geology / Lithology
+bagheri2021use,Urban_expansion,2021,Proximity to water bodies
+bagheri2021use,Urban_expansion,2021,Accessibility index
+bagheri2021use,Urban_expansion,2021,Service coverage area
+bagheri2021use,Urban_expansion,2021,Population density
+bagheri2021use,Urban_expansion,2021,Population count
+bagheri2021use,Urban_expansion,2021,Social vulnerability
+bagheri2021use,Urban_expansion,2021,Migration / growth rate
+bagheri2021use,Urban_expansion,2021,Flood risk
+bagheri2021use,Urban_expansion,2021,Seismic hazard
+bagheri2021use,Urban_expansion,2021,Biodiversity / Habitat
+bagheri2021use,Urban_expansion,2021,Erosion risk
+bagheri2021use,Urban_expansion,2021,Disaster risk zone
+basegmez2025management,Urban_expansion,2025,Slope
+basegmez2025management,Urban_expansion,2025,Elevation / DEM
+basegmez2025management,Urban_expansion,2025,Land use / Land cover
+basegmez2025management,Urban_expansion,2025,Soil type
+basegmez2025management,Urban_expansion,2025,Distance to roads
+basegmez2025management,Urban_expansion,2025,Distance to railways
+basegmez2025management,Urban_expansion,2025,Accessibility index
+basegmez2025management,Urban_expansion,2025,Population density
+basegmez2025management,Urban_expansion,2025,Population count
+basegmez2025management,Urban_expansion,2025,Employment / jobs
+basegmez2025management,Urban_expansion,2025,Migration / growth rate
+basegmez2025management,Urban_expansion,2025,Landslide risk
+basegmez2025management,Urban_expansion,2025,Air quality / pollution
+basegmez2025management,Urban_expansion,2025,Green space proximity
+basegmez2025management,Urban_expansion,2025,Biodiversity / Habitat
+basegmez2025management,Urban_expansion,2025,Temperature / Thermal
+basegmez2025management,Urban_expansion,2025,Zoning regulations
+basegmez2025management,Urban_expansion,2025,Planning policy
+bathrellos2011potential,Urban_expansion,2011,Slope
+bathrellos2011potential,Urban_expansion,2011,Elevation / DEM
+bathrellos2011potential,Urban_expansion,2011,Aspect
+bathrellos2011potential,Urban_expansion,2011,Land use / Land cover
+bathrellos2011potential,Urban_expansion,2011,Soil type
+bathrellos2011potential,Urban_expansion,2011,Geology / Lithology
+bathrellos2011potential,Urban_expansion,2011,Proximity to water bodies
+bathrellos2011potential,Urban_expansion,2011,Drainage density
+bathrellos2011potential,Urban_expansion,2011,Population count
+bathrellos2011potential,Urban_expansion,2011,Migration / growth rate
+bathrellos2011potential,Urban_expansion,2011,Seismic hazard
+bathrellos2011potential,Urban_expansion,2011,Landslide risk
+bathrellos2011potential,Urban_expansion,2011,Biodiversity / Habitat
+bathrellos2011potential,Urban_expansion,2011,Protected areas
+bathrellos2011potential,Urban_expansion,2011,Exclusion / buffer zones
+berry2015integratin,Urban_expansion,2015,Slope
+berry2015integratin,Urban_expansion,2015,Elevation / DEM
+berry2015integratin,Urban_expansion,2015,Land use / Land cover
+berry2015integratin,Urban_expansion,2015,Soil type
+berry2015integratin,Urban_expansion,2015,Geology / Lithology
+berry2015integratin,Urban_expansion,2015,Coastline proximity
+berry2015integratin,Urban_expansion,2015,Accessibility index
+berry2015integratin,Urban_expansion,2015,Population count
+berry2015integratin,Urban_expansion,2015,Land value / price
+berry2015integratin,Urban_expansion,2015,Biodiversity / Habitat
+berry2015integratin,Urban_expansion,2015,Climate risk
+berry2015integratin,Urban_expansion,2015,Planning policy
+boutaghane2022geospatial,Urban_expansion,2022,Slope
+boutaghane2022geospatial,Urban_expansion,2022,Land use / Land cover
+boutaghane2022geospatial,Urban_expansion,2022,Soil type
+boutaghane2022geospatial,Urban_expansion,2022,Distance to roads
+boutaghane2022geospatial,Urban_expansion,2022,Population count
+boutaghane2022geospatial,Urban_expansion,2022,Migration / growth rate
+boutaghane2022geospatial,Urban_expansion,2022,Flood risk
+bwadi2018water,Urban_expansion,2018,Elevation / DEM
+bwadi2018water,Urban_expansion,2018,Aspect
+bwadi2018water,Urban_expansion,2018,Land use / Land cover
+bwadi2018water,Urban_expansion,2018,Soil type
+bwadi2018water,Urban_expansion,2018,Proximity to water bodies
+bwadi2018water,Urban_expansion,2018,Service coverage area
+bwadi2018water,Urban_expansion,2018,Population count
+bwadi2018water,Urban_expansion,2018,Erosion risk
+caprioli2021addressing,Urban_expansion,2021,Aspect
+caprioli2021addressing,Urban_expansion,2021,Land use / Land cover
+caprioli2021addressing,Urban_expansion,2021,Accessibility index
+caprioli2021addressing,Urban_expansion,2021,Distance to power grid
+caprioli2021addressing,Urban_expansion,2021,Travel time / distance
+caprioli2021addressing,Urban_expansion,2021,Population density
+caprioli2021addressing,Urban_expansion,2021,Population count
+caprioli2021addressing,Urban_expansion,2021,Air quality / pollution
+caprioli2021addressing,Urban_expansion,2021,Noise level
+caprioli2021addressing,Urban_expansion,2021,Cultural heritage
+centralunive2024unravellin,Urban_expansion,2024,Slope
+centralunive2024unravellin,Urban_expansion,2024,Elevation / DEM
+centralunive2024unravellin,Urban_expansion,2024,Aspect
+centralunive2024unravellin,Urban_expansion,2024,Land use / Land cover
+centralunive2024unravellin,Urban_expansion,2024,Geology / Lithology
+centralunive2024unravellin,Urban_expansion,2024,Proximity to water bodies
+centralunive2024unravellin,Urban_expansion,2024,Distance to roads
+centralunive2024unravellin,Urban_expansion,2024,Accessibility index
+centralunive2024unravellin,Urban_expansion,2024,Population count
+centralunive2024unravellin,Urban_expansion,2024,Employment / jobs
+centralunive2024unravellin,Urban_expansion,2024,Migration / growth rate
+centralunive2024unravellin,Urban_expansion,2024,Flood risk
+centralunive2024unravellin,Urban_expansion,2024,Landslide risk
+centralunive2024unravellin,Urban_expansion,2024,Biodiversity / Habitat
+centralunive2024unravellin,Urban_expansion,2024,Cultural heritage
+centralunive2024unravellin,Urban_expansion,2024,Planning policy
+cerreta2012urbanizati,Urban_expansion,2012,Slope
+cerreta2012urbanizati,Urban_expansion,2012,Aspect
+cerreta2012urbanizati,Urban_expansion,2012,Land use / Land cover
+cerreta2012urbanizati,Urban_expansion,2012,Soil type
+cerreta2012urbanizati,Urban_expansion,2012,Geology / Lithology
+cerreta2012urbanizati,Urban_expansion,2012,Proximity to water bodies
+cerreta2012urbanizati,Urban_expansion,2012,Accessibility index
+cerreta2012urbanizati,Urban_expansion,2012,Population count
+cerreta2012urbanizati,Urban_expansion,2012,Land value / price
+cerreta2012urbanizati,Urban_expansion,2012,Migration / growth rate
+cerreta2012urbanizati,Urban_expansion,2012,Biodiversity / Habitat
+cerreta2012urbanizati,Urban_expansion,2012,Erosion risk
+chandio2011ahp_a,Urban_expansion,2011,Land use / Land cover
+chandio2011ahp_a,Urban_expansion,2011,Accessibility index
+chandio2011ahp_a,Urban_expansion,2011,Population density
+chandio2011ahp_a,Urban_expansion,2011,Population count
+chandio2011ahp_a,Urban_expansion,2011,Land value / price
+chandio2011ahp_a,Urban_expansion,2011,Income level
+chandio2011ahp_a,Urban_expansion,2011,Migration / growth rate
+chandio2011ahp_a,Urban_expansion,2011,Green space proximity
+chandio2011ahp_a,Urban_expansion,2011,Biodiversity / Habitat
+chandio2011ahp,Urban_expansion,2011,Aspect
+chandio2011ahp,Urban_expansion,2011,Land use / Land cover
+chandio2011ahp,Urban_expansion,2011,Accessibility index
+chandio2011ahp,Urban_expansion,2011,Service coverage area
+chandio2011ahp,Urban_expansion,2011,Population count
+chandio2011ahp,Urban_expansion,2011,Land value / price
+chandio2011ahp,Urban_expansion,2011,Green space proximity
+chow2010consensus,Urban_expansion,2010,Slope
+chow2010consensus,Urban_expansion,2010,Elevation / DEM
+chow2010consensus,Urban_expansion,2010,Aspect
+chow2010consensus,Urban_expansion,2010,Land use / Land cover
+chow2010consensus,Urban_expansion,2010,Soil type
+chow2010consensus,Urban_expansion,2010,Distance to roads
+chow2010consensus,Urban_expansion,2010,Biodiversity / Habitat
+chow2010consensus,Urban_expansion,2010,Erosion risk
+chow2010consensus,Urban_expansion,2010,Land ownership
+dai2001geo,Urban_expansion,2001,Land use / Land cover
+dai2001geo,Urban_expansion,2001,Planning policy
+dong2008developmen,Urban_expansion,2008,Slope
+dong2008developmen,Urban_expansion,2008,Elevation / DEM
+dong2008developmen,Urban_expansion,2008,Land use / Land cover
+dong2008developmen,Urban_expansion,2008,Geology / Lithology
+dong2008developmen,Urban_expansion,2008,Road network density
+dong2008developmen,Urban_expansion,2008,Population density
+dong2008developmen,Urban_expansion,2008,Population count
+dong2008developmen,Urban_expansion,2008,Migration / growth rate
+dong2008developmen,Urban_expansion,2008,Planning policy
+du2019ecological,Urban_expansion,2019,Land use / Land cover
+du2019ecological,Urban_expansion,2019,Distance to roads
+du2019ecological,Urban_expansion,2019,Accessibility index
+du2019ecological,Urban_expansion,2019,Commercial density
+du2019ecological,Urban_expansion,2019,Biodiversity / Habitat
+du2019ecological,Urban_expansion,2019,Protected areas
+du2019ecological,Urban_expansion,2019,Exclusion / buffer zones
+du2019ecological,Urban_expansion,2019,Cultural heritage
+duan2021undergroun,Urban_expansion,2021,Slope
+duan2021undergroun,Urban_expansion,2021,Elevation / DEM
+duan2021undergroun,Urban_expansion,2021,Land use / Land cover
+duan2021undergroun,Urban_expansion,2021,Soil type
+duan2021undergroun,Urban_expansion,2021,Geology / Lithology
+duan2021undergroun,Urban_expansion,2021,Population density
+duan2021undergroun,Urban_expansion,2021,Population count
+duan2021undergroun,Urban_expansion,2021,Land value / price
+duan2021undergroun,Urban_expansion,2021,Migration / growth rate
+duan2021undergroun,Urban_expansion,2021,Seismic hazard
+duan2021undergroun,Urban_expansion,2021,Green space proximity
+duan2021undergroun,Urban_expansion,2021,Protected areas
+duan2021undergroun,Urban_expansion,2021,Exclusion / buffer zones
+duan2021undergroun,Urban_expansion,2021,Disaster risk zone
+dutta2015environmen,Urban_expansion,2015,Slope
+dutta2015environmen,Urban_expansion,2015,Land use / Land cover
+dutta2015environmen,Urban_expansion,2015,Soil type
+dutta2015environmen,Urban_expansion,2015,Proximity to water bodies
+dutta2015environmen,Urban_expansion,2015,Floodplain
+dutta2015environmen,Urban_expansion,2015,Population density
+dutta2015environmen,Urban_expansion,2015,Population count
+dutta2015environmen,Urban_expansion,2015,Land value / price
+dutta2015environmen,Urban_expansion,2015,Poverty index
+dutta2015environmen,Urban_expansion,2015,Air quality / pollution
+dutta2015environmen,Urban_expansion,2015,Noise level
+dutta2015environmen,Urban_expansion,2015,Green space proximity
+dutta2015environmen,Urban_expansion,2015,Biodiversity / Habitat
+dutta2015environmen,Urban_expansion,2015,Zoning regulations
+dutta2015environmen,Urban_expansion,2015,Cultural heritage
+dutta2015environmen,Urban_expansion,2015,Disaster risk zone
+dutta2015environmen,Urban_expansion,2015,Environmental regulation
+dutta2021modelling,Urban_expansion,2021,Slope
+dutta2021modelling,Urban_expansion,2021,Elevation / DEM
+dutta2021modelling,Urban_expansion,2021,Land use / Land cover
+dutta2021modelling,Urban_expansion,2021,Proximity to water bodies
+dutta2021modelling,Urban_expansion,2021,Accessibility index
+dutta2021modelling,Urban_expansion,2021,Travel time / distance
+dutta2021modelling,Urban_expansion,2021,Service coverage area
+dutta2021modelling,Urban_expansion,2021,Population density
+dutta2021modelling,Urban_expansion,2021,Population count
+dutta2021modelling,Urban_expansion,2021,Poverty index
+dutta2021modelling,Urban_expansion,2021,Employment / jobs
+dutta2021modelling,Urban_expansion,2021,Migration / growth rate
+dutta2021modelling,Urban_expansion,2021,Biodiversity / Habitat
+dutta2021modelling,Urban_expansion,2021,Exclusion / buffer zones
+eldemir2016geographic,Urban_expansion,2016,Aspect
+eldemir2016geographic,Urban_expansion,2016,Land use / Land cover
+eldemir2016geographic,Urban_expansion,2016,Soil type
+eldemir2016geographic,Urban_expansion,2016,Geology / Lithology
+eldemir2016geographic,Urban_expansion,2016,Accessibility index
+eldemir2016geographic,Urban_expansion,2016,Travel time / distance
+eldemir2016geographic,Urban_expansion,2016,Service coverage area
+eldemir2016geographic,Urban_expansion,2016,Population density
+eldemir2016geographic,Urban_expansion,2016,Population count
+eldemir2016geographic,Urban_expansion,2016,Income level
+eldrandaly2013exploring,Urban_expansion,2013,Slope
+eldrandaly2013exploring,Urban_expansion,2013,Land use / Land cover
+eldrandaly2013exploring,Urban_expansion,2013,Soil type
+eldrandaly2013exploring,Urban_expansion,2013,Distance to roads
+eldrandaly2013exploring,Urban_expansion,2013,Accessibility index
+eldrandaly2013exploring,Urban_expansion,2013,Population count
+eldrandaly2013exploring,Urban_expansion,2013,Erosion risk
+elghazouly2024framework,Urban_expansion,2024,Slope
+elghazouly2024framework,Urban_expansion,2024,Elevation / DEM
+elghazouly2024framework,Urban_expansion,2024,Aspect
+elghazouly2024framework,Urban_expansion,2024,Land use / Land cover
+elghazouly2024framework,Urban_expansion,2024,Soil type
+elghazouly2024framework,Urban_expansion,2024,Geology / Lithology
+elghazouly2024framework,Urban_expansion,2024,Proximity to water bodies
+elghazouly2024framework,Urban_expansion,2024,Distance to roads
+elghazouly2024framework,Urban_expansion,2024,Distance to transit stops
+elghazouly2024framework,Urban_expansion,2024,Accessibility index
+elghazouly2024framework,Urban_expansion,2024,Seismic hazard
+elghazouly2024framework,Urban_expansion,2024,Biodiversity / Habitat
+elghazouly2024framework,Urban_expansion,2024,Carbon emissions
+elghazouly2024framework,Urban_expansion,2024,Erosion risk
+elghazouly2024framework,Urban_expansion,2024,Protected areas
+fratuniversi2019geographic,Urban_expansion,2019,Slope
+fratuniversi2019geographic,Urban_expansion,2019,Elevation / DEM
+fratuniversi2019geographic,Urban_expansion,2019,Aspect
+fratuniversi2019geographic,Urban_expansion,2019,Land use / Land cover
+fratuniversi2019geographic,Urban_expansion,2019,Soil type
+fratuniversi2019geographic,Urban_expansion,2019,Geology / Lithology
+fratuniversi2019geographic,Urban_expansion,2019,Population count
+fratuniversi2019geographic,Urban_expansion,2019,Commercial density
+fratuniversi2019geographic,Urban_expansion,2019,Seismic hazard
+fratuniversi2019geographic,Urban_expansion,2019,Biodiversity / Habitat
+guechi2024sustainabl,Urban_expansion,2024,Slope
+guechi2024sustainabl,Urban_expansion,2024,Elevation / DEM
+guechi2024sustainabl,Urban_expansion,2024,Aspect
+guechi2024sustainabl,Urban_expansion,2024,Land use / Land cover
+guechi2024sustainabl,Urban_expansion,2024,Soil type
+guechi2024sustainabl,Urban_expansion,2024,Proximity to water bodies
+guechi2024sustainabl,Urban_expansion,2024,Distance to roads
+guechi2024sustainabl,Urban_expansion,2024,Accessibility index
+guechi2024sustainabl,Urban_expansion,2024,Population density
+guechi2024sustainabl,Urban_expansion,2024,Population count
+guechi2024sustainabl,Urban_expansion,2024,Land value / price
+guechi2024sustainabl,Urban_expansion,2024,Commercial density
+guechi2024sustainabl,Urban_expansion,2024,NDVI / Vegetation index
+guechi2024sustainabl,Urban_expansion,2024,Green space proximity
+guechi2024sustainabl,Urban_expansion,2024,Temperature / Thermal
+guechi2024sustainabl,Urban_expansion,2024,Planning policy
+guechi2024sustainabl,Urban_expansion,2024,Environmental regulation
+gupta2022developing,Urban_expansion,2022,Slope
+gupta2022developing,Urban_expansion,2022,Aspect
+gupta2022developing,Urban_expansion,2022,Land use / Land cover
+gupta2022developing,Urban_expansion,2022,Soil type
+gupta2022developing,Urban_expansion,2022,Proximity to water bodies
+gupta2022developing,Urban_expansion,2022,Population density
+gupta2022developing,Urban_expansion,2022,Population count
+gupta2022developing,Urban_expansion,2022,Demand density
+gupta2022developing,Urban_expansion,2022,Land value / price
+gupta2022developing,Urban_expansion,2022,Wind conditions
+gupta2022developing,Urban_expansion,2022,Temperature / Thermal
+halder2020hospital,Urban_expansion,2020,Elevation / DEM
+halder2020hospital,Urban_expansion,2020,Land use / Land cover
+halder2020hospital,Urban_expansion,2020,Soil type
+halder2020hospital,Urban_expansion,2020,Proximity to water bodies
+halder2020hospital,Urban_expansion,2020,Accessibility index
+halder2020hospital,Urban_expansion,2020,Population density
+halder2020hospital,Urban_expansion,2020,Population count
+halder2020hospital,Urban_expansion,2020,Land value / price
+halder2020hospital,Urban_expansion,2020,Migration / growth rate
+he2014empirical,Urban_expansion,2014,Slope
+he2014empirical,Urban_expansion,2014,Elevation / DEM
+he2014empirical,Urban_expansion,2014,Accessibility index
+he2014empirical,Urban_expansion,2014,Service coverage area
+he2014empirical,Urban_expansion,2014,Population density
+he2014empirical,Urban_expansion,2014,Population count
+he2014empirical,Urban_expansion,2014,Air quality / pollution
+he2014empirical,Urban_expansion,2014,Green space proximity
+he2014empirical,Urban_expansion,2014,Protected areas
+hoque2022identifica,Urban_expansion,2022,Slope
+hoque2022identifica,Urban_expansion,2022,Elevation / DEM
+hoque2022identifica,Urban_expansion,2022,Aspect
+hoque2022identifica,Urban_expansion,2022,Land use / Land cover
+hoque2022identifica,Urban_expansion,2022,Soil type
+hoque2022identifica,Urban_expansion,2022,Geology / Lithology
+hoque2022identifica,Urban_expansion,2022,Proximity to water bodies
+hoque2022identifica,Urban_expansion,2022,Distance to roads
+hoque2022identifica,Urban_expansion,2022,Accessibility index
+hoque2022identifica,Urban_expansion,2022,Service coverage area
+hoque2022identifica,Urban_expansion,2022,Population density
+hoque2022identifica,Urban_expansion,2022,Population count
+hoque2022identifica,Urban_expansion,2022,Land value / price
+hoque2022identifica,Urban_expansion,2022,Migration / growth rate
+hoque2022identifica,Urban_expansion,2022,Air quality / pollution
+hoque2022identifica,Urban_expansion,2022,Green space proximity
+hoque2022identifica,Urban_expansion,2022,Biodiversity / Habitat
+hoque2022identifica,Urban_expansion,2022,Solar radiation
+hoque2022identifica,Urban_expansion,2022,Temperature / Thermal
+hoque2022identifica,Urban_expansion,2022,Erosion risk
+ismaeel2022sustainabl,Urban_expansion,2022,Land use / Land cover
+ismaeel2022sustainabl,Urban_expansion,2022,Proximity to water bodies
+ismaeel2022sustainabl,Urban_expansion,2022,Distance to transit stops
+ismaeel2022sustainabl,Urban_expansion,2022,Parking availability
+ismaeel2022sustainabl,Urban_expansion,2022,Service coverage area
+ismaeel2022sustainabl,Urban_expansion,2022,Population density
+ismaeel2022sustainabl,Urban_expansion,2022,Population count
+ismaeel2022sustainabl,Urban_expansion,2022,Land value / price
+ismaeel2022sustainabl,Urban_expansion,2022,Green space proximity
+ismaeel2022sustainabl,Urban_expansion,2022,Biodiversity / Habitat
+ismaeel2022sustainabl,Urban_expansion,2022,Solar radiation
+ismaeel2022sustainabl,Urban_expansion,2022,Zoning regulations
+ismaeel2022sustainabl,Urban_expansion,2022,Planning policy
+ismaeel2023areas,Urban_expansion,2023,Slope
+ismaeel2023areas,Urban_expansion,2023,Elevation / DEM
+ismaeel2023areas,Urban_expansion,2023,Aspect
+ismaeel2023areas,Urban_expansion,2023,Land use / Land cover
+ismaeel2023areas,Urban_expansion,2023,Proximity to water bodies
+ismaeel2023areas,Urban_expansion,2023,Coastline proximity
+ismaeel2023areas,Urban_expansion,2023,Distance to roads
+ismaeel2023areas,Urban_expansion,2023,Accessibility index
+ismaeel2023areas,Urban_expansion,2023,Population density
+ismaeel2023areas,Urban_expansion,2023,Population count
+ismaeel2023areas,Urban_expansion,2023,Land value / price
+ismaeel2023areas,Urban_expansion,2023,Migration / growth rate
+ismaeel2023areas,Urban_expansion,2023,Landslide risk
+ismaeel2023areas,Urban_expansion,2023,Exclusion / buffer zones
+jeong2013planning,Urban_expansion,2013,Slope
+jeong2013planning,Urban_expansion,2013,Elevation / DEM
+jeong2013planning,Urban_expansion,2013,Aspect
+jeong2013planning,Urban_expansion,2013,Soil type
+jeong2013planning,Urban_expansion,2013,Geology / Lithology
+jeong2013planning,Urban_expansion,2013,Population count
+jeong2013planning,Urban_expansion,2013,Employment / jobs
+jeong2013planning,Urban_expansion,2013,Migration / growth rate
+jeong2013planning,Urban_expansion,2013,Biodiversity / Habitat
+jia2021ecological,Urban_expansion,2021,Slope
+jia2021ecological,Urban_expansion,2021,Elevation / DEM
+jia2021ecological,Urban_expansion,2021,Aspect
+jia2021ecological,Urban_expansion,2021,Land use / Land cover
+jia2021ecological,Urban_expansion,2021,Soil type
+jia2021ecological,Urban_expansion,2021,Geology / Lithology
+jia2021ecological,Urban_expansion,2021,Floodplain
+jia2021ecological,Urban_expansion,2021,Population density
+jia2021ecological,Urban_expansion,2021,Population count
+jia2021ecological,Urban_expansion,2021,Green space proximity
+jia2021ecological,Urban_expansion,2021,Biodiversity / Habitat
+jia2021ecological,Urban_expansion,2021,Carbon emissions
+jia2021ecological,Urban_expansion,2021,Temperature / Thermal
+jia2021ecological,Urban_expansion,2021,Protected areas
+jia2021ecological,Urban_expansion,2021,Exclusion / buffer zones
+kara2021predict,Urban_expansion,2021,Slope
+kara2021predict,Urban_expansion,2021,Elevation / DEM
+kara2021predict,Urban_expansion,2021,Aspect
+kara2021predict,Urban_expansion,2021,Land use / Land cover
+kara2021predict,Urban_expansion,2021,Soil type
+kara2021predict,Urban_expansion,2021,Geology / Lithology
+kara2021predict,Urban_expansion,2021,Proximity to water bodies
+kara2021predict,Urban_expansion,2021,Distance to roads
+kara2021predict,Urban_expansion,2021,Accessibility index
+kara2021predict,Urban_expansion,2021,Population count
+kara2021predict,Urban_expansion,2021,Protected areas
+kara2021predict,Urban_expansion,2021,Exclusion / buffer zones
+kara2021predict,Urban_expansion,2021,Cultural heritage
+kara2021predict,Urban_expansion,2021,Planning policy
+karalidis2024post,Urban_expansion,2024,Slope
+karalidis2024post,Urban_expansion,2024,Elevation / DEM
+karalidis2024post,Urban_expansion,2024,Land use / Land cover
+karalidis2024post,Urban_expansion,2024,Soil type
+karalidis2024post,Urban_expansion,2024,Proximity to water bodies
+karalidis2024post,Urban_expansion,2024,Accessibility index
+karalidis2024post,Urban_expansion,2024,Population count
+karalidis2024post,Urban_expansion,2024,Flood risk
+karalidis2024post,Urban_expansion,2024,Biodiversity / Habitat
+karalidis2024post,Urban_expansion,2024,Carbon emissions
+karalidis2024post,Urban_expansion,2024,Drought risk
+karalidis2024post,Urban_expansion,2024,Erosion risk
+karna2023residentia,Urban_expansion,2023,Slope
+karna2023residentia,Urban_expansion,2023,Aspect
+karna2023residentia,Urban_expansion,2023,Land use / Land cover
+karna2023residentia,Urban_expansion,2023,Soil type
+karna2023residentia,Urban_expansion,2023,Proximity to water bodies
+karna2023residentia,Urban_expansion,2023,Floodplain
+karna2023residentia,Urban_expansion,2023,Distance to roads
+karna2023residentia,Urban_expansion,2023,Accessibility index
+karna2023residentia,Urban_expansion,2023,Population density
+karna2023residentia,Urban_expansion,2023,Population count
+karna2023residentia,Urban_expansion,2023,Land value / price
+karna2023residentia,Urban_expansion,2023,Poverty index
+karna2023residentia,Urban_expansion,2023,Migration / growth rate
+karna2023residentia,Urban_expansion,2023,Governance quality
+karna2023residentia,Urban_expansion,2023,Planning policy
+kaur2023sustainabi,Urban_expansion,2023,Slope
+kaur2023sustainabi,Urban_expansion,2023,Aspect
+kaur2023sustainabi,Urban_expansion,2023,Land use / Land cover
+kaur2023sustainabi,Urban_expansion,2023,Soil type
+kaur2023sustainabi,Urban_expansion,2023,Proximity to water bodies
+kaur2023sustainabi,Urban_expansion,2023,Accessibility index
+kaur2023sustainabi,Urban_expansion,2023,Population density
+kaur2023sustainabi,Urban_expansion,2023,Population count
+kaur2023sustainabi,Urban_expansion,2023,Land value / price
+kaur2023sustainabi,Urban_expansion,2023,Employment / jobs
+kaur2023sustainabi,Urban_expansion,2023,Biodiversity / Habitat
+kaur2023sustainabi,Urban_expansion,2023,Solar radiation
+kaur2023sustainabi,Urban_expansion,2023,Wind conditions
+kaur2023sustainabi,Urban_expansion,2023,Erosion risk
+kaur2023sustainabi,Urban_expansion,2023,Cultural heritage
+kayitete2025applying,Urban_expansion,2025,Slope
+kayitete2025applying,Urban_expansion,2025,Elevation / DEM
+kayitete2025applying,Urban_expansion,2025,Land use / Land cover
+kayitete2025applying,Urban_expansion,2025,Proximity to water bodies
+kayitete2025applying,Urban_expansion,2025,Distance to roads
+kayitete2025applying,Urban_expansion,2025,Accessibility index
+kayitete2025applying,Urban_expansion,2025,Population density
+kayitete2025applying,Urban_expansion,2025,Population count
+kayitete2025applying,Urban_expansion,2025,Income level
+kayitete2025applying,Urban_expansion,2025,Employment / jobs
+kayitete2025applying,Urban_expansion,2025,Migration / growth rate
+kayitete2025applying,Urban_expansion,2025,Flood risk
+kayitete2025applying,Urban_expansion,2025,Air quality / pollution
+kayitete2025applying,Urban_expansion,2025,NDVI / Vegetation index
+kayitete2025applying,Urban_expansion,2025,Green space proximity
+kayitete2025applying,Urban_expansion,2025,Biodiversity / Habitat
+kayitete2025applying,Urban_expansion,2025,Carbon emissions
+kayitete2025applying,Urban_expansion,2025,Temperature / Thermal
+kayitete2025applying,Urban_expansion,2025,Erosion risk
+kayitete2025applying,Urban_expansion,2025,Land ownership
+kiberet2025integratin,Urban_expansion,2025,Slope
+kiberet2025integratin,Urban_expansion,2025,Elevation / DEM
+kiberet2025integratin,Urban_expansion,2025,Land use / Land cover
+kiberet2025integratin,Urban_expansion,2025,Soil type
+kiberet2025integratin,Urban_expansion,2025,Geology / Lithology
+kiberet2025integratin,Urban_expansion,2025,Proximity to water bodies
+kiberet2025integratin,Urban_expansion,2025,Distance to roads
+kiberet2025integratin,Urban_expansion,2025,Accessibility index
+kiberet2025integratin,Urban_expansion,2025,Population density
+kiberet2025integratin,Urban_expansion,2025,Population count
+kiberet2025integratin,Urban_expansion,2025,Land value / price
+kiberet2025integratin,Urban_expansion,2025,Commercial density
+kiberet2025integratin,Urban_expansion,2025,Migration / growth rate
+kiberet2025integratin,Urban_expansion,2025,Air quality / pollution
+kiberet2025integratin,Urban_expansion,2025,Green space proximity
+kiberet2025integratin,Urban_expansion,2025,Biodiversity / Habitat
+kiberet2025integratin,Urban_expansion,2025,Temperature / Thermal
+kiberet2025integratin,Urban_expansion,2025,Cultural heritage
+kiberet2025integratin,Urban_expansion,2025,Governance quality
+kiberet2025integratin,Urban_expansion,2025,Planning policy
+klc2023ahp,Urban_expansion,2023,Slope
+klc2023ahp,Urban_expansion,2023,Elevation / DEM
+klc2023ahp,Urban_expansion,2023,Aspect
+klc2023ahp,Urban_expansion,2023,Land use / Land cover
+klc2023ahp,Urban_expansion,2023,Soil type
+klc2023ahp,Urban_expansion,2023,Distance to transit stops
+klc2023ahp,Urban_expansion,2023,Accessibility index
+klc2023ahp,Urban_expansion,2023,Service coverage area
+klc2023ahp,Urban_expansion,2023,Population count
+klc2023ahp,Urban_expansion,2023,Land value / price
+klc2023ahp,Urban_expansion,2023,Poverty index
+klc2023ahp,Urban_expansion,2023,Migration / growth rate
+klc2023ahp,Urban_expansion,2023,Landslide risk
+klc2023ahp,Urban_expansion,2023,Solar radiation
+klc2023ahp,Urban_expansion,2023,Wind conditions
+klc2023ahp,Urban_expansion,2023,Erosion risk
+klc2023ahp,Urban_expansion,2023,Disaster risk zone
+krishnaveni2020managing,Urban_expansion,2020,Slope
+krishnaveni2020managing,Urban_expansion,2020,Elevation / DEM
+krishnaveni2020managing,Urban_expansion,2020,Land use / Land cover
+krishnaveni2020managing,Urban_expansion,2020,Proximity to water bodies
+krishnaveni2020managing,Urban_expansion,2020,Distance to roads
+krishnaveni2020managing,Urban_expansion,2020,Population density
+krishnaveni2020managing,Urban_expansion,2020,Population count
+krishnaveni2020managing,Urban_expansion,2020,Land value / price
+krishnaveni2020managing,Urban_expansion,2020,Employment / jobs
+krishnaveni2020managing,Urban_expansion,2020,Migration / growth rate
+krishnaveni2020managing,Urban_expansion,2020,NDVI / Vegetation index
+krishnaveni2020managing,Urban_expansion,2020,Temperature / Thermal
+krishnaveni2020managing,Urban_expansion,2020,Exclusion / buffer zones
+kumar2014comparison,Urban_expansion,2014,Slope
+kumar2014comparison,Urban_expansion,2014,Aspect
+kumar2014comparison,Urban_expansion,2014,Land use / Land cover
+kumar2014comparison,Urban_expansion,2014,Distance to roads
+kumar2014comparison,Urban_expansion,2014,Accessibility index
+kumar2014comparison,Urban_expansion,2014,Land value / price
+kumar2014comparison,Urban_expansion,2014,Exclusion / buffer zones
+kumar2014comparison,Urban_expansion,2014,Environmental regulation
+kuznichenko2019suitable,Urban_expansion,2019,Slope
+kuznichenko2019suitable,Urban_expansion,2019,Elevation / DEM
+kuznichenko2019suitable,Urban_expansion,2019,Aspect
+kuznichenko2019suitable,Urban_expansion,2019,Land use / Land cover
+kuznichenko2019suitable,Urban_expansion,2019,Soil type
+kuznichenko2019suitable,Urban_expansion,2019,Geology / Lithology
+kuznichenko2019suitable,Urban_expansion,2019,Proximity to water bodies
+kuznichenko2019suitable,Urban_expansion,2019,Population count
+kuznichenko2019suitable,Urban_expansion,2019,Employment / jobs
+kuznichenko2019suitable,Urban_expansion,2019,Migration / growth rate
+kuznichenko2019suitable,Urban_expansion,2019,Seismic hazard
+kuznichenko2019suitable,Urban_expansion,2019,Landslide risk
+kuznichenko2019suitable,Urban_expansion,2019,Green space proximity
+kuznichenko2019suitable,Urban_expansion,2019,Biodiversity / Habitat
+kuznichenko2019suitable,Urban_expansion,2019,Protected areas
+levend2023ahp,Urban_expansion,2023,Slope
+levend2023ahp,Urban_expansion,2023,Aspect
+levend2023ahp,Urban_expansion,2023,Land use / Land cover
+levend2023ahp,Urban_expansion,2023,Soil type
+levend2023ahp,Urban_expansion,2023,Geology / Lithology
+levend2023ahp,Urban_expansion,2023,Proximity to water bodies
+levend2023ahp,Urban_expansion,2023,Accessibility index
+levend2023ahp,Urban_expansion,2023,Population count
+levend2023ahp,Urban_expansion,2023,Land value / price
+levend2023ahp,Urban_expansion,2023,Migration / growth rate
+levend2023ahp,Urban_expansion,2023,Landslide risk
+levend2023ahp,Urban_expansion,2023,Solar radiation
+levend2023ahp,Urban_expansion,2023,Protected areas
+levend2023ahp,Urban_expansion,2023,Land ownership
+li2018green,Urban_expansion,2018,Slope
+li2018green,Urban_expansion,2018,Elevation / DEM
+li2018green,Urban_expansion,2018,Land use / Land cover
+li2018green,Urban_expansion,2018,Soil type
+li2018green,Urban_expansion,2018,Accessibility index
+li2018green,Urban_expansion,2018,Population count
+li2018green,Urban_expansion,2018,Land value / price
+li2018green,Urban_expansion,2018,Air quality / pollution
+li2018green,Urban_expansion,2018,NDVI / Vegetation index
+li2018green,Urban_expansion,2018,Green space proximity
+li2018green,Urban_expansion,2018,Biodiversity / Habitat
+li2018green,Urban_expansion,2018,Temperature / Thermal
+li2018green,Urban_expansion,2018,Cultural heritage
+li2022parks,Urban_expansion,2022,Slope
+li2022parks,Urban_expansion,2022,Elevation / DEM
+li2022parks,Urban_expansion,2022,Aspect
+li2022parks,Urban_expansion,2022,Land use / Land cover
+li2022parks,Urban_expansion,2022,Soil type
+li2022parks,Urban_expansion,2022,Distance to transit stops
+li2022parks,Urban_expansion,2022,Accessibility index
+li2022parks,Urban_expansion,2022,Travel time / distance
+li2022parks,Urban_expansion,2022,Population count
+li2022parks,Urban_expansion,2022,Land value / price
+li2022parks,Urban_expansion,2022,Landslide risk
+li2022parks,Urban_expansion,2022,Air quality / pollution
+li2022parks,Urban_expansion,2022,Noise level
+li2022parks,Urban_expansion,2022,NDVI / Vegetation index
+li2022parks,Urban_expansion,2022,Green space proximity
+li2022parks,Urban_expansion,2022,Biodiversity / Habitat
+li2022parks,Urban_expansion,2022,Temperature / Thermal
+li2022parks,Urban_expansion,2022,Erosion risk
+li2022parks,Urban_expansion,2022,Protected areas
+li2022parks,Urban_expansion,2022,Planning policy
+liladharrane2023identifica,Urban_expansion,2023,Slope
+liladharrane2023identifica,Urban_expansion,2023,Elevation / DEM
+liladharrane2023identifica,Urban_expansion,2023,Aspect
+liladharrane2023identifica,Urban_expansion,2023,Land use / Land cover
+liladharrane2023identifica,Urban_expansion,2023,Soil type
+liladharrane2023identifica,Urban_expansion,2023,Geology / Lithology
+liladharrane2023identifica,Urban_expansion,2023,Proximity to water bodies
+liladharrane2023identifica,Urban_expansion,2023,Drainage density
+liladharrane2023identifica,Urban_expansion,2023,Distance to roads
+liladharrane2023identifica,Urban_expansion,2023,Distance to railways
+liladharrane2023identifica,Urban_expansion,2023,Distance to transit stops
+liladharrane2023identifica,Urban_expansion,2023,Accessibility index
+liladharrane2023identifica,Urban_expansion,2023,Population density
+liladharrane2023identifica,Urban_expansion,2023,Population count
+liladharrane2023identifica,Urban_expansion,2023,Employment / jobs
+liladharrane2023identifica,Urban_expansion,2023,Migration / growth rate
+liladharrane2023identifica,Urban_expansion,2023,Flood risk
+liladharrane2023identifica,Urban_expansion,2023,Landslide risk
+liladharrane2023identifica,Urban_expansion,2023,Air quality / pollution
+liladharrane2023identifica,Urban_expansion,2023,NDVI / Vegetation index
+liladharrane2023identifica,Urban_expansion,2023,Biodiversity / Habitat
+liladharrane2023identifica,Urban_expansion,2023,Carbon emissions
+liladharrane2023identifica,Urban_expansion,2023,Solar radiation
+liladharrane2023identifica,Urban_expansion,2023,Wind conditions
+liladharrane2023identifica,Urban_expansion,2023,Erosion risk
+liladharrane2023identifica,Urban_expansion,2023,Exclusion / buffer zones
+liladharrane2023identifica,Urban_expansion,2023,Planning policy
+liladharrane2024delineatio,Urban_expansion,2024,Elevation / DEM
+liladharrane2024delineatio,Urban_expansion,2024,Aspect
+liladharrane2024delineatio,Urban_expansion,2024,Land use / Land cover
+liladharrane2024delineatio,Urban_expansion,2024,Soil type
+liladharrane2024delineatio,Urban_expansion,2024,Geology / Lithology
+liladharrane2024delineatio,Urban_expansion,2024,Proximity to water bodies
+liladharrane2024delineatio,Urban_expansion,2024,Distance to roads
+liladharrane2024delineatio,Urban_expansion,2024,Accessibility index
+liladharrane2024delineatio,Urban_expansion,2024,Population density
+liladharrane2024delineatio,Urban_expansion,2024,Population count
+liladharrane2024delineatio,Urban_expansion,2024,Migration / growth rate
+liladharrane2024delineatio,Urban_expansion,2024,Landslide risk
+liladharrane2024delineatio,Urban_expansion,2024,Air quality / pollution
+liladharrane2024delineatio,Urban_expansion,2024,NDVI / Vegetation index
+liladharrane2024delineatio,Urban_expansion,2024,Green space proximity
+liladharrane2024delineatio,Urban_expansion,2024,Biodiversity / Habitat
+liladharrane2024delineatio,Urban_expansion,2024,Temperature / Thermal
+liladharrane2024delineatio,Urban_expansion,2024,Erosion risk
+mahmood2023ahp,Urban_expansion,2023,Elevation / DEM
+mahmood2023ahp,Urban_expansion,2023,Aspect
+mahmood2023ahp,Urban_expansion,2023,Land use / Land cover
+mahmood2023ahp,Urban_expansion,2023,Geology / Lithology
+mahmood2023ahp,Urban_expansion,2023,Proximity to water bodies
+mahmood2023ahp,Urban_expansion,2023,Accessibility index
+mahmood2023ahp,Urban_expansion,2023,Population density
+mahmood2023ahp,Urban_expansion,2023,Population count
+mahmood2023ahp,Urban_expansion,2023,Land value / price
+mahmood2023ahp,Urban_expansion,2023,Migration / growth rate
+mahmood2023ahp,Urban_expansion,2023,Flood risk
+mahmood2023ahp,Urban_expansion,2023,Landslide risk
+mahmood2023ahp,Urban_expansion,2023,Noise level
+mahmood2023ahp,Urban_expansion,2023,Green space proximity
+mahmood2023ahp,Urban_expansion,2023,Exclusion / buffer zones
+mallick2022support,Urban_expansion,2022,Slope
+mallick2022support,Urban_expansion,2022,Elevation / DEM
+mallick2022support,Urban_expansion,2022,Aspect
+mallick2022support,Urban_expansion,2022,Land use / Land cover
+mallick2022support,Urban_expansion,2022,Soil type
+mallick2022support,Urban_expansion,2022,Geology / Lithology
+mallick2022support,Urban_expansion,2022,Proximity to water bodies
+mallick2022support,Urban_expansion,2022,Drainage density
+mallick2022support,Urban_expansion,2022,Distance to roads
+mallick2022support,Urban_expansion,2022,Accessibility index
+mallick2022support,Urban_expansion,2022,Distance to airports
+mallick2022support,Urban_expansion,2022,Travel time / distance
+mallick2022support,Urban_expansion,2022,Population count
+mallick2022support,Urban_expansion,2022,School proximity
+mallick2022support,Urban_expansion,2022,Migration / growth rate
+mallick2022support,Urban_expansion,2022,Landslide risk
+mallick2022support,Urban_expansion,2022,NDVI / Vegetation index
+mallick2022support,Urban_expansion,2022,Green space proximity
+mallick2022support,Urban_expansion,2022,Biodiversity / Habitat
+mallick2022support,Urban_expansion,2022,Erosion risk
+mallick2022support,Urban_expansion,2022,Protected areas
+mallick2022support,Urban_expansion,2022,Exclusion / buffer zones
+mallick2022support,Urban_expansion,2022,Disaster risk zone
+mallick2022support,Urban_expansion,2022,Environmental regulation
+mishra2019geo,Urban_expansion,2019,Aspect
+mishra2019geo,Urban_expansion,2019,Land use / Land cover
+mishra2019geo,Urban_expansion,2019,Road network density
+mishra2019geo,Urban_expansion,2019,Accessibility index
+mishra2019geo,Urban_expansion,2019,Travel time / distance
+mishra2019geo,Urban_expansion,2019,Service coverage area
+mishra2019geo,Urban_expansion,2019,Population density
+mishra2019geo,Urban_expansion,2019,Population count
+mishra2019geo,Urban_expansion,2019,Income level
+mishra2019geo,Urban_expansion,2019,Poverty index
+mishra2019geo,Urban_expansion,2019,Employment / jobs
+mobarak2022assessing,Urban_expansion,2022,Slope
+mobarak2022assessing,Urban_expansion,2022,Elevation / DEM
+mobarak2022assessing,Urban_expansion,2022,Aspect
+mobarak2022assessing,Urban_expansion,2022,Land use / Land cover
+mobarak2022assessing,Urban_expansion,2022,Soil type
+mobarak2022assessing,Urban_expansion,2022,Proximity to water bodies
+mobarak2022assessing,Urban_expansion,2022,Topographic Wetness Index
+mobarak2022assessing,Urban_expansion,2022,Drainage density
+mobarak2022assessing,Urban_expansion,2022,Accessibility index
+mobarak2022assessing,Urban_expansion,2022,Service coverage area
+mobarak2022assessing,Urban_expansion,2022,Population count
+mobarak2022assessing,Urban_expansion,2022,Land value / price
+mobarak2022assessing,Urban_expansion,2022,Poverty index
+mobarak2022assessing,Urban_expansion,2022,Employment / jobs
+mobarak2022assessing,Urban_expansion,2022,Air quality / pollution
+mobarak2022assessing,Urban_expansion,2022,NDVI / Vegetation index
+mobarak2022assessing,Urban_expansion,2022,Green space proximity
+mobarak2022assessing,Urban_expansion,2022,Biodiversity / Habitat
+mobarak2022assessing,Urban_expansion,2022,Carbon emissions
+mobarak2022assessing,Urban_expansion,2022,Wind conditions
+mobarak2022assessing,Urban_expansion,2022,Temperature / Thermal
+mobarak2022assessing,Urban_expansion,2022,Drought risk
+mobarak2022assessing,Urban_expansion,2022,Cultural heritage
+mokhtar2023geospatial,Urban_expansion,2023,Aspect
+mokhtar2023geospatial,Urban_expansion,2023,Land use / Land cover
+mokhtar2023geospatial,Urban_expansion,2023,Accessibility index
+mokhtar2023geospatial,Urban_expansion,2023,Travel time / distance
+mokhtar2023geospatial,Urban_expansion,2023,Population count
+mokhtar2023geospatial,Urban_expansion,2023,Land value / price
+mokhtar2023geospatial,Urban_expansion,2023,School proximity
+mokhtar2023geospatial,Urban_expansion,2023,Commercial density
+mokhtar2023geospatial,Urban_expansion,2023,Landslide risk
+mokhtar2023geospatial,Urban_expansion,2023,Green space proximity
+mokhtar2023geospatial,Urban_expansion,2023,Zoning regulations
+montgomery2016comparison,Urban_expansion,2016,Slope
+montgomery2016comparison,Urban_expansion,2016,Elevation / DEM
+montgomery2016comparison,Urban_expansion,2016,Aspect
+montgomery2016comparison,Urban_expansion,2016,Land use / Land cover
+montgomery2016comparison,Urban_expansion,2016,Accessibility index
+montgomery2016comparison,Urban_expansion,2016,Population density
+montgomery2016comparison,Urban_expansion,2016,Population count
+montgomery2016comparison,Urban_expansion,2016,Land value / price
+montgomery2016comparison,Urban_expansion,2016,Income level
+montgomery2016comparison,Urban_expansion,2016,Employment / jobs
+montgomery2016comparison,Urban_expansion,2016,Landslide risk
+montgomery2016comparison,Urban_expansion,2016,Biodiversity / Habitat
+morales2021establishm,Urban_expansion,2021,Slope
+morales2021establishm,Urban_expansion,2021,Elevation / DEM
+morales2021establishm,Urban_expansion,2021,Aspect
+morales2021establishm,Urban_expansion,2021,Land use / Land cover
+morales2021establishm,Urban_expansion,2021,Soil type
+morales2021establishm,Urban_expansion,2021,Proximity to water bodies
+morales2021establishm,Urban_expansion,2021,Floodplain
+morales2021establishm,Urban_expansion,2021,Drainage density
+morales2021establishm,Urban_expansion,2021,Distance to roads
+morales2021establishm,Urban_expansion,2021,Accessibility index
+morales2021establishm,Urban_expansion,2021,Population count
+morales2021establishm,Urban_expansion,2021,Commercial density
+morales2021establishm,Urban_expansion,2021,Migration / growth rate
+morales2021establishm,Urban_expansion,2021,Landslide risk
+morales2021establishm,Urban_expansion,2021,Biodiversity / Habitat
+morales2021establishm,Urban_expansion,2021,Erosion risk
+morales2021establishm,Urban_expansion,2021,Protected areas
+mosadeghi2015comparison,Urban_expansion,2015,Slope
+mosadeghi2015comparison,Urban_expansion,2015,Land use / Land cover
+mosadeghi2015comparison,Urban_expansion,2015,Soil type
+mosadeghi2015comparison,Urban_expansion,2015,Proximity to water bodies
+mosadeghi2015comparison,Urban_expansion,2015,Floodplain
+mosadeghi2015comparison,Urban_expansion,2015,Accessibility index
+mosadeghi2015comparison,Urban_expansion,2015,Population count
+mosadeghi2015comparison,Urban_expansion,2015,Land value / price
+mosadeghi2015comparison,Urban_expansion,2015,Commercial density
+mosadeghi2015comparison,Urban_expansion,2015,Migration / growth rate
+mosadeghi2015comparison,Urban_expansion,2015,Biodiversity / Habitat
+mosadeghi2015comparison,Urban_expansion,2015,Protected areas
+mosadeghi2015comparison,Urban_expansion,2015,Planning policy
+mundhe2023situ,Urban_expansion,2023,Slope
+mundhe2023situ,Urban_expansion,2023,Elevation / DEM
+mundhe2023situ,Urban_expansion,2023,Land use / Land cover
+mundhe2023situ,Urban_expansion,2023,Soil type
+mundhe2023situ,Urban_expansion,2023,Proximity to water bodies
+mundhe2023situ,Urban_expansion,2023,Drainage density
+mundhe2023situ,Urban_expansion,2023,Accessibility index
+mundhe2023situ,Urban_expansion,2023,Population density
+mundhe2023situ,Urban_expansion,2023,Population count
+mundhe2023situ,Urban_expansion,2023,Land value / price
+mundhe2023situ,Urban_expansion,2023,Poverty index
+mundhe2023situ,Urban_expansion,2023,Employment / jobs
+mundhe2023situ,Urban_expansion,2023,Migration / growth rate
+mundhe2023situ,Urban_expansion,2023,Biodiversity / Habitat
+mundhe2023situ,Urban_expansion,2023,Land ownership
+okten2021residentia,Urban_expansion,2021,Slope
+okten2021residentia,Urban_expansion,2021,Aspect
+okten2021residentia,Urban_expansion,2021,Land use / Land cover
+okten2021residentia,Urban_expansion,2021,Soil type
+okten2021residentia,Urban_expansion,2021,Floodplain
+okten2021residentia,Urban_expansion,2021,Population count
+okten2021residentia,Urban_expansion,2021,Employment / jobs
+okten2021residentia,Urban_expansion,2021,Migration / growth rate
+okten2021residentia,Urban_expansion,2021,Protected areas
+okten2021residentia,Urban_expansion,2021,Exclusion / buffer zones
+othman2021geographic,Urban_expansion,2021,Aspect
+othman2021geographic,Urban_expansion,2021,Land use / Land cover
+othman2021geographic,Urban_expansion,2021,Proximity to water bodies
+othman2021geographic,Urban_expansion,2021,Distance to roads
+othman2021geographic,Urban_expansion,2021,Accessibility index
+othman2021geographic,Urban_expansion,2021,Population count
+othman2021geographic,Urban_expansion,2021,Land value / price
+othman2021geographic,Urban_expansion,2021,Commercial density
+othman2021geographic,Urban_expansion,2021,Migration / growth rate
+othman2021geographic,Urban_expansion,2021,Planning policy
+park2011prediction,Urban_expansion,2011,Slope
+park2011prediction,Urban_expansion,2011,Elevation / DEM
+park2011prediction,Urban_expansion,2011,Aspect
+park2011prediction,Urban_expansion,2011,Land use / Land cover
+park2011prediction,Urban_expansion,2011,Geology / Lithology
+park2011prediction,Urban_expansion,2011,Road network density
+park2011prediction,Urban_expansion,2011,Population density
+park2011prediction,Urban_expansion,2011,Population count
+park2011prediction,Urban_expansion,2011,Land value / price
+park2011prediction,Urban_expansion,2011,Landslide risk
+park2011prediction,Urban_expansion,2011,Environmental regulation
+parry2018ahp,Urban_expansion,2018,Slope
+parry2018ahp,Urban_expansion,2018,Elevation / DEM
+parry2018ahp,Urban_expansion,2018,Aspect
+parry2018ahp,Urban_expansion,2018,Land use / Land cover
+parry2018ahp,Urban_expansion,2018,Proximity to water bodies
+parry2018ahp,Urban_expansion,2018,Accessibility index
+parry2018ahp,Urban_expansion,2018,Population count
+parry2018ahp,Urban_expansion,2018,Poverty index
+parry2018ahp,Urban_expansion,2018,Migration / growth rate
+parry2018ahp,Urban_expansion,2018,Biodiversity / Habitat
+parry2018ahp,Urban_expansion,2018,Planning policy
+peng2018undergroun,Urban_expansion,2018,Slope
+peng2018undergroun,Urban_expansion,2018,Elevation / DEM
+peng2018undergroun,Urban_expansion,2018,Land use / Land cover
+peng2018undergroun,Urban_expansion,2018,Soil type
+peng2018undergroun,Urban_expansion,2018,Geology / Lithology
+peng2018undergroun,Urban_expansion,2018,Proximity to water bodies
+peng2018undergroun,Urban_expansion,2018,Distance to transit stops
+peng2018undergroun,Urban_expansion,2018,Population density
+peng2018undergroun,Urban_expansion,2018,Population count
+peng2018undergroun,Urban_expansion,2018,Land value / price
+peng2018undergroun,Urban_expansion,2018,Commercial density
+peng2018undergroun,Urban_expansion,2018,Green space proximity
+peng2018undergroun,Urban_expansion,2018,Protected areas
+pokhrel2019green,Urban_expansion,2019,Slope
+pokhrel2019green,Urban_expansion,2019,Elevation / DEM
+pokhrel2019green,Urban_expansion,2019,Aspect
+pokhrel2019green,Urban_expansion,2019,Land use / Land cover
+pokhrel2019green,Urban_expansion,2019,Soil type
+pokhrel2019green,Urban_expansion,2019,Proximity to water bodies
+pokhrel2019green,Urban_expansion,2019,Distance to roads
+pokhrel2019green,Urban_expansion,2019,Accessibility index
+pokhrel2019green,Urban_expansion,2019,Service coverage area
+pokhrel2019green,Urban_expansion,2019,Population density
+pokhrel2019green,Urban_expansion,2019,Population count
+pokhrel2019green,Urban_expansion,2019,Migration / growth rate
+pokhrel2019green,Urban_expansion,2019,Air quality / pollution
+pokhrel2019green,Urban_expansion,2019,Green space proximity
+pokhrel2019green,Urban_expansion,2019,Biodiversity / Habitat
+pokhrel2019green,Urban_expansion,2019,Carbon emissions
+pokhrel2019green,Urban_expansion,2019,Climate risk
+pokhrel2019green,Urban_expansion,2019,Disaster risk zone
+prasetyo2018public,Urban_expansion,2018,Aspect
+prasetyo2018public,Urban_expansion,2018,Land use / Land cover
+prasetyo2018public,Urban_expansion,2018,Soil type
+prasetyo2018public,Urban_expansion,2018,Population density
+prasetyo2018public,Urban_expansion,2018,Population count
+prasetyo2018public,Urban_expansion,2018,Social vulnerability
+prasetyo2018public,Urban_expansion,2018,Flood risk
+prasetyo2018public,Urban_expansion,2018,Landslide risk
+prasetyo2018public,Urban_expansion,2018,Green space proximity
+prasetyo2018public,Urban_expansion,2018,Biodiversity / Habitat
+prasetyo2018public,Urban_expansion,2018,Solar radiation
+prasetyo2018public,Urban_expansion,2018,Wind conditions
+rahman2022sustainabl,Urban_expansion,2022,Slope
+rahman2022sustainabl,Urban_expansion,2022,Elevation / DEM
+rahman2022sustainabl,Urban_expansion,2022,Land use / Land cover
+rahman2022sustainabl,Urban_expansion,2022,Soil type
+rahman2022sustainabl,Urban_expansion,2022,Proximity to water bodies
+rahman2022sustainabl,Urban_expansion,2022,Distance to roads
+rahman2022sustainabl,Urban_expansion,2022,Accessibility index
+rahman2022sustainabl,Urban_expansion,2022,Population count
+rahman2022sustainabl,Urban_expansion,2022,Land value / price
+rahman2022sustainabl,Urban_expansion,2022,Migration / growth rate
+rahman2022sustainabl,Urban_expansion,2022,Air quality / pollution
+rahman2022sustainabl,Urban_expansion,2022,Biodiversity / Habitat
+rahman2022sustainabl,Urban_expansion,2022,Temperature / Thermal
+rahman2022sustainabl,Urban_expansion,2022,Exclusion / buffer zones
+ramadan2021geospatial,Urban_expansion,2021,Slope
+ramadan2021geospatial,Urban_expansion,2021,Elevation / DEM
+ramadan2021geospatial,Urban_expansion,2021,Aspect
+ramadan2021geospatial,Urban_expansion,2021,Land use / Land cover
+ramadan2021geospatial,Urban_expansion,2021,Soil type
+ramadan2021geospatial,Urban_expansion,2021,Geology / Lithology
+ramadan2021geospatial,Urban_expansion,2021,Proximity to water bodies
+ramadan2021geospatial,Urban_expansion,2021,Distance to roads
+ramadan2021geospatial,Urban_expansion,2021,Distance to railways
+ramadan2021geospatial,Urban_expansion,2021,Accessibility index
+ramadan2021geospatial,Urban_expansion,2021,Population density
+ramadan2021geospatial,Urban_expansion,2021,Population count
+ramadan2021geospatial,Urban_expansion,2021,Migration / growth rate
+ramadan2021geospatial,Urban_expansion,2021,Noise level
+ramadan2021geospatial,Urban_expansion,2021,Biodiversity / Habitat
+ramadan2021geospatial,Urban_expansion,2021,Exclusion / buffer zones
+rashid2018capabiliti,Urban_expansion,2018,Proximity to water bodies
+rashid2018capabiliti,Urban_expansion,2018,Accessibility index
+rashid2018capabiliti,Urban_expansion,2018,Population count
+rashid2018capabiliti,Urban_expansion,2018,Poverty index
+rashid2018capabiliti,Urban_expansion,2018,Employment / jobs
+rashid2018capabiliti,Urban_expansion,2018,Commercial density
+rashid2018capabiliti,Urban_expansion,2018,Migration / growth rate
+romano2015mapping,Urban_expansion,2015,Slope
+romano2015mapping,Urban_expansion,2015,Elevation / DEM
+romano2015mapping,Urban_expansion,2015,Aspect
+romano2015mapping,Urban_expansion,2015,Land use / Land cover
+romano2015mapping,Urban_expansion,2015,Geology / Lithology
+romano2015mapping,Urban_expansion,2015,Population count
+romano2015mapping,Urban_expansion,2015,Employment / jobs
+romano2015mapping,Urban_expansion,2015,Migration / growth rate
+romano2015mapping,Urban_expansion,2015,Biodiversity / Habitat
+romano2015mapping,Urban_expansion,2015,Drought risk
+romano2015mapping,Urban_expansion,2015,Protected areas
+romano2015mapping,Urban_expansion,2015,Exclusion / buffer zones
+rovelli2020railways,Urban_expansion,2020,Elevation / DEM
+rovelli2020railways,Urban_expansion,2020,Land use / Land cover
+rovelli2020railways,Urban_expansion,2020,Proximity to water bodies
+rovelli2020railways,Urban_expansion,2020,Distance to railways
+rovelli2020railways,Urban_expansion,2020,Distance to transit stops
+rovelli2020railways,Urban_expansion,2020,Accessibility index
+rovelli2020railways,Urban_expansion,2020,Service coverage area
+rovelli2020railways,Urban_expansion,2020,Population count
+rovelli2020railways,Urban_expansion,2020,Green space proximity
+rovelli2020railways,Urban_expansion,2020,Biodiversity / Habitat
+rovelli2020railways,Urban_expansion,2020,Protected areas
+rovelli2020railways,Urban_expansion,2020,Exclusion / buffer zones
+rovelli2020railways,Urban_expansion,2020,Cultural heritage
+saha2021identify,Urban_expansion,2021,Slope
+saha2021identify,Urban_expansion,2021,Elevation / DEM
+saha2021identify,Urban_expansion,2021,Land use / Land cover
+saha2021identify,Urban_expansion,2021,Soil type
+saha2021identify,Urban_expansion,2021,Geology / Lithology
+saha2021identify,Urban_expansion,2021,Proximity to water bodies
+saha2021identify,Urban_expansion,2021,Distance to roads
+saha2021identify,Urban_expansion,2021,Accessibility index
+saha2021identify,Urban_expansion,2021,Population density
+saha2021identify,Urban_expansion,2021,Population count
+saha2021identify,Urban_expansion,2021,Land value / price
+saha2021identify,Urban_expansion,2021,Commercial density
+saha2021identify,Urban_expansion,2021,Migration / growth rate
+saha2021identify,Urban_expansion,2021,Exclusion / buffer zones
+sahin2024remote,Urban_expansion,2024,Slope
+sahin2024remote,Urban_expansion,2024,Elevation / DEM
+sahin2024remote,Urban_expansion,2024,Aspect
+sahin2024remote,Urban_expansion,2024,Land use / Land cover
+sahin2024remote,Urban_expansion,2024,Soil type
+sahin2024remote,Urban_expansion,2024,Geology / Lithology
+sahin2024remote,Urban_expansion,2024,Proximity to water bodies
+sahin2024remote,Urban_expansion,2024,Coastline proximity
+sahin2024remote,Urban_expansion,2024,Distance to roads
+sahin2024remote,Urban_expansion,2024,Distance to transit stops
+sahin2024remote,Urban_expansion,2024,Accessibility index
+sahin2024remote,Urban_expansion,2024,Population count
+sahin2024remote,Urban_expansion,2024,Land value / price
+sahin2024remote,Urban_expansion,2024,Income level
+sahin2024remote,Urban_expansion,2024,Employment / jobs
+sahin2024remote,Urban_expansion,2024,Migration / growth rate
+sahin2024remote,Urban_expansion,2024,Seismic hazard
+sahin2024remote,Urban_expansion,2024,NDVI / Vegetation index
+sahin2024remote,Urban_expansion,2024,Biodiversity / Habitat
+sahin2024remote,Urban_expansion,2024,Zoning regulations
+sahin2024remote,Urban_expansion,2024,Planning policy
+salamatnia2019temporal,Urban_expansion,2019,Slope
+salamatnia2019temporal,Urban_expansion,2019,Elevation / DEM
+salamatnia2019temporal,Urban_expansion,2019,Aspect
+salamatnia2019temporal,Urban_expansion,2019,Land use / Land cover
+salamatnia2019temporal,Urban_expansion,2019,Soil type
+salamatnia2019temporal,Urban_expansion,2019,Geology / Lithology
+salamatnia2019temporal,Urban_expansion,2019,Proximity to water bodies
+salamatnia2019temporal,Urban_expansion,2019,Population count
+salamatnia2019temporal,Urban_expansion,2019,Migration / growth rate
+salamatnia2019temporal,Urban_expansion,2019,Erosion risk
+salamatnia2019temporal,Urban_expansion,2019,Protected areas
+sangwan2024developmen,Urban_expansion,2024,Slope
+sangwan2024developmen,Urban_expansion,2024,Elevation / DEM
+sangwan2024developmen,Urban_expansion,2024,Aspect
+sangwan2024developmen,Urban_expansion,2024,Land use / Land cover
+sangwan2024developmen,Urban_expansion,2024,Soil type
+sangwan2024developmen,Urban_expansion,2024,Proximity to water bodies
+sangwan2024developmen,Urban_expansion,2024,Distance to roads
+sangwan2024developmen,Urban_expansion,2024,Accessibility index
+sangwan2024developmen,Urban_expansion,2024,Population density
+sangwan2024developmen,Urban_expansion,2024,Population count
+sangwan2024developmen,Urban_expansion,2024,Land value / price
+sangwan2024developmen,Urban_expansion,2024,Migration / growth rate
+sangwan2024developmen,Urban_expansion,2024,Green space proximity
+sangwan2024developmen,Urban_expansion,2024,Biodiversity / Habitat
+sangwan2024developmen,Urban_expansion,2024,Temperature / Thermal
+sangwan2024developmen,Urban_expansion,2024,Zoning regulations
+sangwan2024developmen,Urban_expansion,2024,Planning policy
+sangwan2024developmen,Urban_expansion,2024,Land ownership
+shamai2024use,Urban_expansion,2024,Slope
+shamai2024use,Urban_expansion,2024,Elevation / DEM
+shamai2024use,Urban_expansion,2024,Aspect
+shamai2024use,Urban_expansion,2024,Land use / Land cover
+shamai2024use,Urban_expansion,2024,Soil type
+shamai2024use,Urban_expansion,2024,Geology / Lithology
+shamai2024use,Urban_expansion,2024,Proximity to water bodies
+shamai2024use,Urban_expansion,2024,Population density
+shamai2024use,Urban_expansion,2024,Population count
+shamai2024use,Urban_expansion,2024,Land value / price
+shamai2024use,Urban_expansion,2024,Employment / jobs
+shamai2024use,Urban_expansion,2024,Migration / growth rate
+shamai2024use,Urban_expansion,2024,Flood risk
+shamai2024use,Urban_expansion,2024,Landslide risk
+shamai2024use,Urban_expansion,2024,Green space proximity
+shamai2024use,Urban_expansion,2024,Planning policy
+shen2014framework,Urban_expansion,2014,Slope
+shen2014framework,Urban_expansion,2014,Elevation / DEM
+shen2014framework,Urban_expansion,2014,Land use / Land cover
+shen2014framework,Urban_expansion,2014,Distance to railways
+shen2014framework,Urban_expansion,2014,Distance to transit stops
+shen2014framework,Urban_expansion,2014,Accessibility index
+shen2014framework,Urban_expansion,2014,Distance to airports
+shen2014framework,Urban_expansion,2014,Population density
+shen2014framework,Urban_expansion,2014,Population count
+shen2014framework,Urban_expansion,2014,Land value / price
+shen2014framework,Urban_expansion,2014,Employment / jobs
+shen2014framework,Urban_expansion,2014,Air quality / pollution
+shen2014framework,Urban_expansion,2014,Biodiversity / Habitat
+shen2014framework,Urban_expansion,2014,Zoning regulations
+shen2014framework,Urban_expansion,2014,Cultural heritage
+shen2014framework,Urban_expansion,2014,Planning policy
+su2023geological,Urban_expansion,2023,Slope
+su2023geological,Urban_expansion,2023,Land use / Land cover
+su2023geological,Urban_expansion,2023,Soil type
+su2023geological,Urban_expansion,2023,Geology / Lithology
+su2023geological,Urban_expansion,2023,Migration / growth rate
+subedi2025abuse,Urban_expansion,2025,Land use / Land cover
+suthar2024use,Urban_expansion,2024,Slope
+suthar2024use,Urban_expansion,2024,Elevation / DEM
+suthar2024use,Urban_expansion,2024,Land use / Land cover
+suthar2024use,Urban_expansion,2024,Soil type
+suthar2024use,Urban_expansion,2024,Geology / Lithology
+suthar2024use,Urban_expansion,2024,Drainage density
+suthar2024use,Urban_expansion,2024,Distance to roads
+suthar2024use,Urban_expansion,2024,Population count
+suthar2024use,Urban_expansion,2024,Land value / price
+suthar2024use,Urban_expansion,2024,Migration / growth rate
+suthar2024use,Urban_expansion,2024,Flood risk
+suthar2024use,Urban_expansion,2024,Seismic hazard
+suthar2024use,Urban_expansion,2024,Landslide risk
+suthar2024use,Urban_expansion,2024,Air quality / pollution
+suthar2024use,Urban_expansion,2024,Noise level
+suthar2024use,Urban_expansion,2024,NDVI / Vegetation index
+suthar2024use,Urban_expansion,2024,Climate risk
+suthar2024use,Urban_expansion,2024,Erosion risk
+suthar2024use,Urban_expansion,2024,Protected areas
+suthar2024use,Urban_expansion,2024,Disaster risk zone
+taiwo2022mce,Urban_expansion,2022,Slope
+taiwo2022mce,Urban_expansion,2022,Elevation / DEM
+taiwo2022mce,Urban_expansion,2022,Aspect
+taiwo2022mce,Urban_expansion,2022,Land use / Land cover
+taiwo2022mce,Urban_expansion,2022,Soil type
+taiwo2022mce,Urban_expansion,2022,Geology / Lithology
+taiwo2022mce,Urban_expansion,2022,Proximity to water bodies
+taiwo2022mce,Urban_expansion,2022,Distance to roads
+taiwo2022mce,Urban_expansion,2022,Population count
+taiwo2022mce,Urban_expansion,2022,Poverty index
+taiwo2022mce,Urban_expansion,2022,Hospital proximity
+taiwo2022mce,Urban_expansion,2022,Landslide risk
+taiwo2022mce,Urban_expansion,2022,Biodiversity / Habitat
+taiwo2022mce,Urban_expansion,2022,Carbon emissions
+taiwo2022mce,Urban_expansion,2022,Protected areas
+tanjung2022suitable,Urban_expansion,2022,Slope
+tanjung2022suitable,Urban_expansion,2022,Elevation / DEM
+tanjung2022suitable,Urban_expansion,2022,Aspect
+tanjung2022suitable,Urban_expansion,2022,Land use / Land cover
+tanjung2022suitable,Urban_expansion,2022,Soil type
+tanjung2022suitable,Urban_expansion,2022,Proximity to water bodies
+tanjung2022suitable,Urban_expansion,2022,Accessibility index
+tanjung2022suitable,Urban_expansion,2022,Population count
+tanjung2022suitable,Urban_expansion,2022,Migration / growth rate
+tanjung2022suitable,Urban_expansion,2022,Flood risk
+tanjung2022suitable,Urban_expansion,2022,Landslide risk
+tanjung2022suitable,Urban_expansion,2022,Erosion risk
+tanjung2022suitable,Urban_expansion,2022,Zoning regulations
+tanjung2022suitable,Urban_expansion,2022,Protected areas
+teimouri2018assessing,Urban_expansion,2018,Slope
+teimouri2018assessing,Urban_expansion,2018,Elevation / DEM
+teimouri2018assessing,Urban_expansion,2018,Land use / Land cover
+teimouri2018assessing,Urban_expansion,2018,Soil type
+teimouri2018assessing,Urban_expansion,2018,Geology / Lithology
+teimouri2018assessing,Urban_expansion,2018,Population count
+teimouri2018assessing,Urban_expansion,2018,Land value / price
+teimouri2018assessing,Urban_expansion,2018,Migration / growth rate
+teimouri2018assessing,Urban_expansion,2018,Erosion risk
+thaibaoui2022measuring,Urban_expansion,2022,Travel time / distance
+thaibaoui2022measuring,Urban_expansion,2022,Population count
+thaibaoui2022measuring,Urban_expansion,2022,Poverty index
+tudes2009preparatio,Urban_expansion,2009,Slope
+tudes2009preparatio,Urban_expansion,2009,Elevation / DEM
+tudes2009preparatio,Urban_expansion,2009,Land use / Land cover
+tudes2009preparatio,Urban_expansion,2009,Soil type
+tudes2009preparatio,Urban_expansion,2009,Geology / Lithology
+tudes2009preparatio,Urban_expansion,2009,Population count
+tudes2009preparatio,Urban_expansion,2009,Migration / growth rate
+tudes2009preparatio,Urban_expansion,2009,Seismic hazard
+tudes2009preparatio,Urban_expansion,2009,Protected areas
+ullah2015use,Urban_expansion,2015,Slope
+ullah2015use,Urban_expansion,2015,Elevation / DEM
+ullah2015use,Urban_expansion,2015,Land use / Land cover
+ullah2015use,Urban_expansion,2015,Geology / Lithology
+ullah2015use,Urban_expansion,2015,Distance to roads
+ullah2015use,Urban_expansion,2015,Accessibility index
+ullah2015use,Urban_expansion,2015,Population count
+ullah2015use,Urban_expansion,2015,Land value / price
+ullah2015use,Urban_expansion,2015,School proximity
+ullah2015use,Urban_expansion,2015,Commercial density
+ullah2015use,Urban_expansion,2015,Seismic hazard
+ullah2015use,Urban_expansion,2015,Green space proximity
+ullah2015use,Urban_expansion,2015,Biodiversity / Habitat
+ullah2015use,Urban_expansion,2015,Exclusion / buffer zones
+ullah2015use,Urban_expansion,2015,Disaster risk zone
+universityof2019use,Urban_expansion,2019,Slope
+universityof2019use,Urban_expansion,2019,Aspect
+universityof2019use,Urban_expansion,2019,Land use / Land cover
+universityof2019use,Urban_expansion,2019,Soil type
+universityof2019use,Urban_expansion,2019,Geology / Lithology
+universityof2019use,Urban_expansion,2019,Proximity to water bodies
+universityof2019use,Urban_expansion,2019,Distance to roads
+universityof2019use,Urban_expansion,2019,Accessibility index
+universityof2019use,Urban_expansion,2019,Land value / price
+universityof2019use,Urban_expansion,2019,Landslide risk
+universityof2019use,Urban_expansion,2019,Biodiversity / Habitat
+universityof2019use,Urban_expansion,2019,Erosion risk
+universityof2019use,Urban_expansion,2019,Exclusion / buffer zones
+ustaoglu2020constructi,Urban_expansion,2020,Slope
+ustaoglu2020constructi,Urban_expansion,2020,Elevation / DEM
+ustaoglu2020constructi,Urban_expansion,2020,Aspect
+ustaoglu2020constructi,Urban_expansion,2020,Land use / Land cover
+ustaoglu2020constructi,Urban_expansion,2020,Soil type
+ustaoglu2020constructi,Urban_expansion,2020,Geology / Lithology
+ustaoglu2020constructi,Urban_expansion,2020,Proximity to water bodies
+ustaoglu2020constructi,Urban_expansion,2020,Distance to roads
+ustaoglu2020constructi,Urban_expansion,2020,Accessibility index
+ustaoglu2020constructi,Urban_expansion,2020,Service coverage area
+ustaoglu2020constructi,Urban_expansion,2020,Population count
+ustaoglu2020constructi,Urban_expansion,2020,Land value / price
+ustaoglu2020constructi,Urban_expansion,2020,Commercial density
+ustaoglu2020constructi,Urban_expansion,2020,Migration / growth rate
+ustaoglu2020constructi,Urban_expansion,2020,Landslide risk
+ustaoglu2020constructi,Urban_expansion,2020,Air quality / pollution
+ustaoglu2020constructi,Urban_expansion,2020,Green space proximity
+ustaoglu2020constructi,Urban_expansion,2020,Biodiversity / Habitat
+ustaoglu2020constructi,Urban_expansion,2020,Erosion risk
+ustaoglu2020constructi,Urban_expansion,2020,Protected areas
+ustaoglu2020green,Urban_expansion,2020,Slope
+ustaoglu2020green,Urban_expansion,2020,Elevation / DEM
+ustaoglu2020green,Urban_expansion,2020,Aspect
+ustaoglu2020green,Urban_expansion,2020,Land use / Land cover
+ustaoglu2020green,Urban_expansion,2020,Soil type
+ustaoglu2020green,Urban_expansion,2020,Geology / Lithology
+ustaoglu2020green,Urban_expansion,2020,Proximity to water bodies
+ustaoglu2020green,Urban_expansion,2020,Distance to transit stops
+ustaoglu2020green,Urban_expansion,2020,Accessibility index
+ustaoglu2020green,Urban_expansion,2020,Travel time / distance
+ustaoglu2020green,Urban_expansion,2020,Service coverage area
+ustaoglu2020green,Urban_expansion,2020,Population density
+ustaoglu2020green,Urban_expansion,2020,Population count
+ustaoglu2020green,Urban_expansion,2020,Land value / price
+ustaoglu2020green,Urban_expansion,2020,Poverty index
+ustaoglu2020green,Urban_expansion,2020,Employment / jobs
+ustaoglu2020green,Urban_expansion,2020,Migration / growth rate
+ustaoglu2020green,Urban_expansion,2020,Air quality / pollution
+ustaoglu2020green,Urban_expansion,2020,NDVI / Vegetation index
+ustaoglu2020green,Urban_expansion,2020,Green space proximity
+ustaoglu2020green,Urban_expansion,2020,Biodiversity / Habitat
+ustaoglu2020green,Urban_expansion,2020,Solar radiation
+ustaoglu2020green,Urban_expansion,2020,Erosion risk
+ustaoglu2020green,Urban_expansion,2020,Protected areas
+ustaoglu2020green,Urban_expansion,2020,Planning policy
+vadivelu2022sustainabl,Urban_expansion,2022,Slope
+vadivelu2022sustainabl,Urban_expansion,2022,Elevation / DEM
+vadivelu2022sustainabl,Urban_expansion,2022,Aspect
+vadivelu2022sustainabl,Urban_expansion,2022,Land use / Land cover
+vadivelu2022sustainabl,Urban_expansion,2022,Soil type
+vadivelu2022sustainabl,Urban_expansion,2022,Geology / Lithology
+vadivelu2022sustainabl,Urban_expansion,2022,Proximity to water bodies
+vadivelu2022sustainabl,Urban_expansion,2022,Floodplain
+vadivelu2022sustainabl,Urban_expansion,2022,Drainage density
+vadivelu2022sustainabl,Urban_expansion,2022,Road network density
+vadivelu2022sustainabl,Urban_expansion,2022,Accessibility index
+vadivelu2022sustainabl,Urban_expansion,2022,Population density
+vadivelu2022sustainabl,Urban_expansion,2022,Population count
+vadivelu2022sustainabl,Urban_expansion,2022,Employment / jobs
+vadivelu2022sustainabl,Urban_expansion,2022,Migration / growth rate
+vadivelu2022sustainabl,Urban_expansion,2022,Landslide risk
+vadivelu2022sustainabl,Urban_expansion,2022,Green space proximity
+vadivelu2022sustainabl,Urban_expansion,2022,Governance quality
+wahba2024constructi,Urban_expansion,2024,Slope
+wahba2024constructi,Urban_expansion,2024,Elevation / DEM
+wahba2024constructi,Urban_expansion,2024,Land use / Land cover
+wahba2024constructi,Urban_expansion,2024,Soil type
+wahba2024constructi,Urban_expansion,2024,Geology / Lithology
+wahba2024constructi,Urban_expansion,2024,Proximity to water bodies
+wahba2024constructi,Urban_expansion,2024,Drainage density
+wahba2024constructi,Urban_expansion,2024,Distance to roads
+wahba2024constructi,Urban_expansion,2024,Travel time / distance
+wahba2024constructi,Urban_expansion,2024,Population count
+wahba2024constructi,Urban_expansion,2024,Migration / growth rate
+wahba2024constructi,Urban_expansion,2024,Flood risk
+wahba2024constructi,Urban_expansion,2024,Landslide risk
+wahba2024constructi,Urban_expansion,2024,Drought risk
+wahba2024constructi,Urban_expansion,2024,Erosion risk
+wahba2024constructi,Urban_expansion,2024,Exclusion / buffer zones
+waheeb2023enhancing,Urban_expansion,2023,Slope
+waheeb2023enhancing,Urban_expansion,2023,Elevation / DEM
+waheeb2023enhancing,Urban_expansion,2023,Land use / Land cover
+waheeb2023enhancing,Urban_expansion,2023,Soil type
+waheeb2023enhancing,Urban_expansion,2023,Geology / Lithology
+waheeb2023enhancing,Urban_expansion,2023,Proximity to water bodies
+waheeb2023enhancing,Urban_expansion,2023,Topographic Wetness Index
+waheeb2023enhancing,Urban_expansion,2023,Distance to roads
+waheeb2023enhancing,Urban_expansion,2023,Accessibility index
+waheeb2023enhancing,Urban_expansion,2023,Population count
+waheeb2023enhancing,Urban_expansion,2023,Land value / price
+waheeb2023enhancing,Urban_expansion,2023,Income level
+waheeb2023enhancing,Urban_expansion,2023,Poverty index
+waheeb2023enhancing,Urban_expansion,2023,Employment / jobs
+waheeb2023enhancing,Urban_expansion,2023,Air quality / pollution
+waheeb2023enhancing,Urban_expansion,2023,Noise level
+waheeb2023enhancing,Urban_expansion,2023,Green space proximity
+waheeb2023enhancing,Urban_expansion,2023,Biodiversity / Habitat
+waheeb2023enhancing,Urban_expansion,2023,Wind conditions
+waheeb2023enhancing,Urban_expansion,2023,Temperature / Thermal
+waheeb2023enhancing,Urban_expansion,2023,Drought risk
+waheeb2023enhancing,Urban_expansion,2023,Cultural heritage
+wang2013supporting,Urban_expansion,2013,Slope
+wang2013supporting,Urban_expansion,2013,Elevation / DEM
+wang2013supporting,Urban_expansion,2013,Aspect
+wang2013supporting,Urban_expansion,2013,Land use / Land cover
+wang2013supporting,Urban_expansion,2013,Soil type
+wang2013supporting,Urban_expansion,2013,Geology / Lithology
+wang2013supporting,Urban_expansion,2013,Proximity to water bodies
+wang2013supporting,Urban_expansion,2013,Distance to railways
+wang2013supporting,Urban_expansion,2013,Distance to transit stops
+wang2013supporting,Urban_expansion,2013,Accessibility index
+wang2013supporting,Urban_expansion,2013,Distance to airports
+wang2013supporting,Urban_expansion,2013,Population density
+wang2013supporting,Urban_expansion,2013,Population count
+wang2013supporting,Urban_expansion,2013,Land value / price
+wang2013supporting,Urban_expansion,2013,Poverty index
+wang2013supporting,Urban_expansion,2013,Employment / jobs
+wang2013supporting,Urban_expansion,2013,Seismic hazard
+wang2013supporting,Urban_expansion,2013,Landslide risk
+wang2013supporting,Urban_expansion,2013,Air quality / pollution
+wang2013supporting,Urban_expansion,2013,Noise level
+wang2013supporting,Urban_expansion,2013,Biodiversity / Habitat
+wang2013supporting,Urban_expansion,2013,Wind conditions
+wang2013supporting,Urban_expansion,2013,Land ownership
+wang2015eco,Urban_expansion,2015,Slope
+wang2015eco,Urban_expansion,2015,Elevation / DEM
+wang2015eco,Urban_expansion,2015,Aspect
+wang2015eco,Urban_expansion,2015,Soil type
+wang2015eco,Urban_expansion,2015,Population count
+wang2015eco,Urban_expansion,2015,Air quality / pollution
+wang2015eco,Urban_expansion,2015,NDVI / Vegetation index
+wang2015eco,Urban_expansion,2015,Biodiversity / Habitat
+wu2021green,Urban_expansion,2021,Slope
+wu2021green,Urban_expansion,2021,Elevation / DEM
+wu2021green,Urban_expansion,2021,Land use / Land cover
+wu2021green,Urban_expansion,2021,Soil type
+wu2021green,Urban_expansion,2021,Proximity to water bodies
+wu2021green,Urban_expansion,2021,Accessibility index
+wu2021green,Urban_expansion,2021,Population count
+wu2021green,Urban_expansion,2021,NDVI / Vegetation index
+wu2021green,Urban_expansion,2021,Green space proximity
+wu2021green,Urban_expansion,2021,Biodiversity / Habitat
+wu2021green,Urban_expansion,2021,Temperature / Thermal
+wu2021green,Urban_expansion,2021,Drought risk
+wu2021green,Urban_expansion,2021,Erosion risk
+wu2021green,Urban_expansion,2021,Protected areas
+wu2021green,Urban_expansion,2021,Exclusion / buffer zones
+xu2011constructi,Urban_expansion,2011,Slope
+xu2011constructi,Urban_expansion,2011,Land use / Land cover
+xu2011constructi,Urban_expansion,2011,Soil type
+xu2011constructi,Urban_expansion,2011,Geology / Lithology
+xu2011constructi,Urban_expansion,2011,Population count
+xu2011constructi,Urban_expansion,2011,Landslide risk
+xu2011constructi,Urban_expansion,2011,Biodiversity / Habitat
+xu2012combining,Urban_expansion,2012,Accessibility index
+xu2012combining,Urban_expansion,2012,Population density
+xu2012combining,Urban_expansion,2012,Population count
+xu2012combining,Urban_expansion,2012,Migration / growth rate
+xu2012combining,Urban_expansion,2012,Air quality / pollution
+xu2012combining,Urban_expansion,2012,Green space proximity
+xu2012combining,Urban_expansion,2012,Biodiversity / Habitat
+xu2012combining,Urban_expansion,2012,Temperature / Thermal
+xu2012combining,Urban_expansion,2012,Planning policy
+xu2023bayesian,Urban_expansion,2023,Elevation / DEM
+xu2023bayesian,Urban_expansion,2023,Aspect
+xu2023bayesian,Urban_expansion,2023,Land use / Land cover
+xu2023bayesian,Urban_expansion,2023,Soil type
+xu2023bayesian,Urban_expansion,2023,Geology / Lithology
+xu2023bayesian,Urban_expansion,2023,Proximity to water bodies
+xu2023bayesian,Urban_expansion,2023,Distance to railways
+xu2023bayesian,Urban_expansion,2023,Road network density
+xu2023bayesian,Urban_expansion,2023,Population density
+xu2023bayesian,Urban_expansion,2023,Population count
+xu2023bayesian,Urban_expansion,2023,Land value / price
+xu2023bayesian,Urban_expansion,2023,Planning policy
+yang2014multitarge,Urban_expansion,2014,Slope
+yang2014multitarge,Urban_expansion,2014,Elevation / DEM
+yang2014multitarge,Urban_expansion,2014,Land use / Land cover
+yang2014multitarge,Urban_expansion,2014,Soil type
+yang2014multitarge,Urban_expansion,2014,Coastline proximity
+yang2014multitarge,Urban_expansion,2014,Accessibility index
+yang2014multitarge,Urban_expansion,2014,Population count
+yang2014multitarge,Urban_expansion,2014,Protected areas
+yang2021use,Urban_expansion,2021,Slope
+yang2021use,Urban_expansion,2021,Elevation / DEM
+yang2021use,Urban_expansion,2021,Land use / Land cover
+yang2021use,Urban_expansion,2021,Soil type
+yang2021use,Urban_expansion,2021,Proximity to water bodies
+yang2021use,Urban_expansion,2021,Distance to roads
+yang2021use,Urban_expansion,2021,Service coverage area
+yang2021use,Urban_expansion,2021,Population density
+yang2021use,Urban_expansion,2021,Land value / price
+yang2021use,Urban_expansion,2021,School proximity
+yang2021use,Urban_expansion,2021,Landslide risk
+yang2021use,Urban_expansion,2021,Biodiversity / Habitat
+yang2021use,Urban_expansion,2021,Erosion risk
+yang2021use,Urban_expansion,2021,Protected areas
+yang2021use,Urban_expansion,2021,Cultural heritage
+yasin2023abattoir,Urban_expansion,2023,Slope
+yasin2023abattoir,Urban_expansion,2023,Elevation / DEM
+yasin2023abattoir,Urban_expansion,2023,Aspect
+yasin2023abattoir,Urban_expansion,2023,Land use / Land cover
+yasin2023abattoir,Urban_expansion,2023,Soil type
+yasin2023abattoir,Urban_expansion,2023,Proximity to water bodies
+yasin2023abattoir,Urban_expansion,2023,Distance to roads
+yasin2023abattoir,Urban_expansion,2023,Distance to railways
+yasin2023abattoir,Urban_expansion,2023,Accessibility index
+yasin2023abattoir,Urban_expansion,2023,Service coverage area
+yasin2023abattoir,Urban_expansion,2023,Population count
+yasin2023abattoir,Urban_expansion,2023,Migration / growth rate
+yasin2023abattoir,Urban_expansion,2023,Flood risk
+yasin2023abattoir,Urban_expansion,2023,Landslide risk
+yasin2023abattoir,Urban_expansion,2023,Air quality / pollution
+yasin2023abattoir,Urban_expansion,2023,Green space proximity
+yasin2023abattoir,Urban_expansion,2023,Biodiversity / Habitat
+yasin2023abattoir,Urban_expansion,2023,Solar radiation
+yasin2023abattoir,Urban_expansion,2023,Wind conditions
+yasin2023abattoir,Urban_expansion,2023,Temperature / Thermal
+yasin2023abattoir,Urban_expansion,2023,Exclusion / buffer zones
+yasin2023abattoir,Urban_expansion,2023,Environmental regulation
+youssef2014use,Urban_expansion,2014,Slope
+youssef2014use,Urban_expansion,2014,Elevation / DEM
+youssef2014use,Urban_expansion,2014,Aspect
+youssef2014use,Urban_expansion,2014,Land use / Land cover
+youssef2014use,Urban_expansion,2014,Soil type
+youssef2014use,Urban_expansion,2014,Geology / Lithology
+youssef2014use,Urban_expansion,2014,Proximity to water bodies
+youssef2014use,Urban_expansion,2014,Drainage density
+youssef2014use,Urban_expansion,2014,Service coverage area
+youssef2014use,Urban_expansion,2014,Population count
+youssef2014use,Urban_expansion,2014,Migration / growth rate
+youssef2014use,Urban_expansion,2014,Flood risk
+youssef2014use,Urban_expansion,2014,Landslide risk
+youssef2014use,Urban_expansion,2014,Biodiversity / Habitat
+youssef2014use,Urban_expansion,2014,Protected areas
+youssef2014use,Urban_expansion,2014,Exclusion / buffer zones
+youssef2014use,Urban_expansion,2014,Disaster risk zone
+yu2023comprehens,Urban_expansion,2023,Slope
+yu2023comprehens,Urban_expansion,2023,Elevation / DEM
+yu2023comprehens,Urban_expansion,2023,Aspect
+yu2023comprehens,Urban_expansion,2023,Land use / Land cover
+yu2023comprehens,Urban_expansion,2023,Soil type
+yu2023comprehens,Urban_expansion,2023,Proximity to water bodies
+yu2023comprehens,Urban_expansion,2023,Distance to roads
+yu2023comprehens,Urban_expansion,2023,Road network density
+yu2023comprehens,Urban_expansion,2023,Accessibility index
+yu2023comprehens,Urban_expansion,2023,Population density
+yu2023comprehens,Urban_expansion,2023,Population count
+yu2023comprehens,Urban_expansion,2023,Air quality / pollution
+yu2023comprehens,Urban_expansion,2023,NDVI / Vegetation index
+yu2023comprehens,Urban_expansion,2023,Exclusion / buffer zones
+yuzer2024industrial,Urban_expansion,2024,Slope
+yuzer2024industrial,Urban_expansion,2024,Elevation / DEM
+yuzer2024industrial,Urban_expansion,2024,Land use / Land cover
+yuzer2024industrial,Urban_expansion,2024,Soil type
+yuzer2024industrial,Urban_expansion,2024,Geology / Lithology
+yuzer2024industrial,Urban_expansion,2024,Proximity to water bodies
+yuzer2024industrial,Urban_expansion,2024,Accessibility index
+yuzer2024industrial,Urban_expansion,2024,Distance to utilities
+yuzer2024industrial,Urban_expansion,2024,Service coverage area
+yuzer2024industrial,Urban_expansion,2024,Population count
+yuzer2024industrial,Urban_expansion,2024,Land value / price
+yuzer2024industrial,Urban_expansion,2024,Social vulnerability
+yuzer2024industrial,Urban_expansion,2024,Hospital proximity
+yuzer2024industrial,Urban_expansion,2024,Commercial density
+yuzer2024industrial,Urban_expansion,2024,Migration / growth rate
+yuzer2024industrial,Urban_expansion,2024,Green space proximity
+yuzer2024industrial,Urban_expansion,2024,Wind conditions
+yuzer2024industrial,Urban_expansion,2024,Protected areas
+yuzer2024industrial,Urban_expansion,2024,Cultural heritage
+zandi2024enabled,Urban_expansion,2024,Aspect
+zandi2024enabled,Urban_expansion,2024,Land use / Land cover
+zandi2024enabled,Urban_expansion,2024,Accessibility index
+zandi2024enabled,Urban_expansion,2024,Population density
+zandi2024enabled,Urban_expansion,2024,Population count
+zandi2024enabled,Urban_expansion,2024,Hospital proximity
+zandi2024enabled,Urban_expansion,2024,Migration / growth rate
+zandi2024enabled,Urban_expansion,2024,Flood risk
+zandi2024enabled,Urban_expansion,2024,Landslide risk
+zandi2024enabled,Urban_expansion,2024,Green space proximity
+zeydan2018hybrid,Urban_expansion,2018,Land use / Land cover
+zeydan2018hybrid,Urban_expansion,2018,Population density
+zeydan2018hybrid,Urban_expansion,2018,Population count
+zeydan2018hybrid,Urban_expansion,2018,Income level
+zeydan2018hybrid,Urban_expansion,2018,Employment / jobs
+zeydan2018hybrid,Urban_expansion,2018,Migration / growth rate
+zeydan2018hybrid,Urban_expansion,2018,Air quality / pollution
+zeydan2018hybrid,Urban_expansion,2018,Green space proximity
+zeydan2018hybrid,Urban_expansion,2018,Biodiversity / Habitat
+zhang2013constructi,Urban_expansion,2013,Slope
+zhang2013constructi,Urban_expansion,2013,Elevation / DEM
+zhang2013constructi,Urban_expansion,2013,Land use / Land cover
+zhang2013constructi,Urban_expansion,2013,Soil type
+zhang2013constructi,Urban_expansion,2013,Proximity to water bodies
+zhang2013constructi,Urban_expansion,2013,Population density
+zhang2013constructi,Urban_expansion,2013,Population count
+zhang2013constructi,Urban_expansion,2013,Land value / price
+zhang2013constructi,Urban_expansion,2013,Landslide risk
+zhang2013constructi,Urban_expansion,2013,Protected areas
+zhang2013constructi,Urban_expansion,2013,Exclusion / buffer zones
+zhao2024machine,Urban_expansion,2024,Slope
+zhao2024machine,Urban_expansion,2024,Elevation / DEM
+zhao2024machine,Urban_expansion,2024,Land use / Land cover
+zhao2024machine,Urban_expansion,2024,Soil type
+zhao2024machine,Urban_expansion,2024,Proximity to water bodies
+zhao2024machine,Urban_expansion,2024,Floodplain
+zhao2024machine,Urban_expansion,2024,Distance to roads
+zhao2024machine,Urban_expansion,2024,Accessibility index
+zhao2024machine,Urban_expansion,2024,Population density
+zhao2024machine,Urban_expansion,2024,Population count
+zhao2024machine,Urban_expansion,2024,Commercial density
+zhao2024machine,Urban_expansion,2024,Migration / growth rate
+zhao2024machine,Urban_expansion,2024,Flood risk
+zhao2024machine,Urban_expansion,2024,Landslide risk
+zhao2024machine,Urban_expansion,2024,Green space proximity
+zhao2024machine,Urban_expansion,2024,Biodiversity / Habitat
+zhao2024machine,Urban_expansion,2024,Planning policy
+zhou2024shopping,Urban_expansion,2024,Slope
+zhou2024shopping,Urban_expansion,2024,Elevation / DEM
+zhou2024shopping,Urban_expansion,2024,Aspect
+zhou2024shopping,Urban_expansion,2024,Land use / Land cover
+zhou2024shopping,Urban_expansion,2024,Accessibility index
+zhou2024shopping,Urban_expansion,2024,Travel time / distance
+zhou2024shopping,Urban_expansion,2024,Service coverage area
+zhou2024shopping,Urban_expansion,2024,Population density
+zhou2024shopping,Urban_expansion,2024,Population count
+zhou2024shopping,Urban_expansion,2024,Land value / price
+zhou2024shopping,Urban_expansion,2024,Commercial density
+zhou2024shopping,Urban_expansion,2024,Exclusion / buffer zones
+ajman2021environmen,Transport_hubs,2021,Slope
+ajman2021environmen,Transport_hubs,2021,Elevation / DEM
+ajman2021environmen,Transport_hubs,2021,Aspect
+ajman2021environmen,Transport_hubs,2021,Land use / Land cover
+ajman2021environmen,Transport_hubs,2021,Soil type
+ajman2021environmen,Transport_hubs,2021,Accessibility index
+ajman2021environmen,Transport_hubs,2021,Air quality / pollution
+ajman2021environmen,Transport_hubs,2021,Solar radiation
+ajman2021environmen,Transport_hubs,2021,Exclusion / buffer zones
+ajman2021environmen,Transport_hubs,2021,Disaster risk zone
+blad2022methodolog,Transport_hubs,2022,Aspect
+blad2022methodolog,Transport_hubs,2022,Accessibility index
+blad2022methodolog,Transport_hubs,2022,Parking availability
+blad2022methodolog,Transport_hubs,2022,Travel time / distance
+blad2022methodolog,Transport_hubs,2022,Service coverage area
+blad2022methodolog,Transport_hubs,2022,Population count
+blad2022methodolog,Transport_hubs,2022,Land value / price
+blad2022methodolog,Transport_hubs,2022,Carbon emissions
+brunner2011analytic,Transport_hubs,2011,Aspect
+brunner2011analytic,Transport_hubs,2011,Land use / Land cover
+brunner2011analytic,Transport_hubs,2011,Travel time / distance
+brunner2011analytic,Transport_hubs,2011,Population density
+brunner2011analytic,Transport_hubs,2011,Population count
+brunner2011analytic,Transport_hubs,2011,Employment / jobs
+brunner2011analytic,Transport_hubs,2011,Protected areas
+brunner2011analytic,Transport_hubs,2011,Disaster risk zone
+calskan2023cartograph,Transport_hubs,2023,Slope
+calskan2023cartograph,Transport_hubs,2023,Elevation / DEM
+calskan2023cartograph,Transport_hubs,2023,Aspect
+calskan2023cartograph,Transport_hubs,2023,Land use / Land cover
+calskan2023cartograph,Transport_hubs,2023,Geology / Lithology
+calskan2023cartograph,Transport_hubs,2023,Floodplain
+calskan2023cartograph,Transport_hubs,2023,Distance to railways
+calskan2023cartograph,Transport_hubs,2023,Accessibility index
+calskan2023cartograph,Transport_hubs,2023,Travel time / distance
+calskan2023cartograph,Transport_hubs,2023,Service coverage area
+calskan2023cartograph,Transport_hubs,2023,Population density
+calskan2023cartograph,Transport_hubs,2023,Population count
+calskan2023cartograph,Transport_hubs,2023,Social vulnerability
+calskan2023cartograph,Transport_hubs,2023,Commercial density
+calskan2023cartograph,Transport_hubs,2023,Migration / growth rate
+calskan2023cartograph,Transport_hubs,2023,Biodiversity / Habitat
+calskan2023cartograph,Transport_hubs,2023,Exclusion / buffer zones
+colak2023multicrite,Transport_hubs,2023,Slope
+colak2023multicrite,Transport_hubs,2023,Elevation / DEM
+colak2023multicrite,Transport_hubs,2023,Land use / Land cover
+colak2023multicrite,Transport_hubs,2023,Soil type
+colak2023multicrite,Transport_hubs,2023,Geology / Lithology
+colak2023multicrite,Transport_hubs,2023,Proximity to water bodies
+colak2023multicrite,Transport_hubs,2023,Distance to roads
+colak2023multicrite,Transport_hubs,2023,Accessibility index
+colak2023multicrite,Transport_hubs,2023,Distance to power grid
+colak2023multicrite,Transport_hubs,2023,Population count
+colak2023multicrite,Transport_hubs,2023,Employment / jobs
+colak2023multicrite,Transport_hubs,2023,Migration / growth rate
+colak2023multicrite,Transport_hubs,2023,Noise level
+colak2023multicrite,Transport_hubs,2023,Green space proximity
+colak2023multicrite,Transport_hubs,2023,Wind conditions
+colak2023multicrite,Transport_hubs,2023,Protected areas
+erkan2020combining,Transport_hubs,2020,Slope
+erkan2020combining,Transport_hubs,2020,Elevation / DEM
+erkan2020combining,Transport_hubs,2020,Land use / Land cover
+erkan2020combining,Transport_hubs,2020,Soil type
+erkan2020combining,Transport_hubs,2020,Geology / Lithology
+erkan2020combining,Transport_hubs,2020,Proximity to water bodies
+erkan2020combining,Transport_hubs,2020,Distance to roads
+erkan2020combining,Transport_hubs,2020,Distance to transit stops
+erkan2020combining,Transport_hubs,2020,Accessibility index
+erkan2020combining,Transport_hubs,2020,Distance to power grid
+erkan2020combining,Transport_hubs,2020,Service coverage area
+erkan2020combining,Transport_hubs,2020,Population density
+erkan2020combining,Transport_hubs,2020,Population count
+erkan2020combining,Transport_hubs,2020,Migration / growth rate
+erkan2020combining,Transport_hubs,2020,Wind conditions
+feng2023emergency,Transport_hubs,2023,Slope
+feng2023emergency,Transport_hubs,2023,Land use / Land cover
+feng2023emergency,Transport_hubs,2023,Distance to railways
+feng2023emergency,Transport_hubs,2023,Accessibility index
+feng2023emergency,Transport_hubs,2023,Travel time / distance
+feng2023emergency,Transport_hubs,2023,Service coverage area
+feng2023emergency,Transport_hubs,2023,Population density
+feng2023emergency,Transport_hubs,2023,Population count
+feng2023emergency,Transport_hubs,2023,Demand density
+feng2023emergency,Transport_hubs,2023,Land value / price
+feng2023emergency,Transport_hubs,2023,Migration / growth rate
+feng2023emergency,Transport_hubs,2023,Seismic hazard
+feng2023emergency,Transport_hubs,2023,Solar radiation
+feng2023emergency,Transport_hubs,2023,Wind conditions
+feng2023emergency,Transport_hubs,2023,Protected areas
+gumusay2016marina,Transport_hubs,2016,Slope
+gumusay2016marina,Transport_hubs,2016,Land use / Land cover
+gumusay2016marina,Transport_hubs,2016,Soil type
+gumusay2016marina,Transport_hubs,2016,Accessibility index
+gumusay2016marina,Transport_hubs,2016,Travel time / distance
+gumusay2016marina,Transport_hubs,2016,Service coverage area
+gumusay2016marina,Transport_hubs,2016,Population count
+gumusay2016marina,Transport_hubs,2016,Income level
+gumusay2016marina,Transport_hubs,2016,Landslide risk
+gumusay2016marina,Transport_hubs,2016,Biodiversity / Habitat
+gumusay2016marina,Transport_hubs,2016,Erosion risk
+gumusay2016marina,Transport_hubs,2016,Protected areas
+gumusay2016marina,Transport_hubs,2016,Exclusion / buffer zones
+husain2012tnb,Transport_hubs,2012,Slope
+husain2012tnb,Transport_hubs,2012,Elevation / DEM
+husain2012tnb,Transport_hubs,2012,Aspect
+husain2012tnb,Transport_hubs,2012,Land use / Land cover
+husain2012tnb,Transport_hubs,2012,Soil type
+husain2012tnb,Transport_hubs,2012,Accessibility index
+husain2012tnb,Transport_hubs,2012,Distance to power grid
+husain2012tnb,Transport_hubs,2012,Service coverage area
+husain2012tnb,Transport_hubs,2012,Population density
+husain2012tnb,Transport_hubs,2012,Population count
+husain2012tnb,Transport_hubs,2012,Flood risk
+husain2012tnb,Transport_hubs,2012,Landslide risk
+husain2012tnb,Transport_hubs,2012,Solar radiation
+husain2012tnb,Transport_hubs,2012,Erosion risk
+kine2025dry,Transport_hubs,2025,Slope
+kine2025dry,Transport_hubs,2025,Elevation / DEM
+kine2025dry,Transport_hubs,2025,Aspect
+kine2025dry,Transport_hubs,2025,Land use / Land cover
+kine2025dry,Transport_hubs,2025,Geology / Lithology
+kine2025dry,Transport_hubs,2025,Proximity to water bodies
+kine2025dry,Transport_hubs,2025,Distance to roads
+kine2025dry,Transport_hubs,2025,Distance to railways
+kine2025dry,Transport_hubs,2025,Accessibility index
+kine2025dry,Transport_hubs,2025,Service coverage area
+kine2025dry,Transport_hubs,2025,Population density
+kine2025dry,Transport_hubs,2025,Population count
+kine2025dry,Transport_hubs,2025,Land value / price
+kine2025dry,Transport_hubs,2025,Employment / jobs
+kine2025dry,Transport_hubs,2025,Air quality / pollution
+kine2025dry,Transport_hubs,2025,Exclusion / buffer zones
+li2021supporting,Transport_hubs,2021,Slope
+li2021supporting,Transport_hubs,2021,Elevation / DEM
+li2021supporting,Transport_hubs,2021,Land use / Land cover
+li2021supporting,Transport_hubs,2021,Accessibility index
+li2021supporting,Transport_hubs,2021,Population count
+li2021supporting,Transport_hubs,2021,Poverty index
+li2021supporting,Transport_hubs,2021,Landslide risk
+li2021supporting,Transport_hubs,2021,Air quality / pollution
+li2021supporting,Transport_hubs,2021,Biodiversity / Habitat
+li2021supporting,Transport_hubs,2021,Protected areas
+li2021supporting,Transport_hubs,2021,Exclusion / buffer zones
+li2021supporting,Transport_hubs,2021,Cultural heritage
+onden2016logistics,Transport_hubs,2016,Aspect
+onden2016logistics,Transport_hubs,2016,Land use / Land cover
+onden2016logistics,Transport_hubs,2016,Distance to roads
+onden2016logistics,Transport_hubs,2016,Distance to railways
+onden2016logistics,Transport_hubs,2016,Accessibility index
+onden2016logistics,Transport_hubs,2016,Travel time / distance
+onden2016logistics,Transport_hubs,2016,Population density
+onden2016logistics,Transport_hubs,2016,Population count
+onden2022determinat,Transport_hubs,2022,Aspect
+onden2022determinat,Transport_hubs,2022,Travel time / distance
+onden2022determinat,Transport_hubs,2022,Service coverage area
+onden2022determinat,Transport_hubs,2022,Population density
+onden2022determinat,Transport_hubs,2022,Population count
+onden2022determinat,Transport_hubs,2022,Land value / price
+onden2022determinat,Transport_hubs,2022,Cultural heritage
+onden2023planning,Transport_hubs,2023,Aspect
+onden2023planning,Transport_hubs,2023,Land use / Land cover
+onden2023planning,Transport_hubs,2023,Distance to roads
+onden2023planning,Transport_hubs,2023,Distance to railways
+onden2023planning,Transport_hubs,2023,Accessibility index
+onden2023planning,Transport_hubs,2023,Population count
+onden2023planning,Transport_hubs,2023,Land value / price
+onden2023planning,Transport_hubs,2023,Landslide risk
+onden2023planning,Transport_hubs,2023,Carbon emissions
+raad2024hybrid,Transport_hubs,2024,Slope
+raad2024hybrid,Transport_hubs,2024,Elevation / DEM
+raad2024hybrid,Transport_hubs,2024,Aspect
+raad2024hybrid,Transport_hubs,2024,Land use / Land cover
+raad2024hybrid,Transport_hubs,2024,Distance to roads
+raad2024hybrid,Transport_hubs,2024,Distance to railways
+raad2024hybrid,Transport_hubs,2024,Accessibility index
+raad2024hybrid,Transport_hubs,2024,Service coverage area
+raad2024hybrid,Transport_hubs,2024,Population density
+raad2024hybrid,Transport_hubs,2024,Population count
+raad2024hybrid,Transport_hubs,2024,Land value / price
+raad2024hybrid,Transport_hubs,2024,Income level
+raad2024hybrid,Transport_hubs,2024,Poverty index
+raad2024hybrid,Transport_hubs,2024,Employment / jobs
+raad2024hybrid,Transport_hubs,2024,Flood risk
+raad2024hybrid,Transport_hubs,2024,Noise level
+raad2024hybrid,Transport_hubs,2024,Wind conditions
+raad2024hybrid,Transport_hubs,2024,Protected areas
+song2021railway,Transport_hubs,2021,Slope
+song2021railway,Transport_hubs,2021,Elevation / DEM
+song2021railway,Transport_hubs,2021,Aspect
+song2021railway,Transport_hubs,2021,Geology / Lithology
+song2021railway,Transport_hubs,2021,Floodplain
+song2021railway,Transport_hubs,2021,Curvature
+song2021railway,Transport_hubs,2021,Accessibility index
+song2021railway,Transport_hubs,2021,Migration / growth rate
+song2021railway,Transport_hubs,2021,Seismic hazard
+song2021railway,Transport_hubs,2021,Landslide risk
+song2021railway,Transport_hubs,2021,Air quality / pollution
+song2021railway,Transport_hubs,2021,Noise level
+song2021railway,Transport_hubs,2021,NDVI / Vegetation index
+song2021railway,Transport_hubs,2021,Biodiversity / Habitat
+sun2025framework,Transport_hubs,2025,Slope
+sun2025framework,Transport_hubs,2025,Elevation / DEM
+sun2025framework,Transport_hubs,2025,Land use / Land cover
+sun2025framework,Transport_hubs,2025,Soil type
+sun2025framework,Transport_hubs,2025,Proximity to water bodies
+sun2025framework,Transport_hubs,2025,Distance to roads
+sun2025framework,Transport_hubs,2025,Accessibility index
+sun2025framework,Transport_hubs,2025,Service coverage area
+sun2025framework,Transport_hubs,2025,Population density
+sun2025framework,Transport_hubs,2025,Land value / price
+sun2025framework,Transport_hubs,2025,NDVI / Vegetation index
+sun2025framework,Transport_hubs,2025,Biodiversity / Habitat
+sun2025framework,Transport_hubs,2025,Carbon emissions
+sun2025framework,Transport_hubs,2025,Solar radiation
+sun2025framework,Transport_hubs,2025,Protected areas
+sun2025framework,Transport_hubs,2025,Environmental regulation
+turan2018fuzzy,Transport_hubs,2018,Aspect
+turan2018fuzzy,Transport_hubs,2018,Land use / Land cover
+turan2018fuzzy,Transport_hubs,2018,Population count
+unknown2023constructi,Transport_hubs,2023,Slope
+unknown2023constructi,Transport_hubs,2023,Elevation / DEM
+unknown2023constructi,Transport_hubs,2023,Land use / Land cover
+unknown2023constructi,Transport_hubs,2023,Soil type
+unknown2023constructi,Transport_hubs,2023,Geology / Lithology
+unknown2023constructi,Transport_hubs,2023,Proximity to water bodies
+unknown2023constructi,Transport_hubs,2023,Distance to roads
+unknown2023constructi,Transport_hubs,2023,Accessibility index
+unknown2023constructi,Transport_hubs,2023,Service coverage area
+unknown2023constructi,Transport_hubs,2023,Population count
+unknown2023constructi,Transport_hubs,2023,Migration / growth rate
+unknown2023constructi,Transport_hubs,2023,Wind conditions
+wan2025environmen,Transport_hubs,2025,Slope
+wan2025environmen,Transport_hubs,2025,Elevation / DEM
+wan2025environmen,Transport_hubs,2025,Aspect
+wan2025environmen,Transport_hubs,2025,Land use / Land cover
+wan2025environmen,Transport_hubs,2025,Soil type
+wan2025environmen,Transport_hubs,2025,Curvature
+wan2025environmen,Transport_hubs,2025,Land value / price
+wan2025environmen,Transport_hubs,2025,Migration / growth rate
+wan2025environmen,Transport_hubs,2025,Carbon emissions
+wan2025environmen,Transport_hubs,2025,Erosion risk
+zhou2025three,Transport_hubs,2025,Slope
+zhou2025three,Transport_hubs,2025,Land use / Land cover
+zhou2025three,Transport_hubs,2025,Accessibility index
+zhou2025three,Transport_hubs,2025,Service coverage area
+zhou2025three,Transport_hubs,2025,Population density
+zhou2025three,Transport_hubs,2025,Population count
+zhou2025three,Transport_hubs,2025,Land value / price
+zhou2025three,Transport_hubs,2025,Flood risk
+zhou2025three,Transport_hubs,2025,Air quality / pollution
+zhou2025three,Transport_hubs,2025,Carbon emissions
+zhou2025three,Transport_hubs,2025,Solar radiation
+zhou2025three,Transport_hubs,2025,Temperature / Thermal
+zhou2025three,Transport_hubs,2025,Exclusion / buffer zones
+zhou2025three,Transport_hubs,2025,Planning policy
+zhu2022developmen,Transport_hubs,2022,Slope
+zhu2022developmen,Transport_hubs,2022,Elevation / DEM
+zhu2022developmen,Transport_hubs,2022,Aspect
+zhu2022developmen,Transport_hubs,2022,Land use / Land cover
+zhu2022developmen,Transport_hubs,2022,Soil type
+zhu2022developmen,Transport_hubs,2022,Proximity to water bodies
+zhu2022developmen,Transport_hubs,2022,Accessibility index
+zhu2022developmen,Transport_hubs,2022,Population count
+zhu2022developmen,Transport_hubs,2022,Landslide risk
+zhu2022developmen,Transport_hubs,2022,Green space proximity
+zhu2022developmen,Transport_hubs,2022,Biodiversity / Habitat
+zhu2022developmen,Transport_hubs,2022,Protected areas
+zhu2022developmen,Transport_hubs,2022,Cultural heritage
+aghataher2023mapping,Disaster_shelters,2023,Slope
+aghataher2023mapping,Disaster_shelters,2023,Land use / Land cover
+aghataher2023mapping,Disaster_shelters,2023,Soil type
+aghataher2023mapping,Disaster_shelters,2023,Proximity to water bodies
+aghataher2023mapping,Disaster_shelters,2023,Accessibility index
+aghataher2023mapping,Disaster_shelters,2023,Population density
+aghataher2023mapping,Disaster_shelters,2023,Population count
+aghataher2023mapping,Disaster_shelters,2023,Migration / growth rate
+aghataher2023mapping,Disaster_shelters,2023,Flood risk
+aghataher2023mapping,Disaster_shelters,2023,Seismic hazard
+aghataher2023mapping,Disaster_shelters,2023,Green space proximity
+aghataher2023mapping,Disaster_shelters,2023,Disaster risk zone
+alihosseini2025deploying,Disaster_shelters,2025,Slope
+alihosseini2025deploying,Disaster_shelters,2025,Elevation / DEM
+alihosseini2025deploying,Disaster_shelters,2025,Land use / Land cover
+alihosseini2025deploying,Disaster_shelters,2025,Accessibility index
+alihosseini2025deploying,Disaster_shelters,2025,Distance to utilities
+alihosseini2025deploying,Disaster_shelters,2025,Population density
+alihosseini2025deploying,Disaster_shelters,2025,Population count
+alihosseini2025deploying,Disaster_shelters,2025,Flood risk
+alihosseini2025deploying,Disaster_shelters,2025,Seismic hazard
+alihosseini2025deploying,Disaster_shelters,2025,Landslide risk
+alihosseini2025deploying,Disaster_shelters,2025,Green space proximity
+ambarwulan2022delineatin,Disaster_shelters,2022,Slope
+ambarwulan2022delineatin,Disaster_shelters,2022,Elevation / DEM
+ambarwulan2022delineatin,Disaster_shelters,2022,Land use / Land cover
+ambarwulan2022delineatin,Disaster_shelters,2022,Soil type
+ambarwulan2022delineatin,Disaster_shelters,2022,Geology / Lithology
+ambarwulan2022delineatin,Disaster_shelters,2022,Accessibility index
+ambarwulan2022delineatin,Disaster_shelters,2022,Population density
+ambarwulan2022delineatin,Disaster_shelters,2022,Population count
+ambarwulan2022delineatin,Disaster_shelters,2022,Seismic hazard
+ambarwulan2022delineatin,Disaster_shelters,2022,Biodiversity / Habitat
+ambarwulan2022delineatin,Disaster_shelters,2022,Protected areas
+ambarwulan2022delineatin,Disaster_shelters,2022,Exclusion / buffer zones
+ambarwulan2022delineatin,Disaster_shelters,2022,Cultural heritage
+ambarwulan2022delineatin,Disaster_shelters,2022,Disaster risk zone
+azmi2024identifyin,Disaster_shelters,2024,Slope
+azmi2024identifyin,Disaster_shelters,2024,Elevation / DEM
+azmi2024identifyin,Disaster_shelters,2024,Aspect
+azmi2024identifyin,Disaster_shelters,2024,Land use / Land cover
+azmi2024identifyin,Disaster_shelters,2024,Soil type
+azmi2024identifyin,Disaster_shelters,2024,Proximity to water bodies
+azmi2024identifyin,Disaster_shelters,2024,Floodplain
+azmi2024identifyin,Disaster_shelters,2024,Drainage density
+azmi2024identifyin,Disaster_shelters,2024,Distance to roads
+azmi2024identifyin,Disaster_shelters,2024,Accessibility index
+azmi2024identifyin,Disaster_shelters,2024,Service coverage area
+azmi2024identifyin,Disaster_shelters,2024,Population density
+azmi2024identifyin,Disaster_shelters,2024,Population count
+azmi2024identifyin,Disaster_shelters,2024,Poverty index
+azmi2024identifyin,Disaster_shelters,2024,Migration / growth rate
+azmi2024identifyin,Disaster_shelters,2024,Flood risk
+azmi2024identifyin,Disaster_shelters,2024,Exclusion / buffer zones
+bashir2021selecting,Disaster_shelters,2021,Land use / Land cover
+bashir2021selecting,Disaster_shelters,2021,Soil type
+bashir2021selecting,Disaster_shelters,2021,Accessibility index
+bashir2021selecting,Disaster_shelters,2021,Service coverage area
+bashir2021selecting,Disaster_shelters,2021,Population density
+bashir2021selecting,Disaster_shelters,2021,Population count
+bashir2021selecting,Disaster_shelters,2021,Commercial density
+bashir2021selecting,Disaster_shelters,2021,Migration / growth rate
+bashir2021selecting,Disaster_shelters,2021,Flood risk
+bashir2021selecting,Disaster_shelters,2021,Landslide risk
+bashir2021selecting,Disaster_shelters,2021,Biodiversity / Habitat
+bashir2021selecting,Disaster_shelters,2021,Exclusion / buffer zones
+bashir2021selecting,Disaster_shelters,2021,Disaster risk zone
+bathrellos2017estimation,Disaster_shelters,2017,Slope
+bathrellos2017estimation,Disaster_shelters,2017,Elevation / DEM
+bathrellos2017estimation,Disaster_shelters,2017,Aspect
+bathrellos2017estimation,Disaster_shelters,2017,Land use / Land cover
+bathrellos2017estimation,Disaster_shelters,2017,Soil type
+bathrellos2017estimation,Disaster_shelters,2017,Geology / Lithology
+bathrellos2017estimation,Disaster_shelters,2017,Drainage density
+bathrellos2017estimation,Disaster_shelters,2017,Distance to roads
+bathrellos2017estimation,Disaster_shelters,2017,Population count
+bathrellos2017estimation,Disaster_shelters,2017,Migration / growth rate
+bathrellos2017estimation,Disaster_shelters,2017,Flood risk
+bathrellos2017estimation,Disaster_shelters,2017,Seismic hazard
+bathrellos2017estimation,Disaster_shelters,2017,Landslide risk
+bathrellos2017estimation,Disaster_shelters,2017,Biodiversity / Habitat
+bathrellos2017estimation,Disaster_shelters,2017,Drought risk
+bathrellos2017estimation,Disaster_shelters,2017,Erosion risk
+bathrellos2017estimation,Disaster_shelters,2017,Exclusion / buffer zones
+bathrellos2017estimation,Disaster_shelters,2017,Disaster risk zone
+cetinkaya2022ahp,Disaster_shelters,2022,Slope
+cetinkaya2022ahp,Disaster_shelters,2022,Elevation / DEM
+cetinkaya2022ahp,Disaster_shelters,2022,Service coverage area
+cetinkaya2022ahp,Disaster_shelters,2022,Population count
+cetinkaya2022ahp,Disaster_shelters,2022,Migration / growth rate
+cetinkaya2022ahp,Disaster_shelters,2022,Seismic hazard
+cetinkaya2022ahp,Disaster_shelters,2022,Landslide risk
+cetinkaya2022ahp,Disaster_shelters,2022,Drought risk
+cetinkaya2022ahp,Disaster_shelters,2022,Exclusion / buffer zones
+chaudhary2016analytic,Disaster_shelters,2016,Land use / Land cover
+chaudhary2016analytic,Disaster_shelters,2016,Geology / Lithology
+chaudhary2016analytic,Disaster_shelters,2016,Proximity to water bodies
+chaudhary2016analytic,Disaster_shelters,2016,Distance to roads
+chaudhary2016analytic,Disaster_shelters,2016,Distance to transit stops
+chaudhary2016analytic,Disaster_shelters,2016,Accessibility index
+chaudhary2016analytic,Disaster_shelters,2016,Travel time / distance
+chaudhary2016analytic,Disaster_shelters,2016,Population density
+chaudhary2016analytic,Disaster_shelters,2016,Population count
+chaudhary2016analytic,Disaster_shelters,2016,Seismic hazard
+chaudhary2016analytic,Disaster_shelters,2016,Landslide risk
+chaudhary2016analytic,Disaster_shelters,2016,Planning policy
+denekos2021siting,Disaster_shelters,2021,Slope
+denekos2021siting,Disaster_shelters,2021,Elevation / DEM
+denekos2021siting,Disaster_shelters,2021,Soil type
+denekos2021siting,Disaster_shelters,2021,Coastline proximity
+denekos2021siting,Disaster_shelters,2021,Accessibility index
+denekos2021siting,Disaster_shelters,2021,Population density
+denekos2021siting,Disaster_shelters,2021,Population count
+denekos2021siting,Disaster_shelters,2021,Income level
+denekos2021siting,Disaster_shelters,2021,Poverty index
+denekos2021siting,Disaster_shelters,2021,Employment / jobs
+denekos2021siting,Disaster_shelters,2021,Migration / growth rate
+denekos2021siting,Disaster_shelters,2021,Erosion risk
+denekos2021siting,Disaster_shelters,2021,Protected areas
+denekos2021siting,Disaster_shelters,2021,Exclusion / buffer zones
+denekos2021siting,Disaster_shelters,2021,Planning policy
+ersayin2024post,Disaster_shelters,2024,Slope
+ersayin2024post,Disaster_shelters,2024,Elevation / DEM
+ersayin2024post,Disaster_shelters,2024,Aspect
+ersayin2024post,Disaster_shelters,2024,Land use / Land cover
+ersayin2024post,Disaster_shelters,2024,Soil type
+ersayin2024post,Disaster_shelters,2024,Floodplain
+ersayin2024post,Disaster_shelters,2024,Drainage density
+ersayin2024post,Disaster_shelters,2024,Accessibility index
+ersayin2024post,Disaster_shelters,2024,Population count
+ersayin2024post,Disaster_shelters,2024,Flood risk
+ersayin2024post,Disaster_shelters,2024,Seismic hazard
+ersayin2024post,Disaster_shelters,2024,Landslide risk
+ersayin2024post,Disaster_shelters,2024,Biodiversity / Habitat
+ersayin2024post,Disaster_shelters,2024,Drought risk
+ersayin2024post,Disaster_shelters,2024,Exclusion / buffer zones
+ersayin2024post,Disaster_shelters,2024,Disaster risk zone
+hasan2024geo,Disaster_shelters,2024,Slope
+hasan2024geo,Disaster_shelters,2024,Elevation / DEM
+hasan2024geo,Disaster_shelters,2024,Aspect
+hasan2024geo,Disaster_shelters,2024,Land use / Land cover
+hasan2024geo,Disaster_shelters,2024,Soil type
+hasan2024geo,Disaster_shelters,2024,Geology / Lithology
+hasan2024geo,Disaster_shelters,2024,Proximity to water bodies
+hasan2024geo,Disaster_shelters,2024,Floodplain
+hasan2024geo,Disaster_shelters,2024,Drainage density
+hasan2024geo,Disaster_shelters,2024,Coastline proximity
+hasan2024geo,Disaster_shelters,2024,Distance to roads
+hasan2024geo,Disaster_shelters,2024,Distance to railways
+hasan2024geo,Disaster_shelters,2024,Accessibility index
+hasan2024geo,Disaster_shelters,2024,Travel time / distance
+hasan2024geo,Disaster_shelters,2024,Population density
+hasan2024geo,Disaster_shelters,2024,Population count
+hasan2024geo,Disaster_shelters,2024,Income level
+hasan2024geo,Disaster_shelters,2024,Poverty index
+hasan2024geo,Disaster_shelters,2024,Hospital proximity
+hasan2024geo,Disaster_shelters,2024,Flood risk
+hasan2024geo,Disaster_shelters,2024,Seismic hazard
+hasan2024geo,Disaster_shelters,2024,Climate risk
+hasan2024geo,Disaster_shelters,2024,Temperature / Thermal
+hasan2024geo,Disaster_shelters,2024,Erosion risk
+hasan2024geo,Disaster_shelters,2024,Exclusion / buffer zones
+hasan2024geo,Disaster_shelters,2024,Disaster risk zone
+izere2024resettleme,Disaster_shelters,2024,Slope
+izere2024resettleme,Disaster_shelters,2024,Elevation / DEM
+izere2024resettleme,Disaster_shelters,2024,Land use / Land cover
+izere2024resettleme,Disaster_shelters,2024,Soil type
+izere2024resettleme,Disaster_shelters,2024,Geology / Lithology
+izere2024resettleme,Disaster_shelters,2024,Proximity to water bodies
+izere2024resettleme,Disaster_shelters,2024,Floodplain
+izere2024resettleme,Disaster_shelters,2024,Distance to roads
+izere2024resettleme,Disaster_shelters,2024,Accessibility index
+izere2024resettleme,Disaster_shelters,2024,Service coverage area
+izere2024resettleme,Disaster_shelters,2024,Population density
+izere2024resettleme,Disaster_shelters,2024,Population count
+izere2024resettleme,Disaster_shelters,2024,Poverty index
+izere2024resettleme,Disaster_shelters,2024,Social vulnerability
+izere2024resettleme,Disaster_shelters,2024,Employment / jobs
+izere2024resettleme,Disaster_shelters,2024,Hospital proximity
+izere2024resettleme,Disaster_shelters,2024,School proximity
+izere2024resettleme,Disaster_shelters,2024,Commercial density
+izere2024resettleme,Disaster_shelters,2024,Migration / growth rate
+izere2024resettleme,Disaster_shelters,2024,Flood risk
+izere2024resettleme,Disaster_shelters,2024,Landslide risk
+izere2024resettleme,Disaster_shelters,2024,Biodiversity / Habitat
+izere2024resettleme,Disaster_shelters,2024,Climate risk
+izere2024resettleme,Disaster_shelters,2024,Erosion risk
+izere2024resettleme,Disaster_shelters,2024,Cultural heritage
+izere2024resettleme,Disaster_shelters,2024,Disaster risk zone
+lam2024topologica,Disaster_shelters,2024,Accessibility index
+lam2024topologica,Disaster_shelters,2024,Travel time / distance
+lam2024topologica,Disaster_shelters,2024,Service coverage area
+lam2024topologica,Disaster_shelters,2024,Population count
+lam2024topologica,Disaster_shelters,2024,Flood risk
+lam2024topologica,Disaster_shelters,2024,Seismic hazard
+lam2024topologica,Disaster_shelters,2024,Landslide risk
+liu2022mcdm,Disaster_shelters,2022,Slope
+liu2022mcdm,Disaster_shelters,2022,Elevation / DEM
+liu2022mcdm,Disaster_shelters,2022,Aspect
+liu2022mcdm,Disaster_shelters,2022,Land use / Land cover
+liu2022mcdm,Disaster_shelters,2022,Soil type
+liu2022mcdm,Disaster_shelters,2022,Accessibility index
+liu2022mcdm,Disaster_shelters,2022,Population count
+liu2022mcdm,Disaster_shelters,2022,Migration / growth rate
+liu2022mcdm,Disaster_shelters,2022,Seismic hazard
+liu2022mcdm,Disaster_shelters,2022,Landslide risk
+liu2022mcdm,Disaster_shelters,2022,Green space proximity
+liu2022mcdm,Disaster_shelters,2022,Wind conditions
+moustafa2022seismic,Disaster_shelters,2022,Slope
+moustafa2022seismic,Disaster_shelters,2022,Elevation / DEM
+moustafa2022seismic,Disaster_shelters,2022,Land use / Land cover
+moustafa2022seismic,Disaster_shelters,2022,Soil type
+moustafa2022seismic,Disaster_shelters,2022,Geology / Lithology
+moustafa2022seismic,Disaster_shelters,2022,Proximity to water bodies
+moustafa2022seismic,Disaster_shelters,2022,Drainage density
+moustafa2022seismic,Disaster_shelters,2022,Coastline proximity
+moustafa2022seismic,Disaster_shelters,2022,Social vulnerability
+moustafa2022seismic,Disaster_shelters,2022,Flood risk
+moustafa2022seismic,Disaster_shelters,2022,Seismic hazard
+moustafa2022seismic,Disaster_shelters,2022,Landslide risk
+moustafa2022seismic,Disaster_shelters,2022,Solar radiation
+moustafa2022seismic,Disaster_shelters,2022,Disaster risk zone
+moustafa2022seismic,Disaster_shelters,2022,Environmental regulation
+nyimbili2020comparativ,Disaster_shelters,2020,Elevation / DEM
+nyimbili2020comparativ,Disaster_shelters,2020,Soil type
+nyimbili2020comparativ,Disaster_shelters,2020,Distance to roads
+nyimbili2020comparativ,Disaster_shelters,2020,Distance to transit stops
+nyimbili2020comparativ,Disaster_shelters,2020,Accessibility index
+nyimbili2020comparativ,Disaster_shelters,2020,Distance to power grid
+nyimbili2020comparativ,Disaster_shelters,2020,Service coverage area
+nyimbili2020comparativ,Disaster_shelters,2020,Population density
+nyimbili2020comparativ,Disaster_shelters,2020,Population count
+nyimbili2020comparativ,Disaster_shelters,2020,Migration / growth rate
+nyimbili2020comparativ,Disaster_shelters,2020,Seismic hazard
+nyimbili2020hybrid,Disaster_shelters,2020,Land use / Land cover
+nyimbili2020hybrid,Disaster_shelters,2020,Soil type
+nyimbili2020hybrid,Disaster_shelters,2020,Distance to roads
+nyimbili2020hybrid,Disaster_shelters,2020,Distance to transit stops
+nyimbili2020hybrid,Disaster_shelters,2020,Accessibility index
+nyimbili2020hybrid,Disaster_shelters,2020,Travel time / distance
+nyimbili2020hybrid,Disaster_shelters,2020,Service coverage area
+nyimbili2020hybrid,Disaster_shelters,2020,Population density
+nyimbili2020hybrid,Disaster_shelters,2020,Population count
+nyimbili2020hybrid,Disaster_shelters,2020,Migration / growth rate
+nyimbili2020hybrid,Disaster_shelters,2020,Seismic hazard
+nyimbili2020hybrid,Disaster_shelters,2020,Landslide risk
+nyimbili2020hybrid,Disaster_shelters,2020,Zoning regulations
+nyimbili2020hybrid,Disaster_shelters,2020,Disaster risk zone
+rendana2023flood,Disaster_shelters,2023,Slope
+rendana2023flood,Disaster_shelters,2023,Elevation / DEM
+rendana2023flood,Disaster_shelters,2023,Land use / Land cover
+rendana2023flood,Disaster_shelters,2023,Soil type
+rendana2023flood,Disaster_shelters,2023,Geology / Lithology
+rendana2023flood,Disaster_shelters,2023,Proximity to water bodies
+rendana2023flood,Disaster_shelters,2023,Floodplain
+rendana2023flood,Disaster_shelters,2023,Drainage density
+rendana2023flood,Disaster_shelters,2023,Distance to roads
+rendana2023flood,Disaster_shelters,2023,Population count
+rendana2023flood,Disaster_shelters,2023,Employment / jobs
+rendana2023flood,Disaster_shelters,2023,Flood risk
+rendana2023flood,Disaster_shelters,2023,Air quality / pollution
+rendana2023flood,Disaster_shelters,2023,Climate risk
+rendana2023flood,Disaster_shelters,2023,Drought risk
+rendana2023flood,Disaster_shelters,2023,Protected areas
+rendana2023flood,Disaster_shelters,2023,Cultural heritage
+rendana2023flood,Disaster_shelters,2023,Disaster risk zone
+skilodimou2019hazard,Disaster_shelters,2019,Slope
+skilodimou2019hazard,Disaster_shelters,2019,Elevation / DEM
+skilodimou2019hazard,Disaster_shelters,2019,Land use / Land cover
+skilodimou2019hazard,Disaster_shelters,2019,Soil type
+skilodimou2019hazard,Disaster_shelters,2019,Geology / Lithology
+skilodimou2019hazard,Disaster_shelters,2019,Floodplain
+skilodimou2019hazard,Disaster_shelters,2019,Drainage density
+skilodimou2019hazard,Disaster_shelters,2019,Land value / price
+skilodimou2019hazard,Disaster_shelters,2019,Migration / growth rate
+skilodimou2019hazard,Disaster_shelters,2019,Flood risk
+skilodimou2019hazard,Disaster_shelters,2019,Seismic hazard
+skilodimou2019hazard,Disaster_shelters,2019,Landslide risk
+skilodimou2019hazard,Disaster_shelters,2019,Biodiversity / Habitat
+skilodimou2019hazard,Disaster_shelters,2019,Exclusion / buffer zones
+skilodimou2019hazard,Disaster_shelters,2019,Disaster risk zone
+turker2024reimaginin,Disaster_shelters,2024,Slope
+turker2024reimaginin,Disaster_shelters,2024,Elevation / DEM
+turker2024reimaginin,Disaster_shelters,2024,Aspect
+turker2024reimaginin,Disaster_shelters,2024,Distance to roads
+turker2024reimaginin,Disaster_shelters,2024,Distance to transit stops
+turker2024reimaginin,Disaster_shelters,2024,Accessibility index
+turker2024reimaginin,Disaster_shelters,2024,Population density
+turker2024reimaginin,Disaster_shelters,2024,Population count
+turker2024reimaginin,Disaster_shelters,2024,School proximity
+turker2024reimaginin,Disaster_shelters,2024,Flood risk
+turker2024reimaginin,Disaster_shelters,2024,Seismic hazard
+turker2024reimaginin,Disaster_shelters,2024,Green space proximity
+turker2024reimaginin,Disaster_shelters,2024,Biodiversity / Habitat
+turker2024reimaginin,Disaster_shelters,2024,Protected areas
+younes2022refugee,Disaster_shelters,2022,Slope
+younes2022refugee,Disaster_shelters,2022,Elevation / DEM
+younes2022refugee,Disaster_shelters,2022,Land use / Land cover
+younes2022refugee,Disaster_shelters,2022,Soil type
+younes2022refugee,Disaster_shelters,2022,Proximity to water bodies
+younes2022refugee,Disaster_shelters,2022,Floodplain
+younes2022refugee,Disaster_shelters,2022,Distance to roads
+younes2022refugee,Disaster_shelters,2022,Distance to railways
+younes2022refugee,Disaster_shelters,2022,Accessibility index
+younes2022refugee,Disaster_shelters,2022,Population count
+younes2022refugee,Disaster_shelters,2022,Poverty index
+younes2022refugee,Disaster_shelters,2022,Employment / jobs
+younes2022refugee,Disaster_shelters,2022,Hospital proximity
+younes2022refugee,Disaster_shelters,2022,Migration / growth rate
+younes2022refugee,Disaster_shelters,2022,Flood risk
+younes2022refugee,Disaster_shelters,2022,Seismic hazard
+younes2022refugee,Disaster_shelters,2022,Landslide risk
+younes2022refugee,Disaster_shelters,2022,Climate risk
+younes2022refugee,Disaster_shelters,2022,Wind conditions
+younes2022refugee,Disaster_shelters,2022,Drought risk
+younes2022refugee,Disaster_shelters,2022,Cultural heritage
+younes2022refugee,Disaster_shelters,2022,Disaster risk zone
+departmentof2024factors,EV_charging,2024,Slope
+departmentof2024factors,EV_charging,2024,Aspect
+departmentof2024factors,EV_charging,2024,Land use / Land cover
+departmentof2024factors,EV_charging,2024,Distance to power grid
+departmentof2024factors,EV_charging,2024,Parking availability
+departmentof2024factors,EV_charging,2024,Population density
+departmentof2024factors,EV_charging,2024,Population count
+departmentof2024factors,EV_charging,2024,Green space proximity
+departmentof2024factors,EV_charging,2024,Wind conditions
+departmentof2024factors,EV_charging,2024,Planning policy
+elomiya2024hybrid,EV_charging,2024,Slope
+elomiya2024hybrid,EV_charging,2024,Elevation / DEM
+elomiya2024hybrid,EV_charging,2024,Aspect
+elomiya2024hybrid,EV_charging,2024,Land use / Land cover
+elomiya2024hybrid,EV_charging,2024,Soil type
+elomiya2024hybrid,EV_charging,2024,Geology / Lithology
+elomiya2024hybrid,EV_charging,2024,Proximity to water bodies
+elomiya2024hybrid,EV_charging,2024,Floodplain
+elomiya2024hybrid,EV_charging,2024,Distance to roads
+elomiya2024hybrid,EV_charging,2024,Distance to transit stops
+elomiya2024hybrid,EV_charging,2024,Accessibility index
+elomiya2024hybrid,EV_charging,2024,Distance to power grid
+elomiya2024hybrid,EV_charging,2024,Parking availability
+elomiya2024hybrid,EV_charging,2024,Service coverage area
+elomiya2024hybrid,EV_charging,2024,Population density
+elomiya2024hybrid,EV_charging,2024,Population count
+elomiya2024hybrid,EV_charging,2024,Demand density
+elomiya2024hybrid,EV_charging,2024,Land value / price
+elomiya2024hybrid,EV_charging,2024,Employment / jobs
+elomiya2024hybrid,EV_charging,2024,Commercial density
+elomiya2024hybrid,EV_charging,2024,Flood risk
+elomiya2024hybrid,EV_charging,2024,Seismic hazard
+elomiya2024hybrid,EV_charging,2024,Landslide risk
+elomiya2024hybrid,EV_charging,2024,Air quality / pollution
+elomiya2024hybrid,EV_charging,2024,Noise level
+elomiya2024hybrid,EV_charging,2024,NDVI / Vegetation index
+elomiya2024hybrid,EV_charging,2024,Green space proximity
+elomiya2024hybrid,EV_charging,2024,Carbon emissions
+elomiya2024hybrid,EV_charging,2024,Solar radiation
+elomiya2024hybrid,EV_charging,2024,Disaster risk zone
+ghosh2021hexagonal,EV_charging,2021,Land use / Land cover
+ghosh2021hexagonal,EV_charging,2021,Proximity to water bodies
+ghosh2021hexagonal,EV_charging,2021,Distance to railways
+ghosh2021hexagonal,EV_charging,2021,Distance to transit stops
+ghosh2021hexagonal,EV_charging,2021,Distance to power grid
+ghosh2021hexagonal,EV_charging,2021,Parking availability
+ghosh2021hexagonal,EV_charging,2021,Service coverage area
+ghosh2021hexagonal,EV_charging,2021,Population density
+ghosh2021hexagonal,EV_charging,2021,Population count
+ghosh2021hexagonal,EV_charging,2021,Demand density
+ghosh2021hexagonal,EV_charging,2021,Employment / jobs
+ghosh2021hexagonal,EV_charging,2021,Migration / growth rate
+ghosh2021hexagonal,EV_charging,2021,Landslide risk
+ghosh2021hexagonal,EV_charging,2021,Air quality / pollution
+ghosh2021hexagonal,EV_charging,2021,Carbon emissions
+guler2020suitable,EV_charging,2020,Slope
+guler2020suitable,EV_charging,2020,Elevation / DEM
+guler2020suitable,EV_charging,2020,Land use / Land cover
+guler2020suitable,EV_charging,2020,Accessibility index
+guler2020suitable,EV_charging,2020,Population density
+guler2020suitable,EV_charging,2020,Population count
+guler2020suitable,EV_charging,2020,Land value / price
+guler2020suitable,EV_charging,2020,Air quality / pollution
+haticegokler2024electric,EV_charging,2024,Slope
+haticegokler2024electric,EV_charging,2024,Elevation / DEM
+haticegokler2024electric,EV_charging,2024,Proximity to water bodies
+haticegokler2024electric,EV_charging,2024,Distance to roads
+haticegokler2024electric,EV_charging,2024,Accessibility index
+haticegokler2024electric,EV_charging,2024,Distance to power grid
+haticegokler2024electric,EV_charging,2024,Service coverage area
+haticegokler2024electric,EV_charging,2024,Population density
+haticegokler2024electric,EV_charging,2024,Population count
+haticegokler2024electric,EV_charging,2024,Employment / jobs
+haticegokler2024electric,EV_charging,2024,Seismic hazard
+haticegokler2024electric,EV_charging,2024,Landslide risk
+haticegokler2024electric,EV_charging,2024,Air quality / pollution
+haticegokler2024electric,EV_charging,2024,Noise level
+haticegokler2024electric,EV_charging,2024,Green space proximity
+haticegokler2024electric,EV_charging,2024,Biodiversity / Habitat
+haticegokler2024electric,EV_charging,2024,Carbon emissions
+haticegokler2024electric,EV_charging,2024,Solar radiation
+haticegokler2024electric,EV_charging,2024,Protected areas
+kaya2021developmen,EV_charging,2021,Slope
+kaya2021developmen,EV_charging,2021,Aspect
+kaya2021developmen,EV_charging,2021,Distance to transit stops
+kaya2021developmen,EV_charging,2021,Accessibility index
+kaya2021developmen,EV_charging,2021,Distance to power grid
+kaya2021developmen,EV_charging,2021,Service coverage area
+kaya2021developmen,EV_charging,2021,Population count
+kaya2021developmen,EV_charging,2021,Demand density
+kaya2021developmen,EV_charging,2021,Income level
+kaya2021developmen,EV_charging,2021,Landslide risk
+kaya2021developmen,EV_charging,2021,Air quality / pollution
+kaya2021developmen,EV_charging,2021,Noise level
+kaya2021developmen,EV_charging,2021,Carbon emissions
+kaya2021developmen,EV_charging,2021,Climate risk
+kaya2021developmen,EV_charging,2021,Planning policy
+kaya2022electric,EV_charging,2022,Slope
+kaya2022electric,EV_charging,2022,Aspect
+kaya2022electric,EV_charging,2022,Distance to transit stops
+kaya2022electric,EV_charging,2022,Travel time / distance
+kaya2022electric,EV_charging,2022,Service coverage area
+kaya2022electric,EV_charging,2022,Population count
+kaya2022electric,EV_charging,2022,Commercial density
+kaya2022electric,EV_charging,2022,Air quality / pollution
+kaya2022electric,EV_charging,2022,Noise level
+kaya2022electric,EV_charging,2022,Green space proximity
+kaya2022electric,EV_charging,2022,Carbon emissions
+kaya2022electric,EV_charging,2022,Drought risk
+kazempour2025geospatial,EV_charging,2025,Slope
+kazempour2025geospatial,EV_charging,2025,Land use / Land cover
+kazempour2025geospatial,EV_charging,2025,Proximity to water bodies
+kazempour2025geospatial,EV_charging,2025,Topographic Wetness Index
+kazempour2025geospatial,EV_charging,2025,Distance to roads
+kazempour2025geospatial,EV_charging,2025,Accessibility index
+kazempour2025geospatial,EV_charging,2025,Distance to utilities
+kazempour2025geospatial,EV_charging,2025,Parking availability
+kazempour2025geospatial,EV_charging,2025,Travel time / distance
+kazempour2025geospatial,EV_charging,2025,Population density
+kazempour2025geospatial,EV_charging,2025,Population count
+kazempour2025geospatial,EV_charging,2025,Demand density
+kazempour2025geospatial,EV_charging,2025,Income level
+kazempour2025geospatial,EV_charging,2025,Migration / growth rate
+kazempour2025geospatial,EV_charging,2025,Flood risk
+kazempour2025geospatial,EV_charging,2025,Air quality / pollution
+kazempour2025geospatial,EV_charging,2025,Noise level
+kazempour2025geospatial,EV_charging,2025,Green space proximity
+kazempour2025geospatial,EV_charging,2025,Carbon emissions
+kazempour2025geospatial,EV_charging,2025,Exclusion / buffer zones
+khalife2022public,EV_charging,2022,Aspect
+khalife2022public,EV_charging,2022,Distance to transit stops
+khalife2022public,EV_charging,2022,Distance to power grid
+khalife2022public,EV_charging,2022,Service coverage area
+khalife2022public,EV_charging,2022,Population density
+khalife2022public,EV_charging,2022,Population count
+khalife2022public,EV_charging,2022,Demand density
+khalife2022public,EV_charging,2022,Employment / jobs
+khalife2022public,EV_charging,2022,Commercial density
+khalife2022public,EV_charging,2022,Carbon emissions
+khalife2022public,EV_charging,2022,Protected areas
+mahdy2022optimise,EV_charging,2022,Slope
+mahdy2022optimise,EV_charging,2022,Elevation / DEM
+mahdy2022optimise,EV_charging,2022,Distance to roads
+mahdy2022optimise,EV_charging,2022,Distance to transit stops
+mahdy2022optimise,EV_charging,2022,Accessibility index
+mahdy2022optimise,EV_charging,2022,Parking availability
+mahdy2022optimise,EV_charging,2022,Population density
+mahdy2022optimise,EV_charging,2022,Population count
+mahdy2022optimise,EV_charging,2022,Air quality / pollution
+mahdy2022optimise,EV_charging,2022,Green space proximity
+mahdy2022optimise,EV_charging,2022,Carbon emissions
+mahdy2022optimise,EV_charging,2022,Wind conditions
+mahdy2022optimise,EV_charging,2022,Zoning regulations
+mahdy2022optimise,EV_charging,2022,Exclusion / buffer zones
+momin2025siting,EV_charging,2025,Slope
+momin2025siting,EV_charging,2025,Aspect
+momin2025siting,EV_charging,2025,Land use / Land cover
+momin2025siting,EV_charging,2025,Floodplain
+momin2025siting,EV_charging,2025,Distance to roads
+momin2025siting,EV_charging,2025,Distance to transit stops
+momin2025siting,EV_charging,2025,Road network density
+momin2025siting,EV_charging,2025,Accessibility index
+momin2025siting,EV_charging,2025,Distance to power grid
+momin2025siting,EV_charging,2025,Parking availability
+momin2025siting,EV_charging,2025,Travel time / distance
+momin2025siting,EV_charging,2025,Service coverage area
+momin2025siting,EV_charging,2025,Population density
+momin2025siting,EV_charging,2025,Population count
+momin2025siting,EV_charging,2025,Demand density
+momin2025siting,EV_charging,2025,Employment / jobs
+momin2025siting,EV_charging,2025,Commercial density
+momin2025siting,EV_charging,2025,Flood risk
+momin2025siting,EV_charging,2025,Landslide risk
+momin2025siting,EV_charging,2025,Air quality / pollution
+momin2025siting,EV_charging,2025,Carbon emissions
+momin2025siting,EV_charging,2025,Exclusion / buffer zones
+momin2025siting,EV_charging,2025,Disaster risk zone
+rane2023mif,EV_charging,2023,Slope
+rane2023mif,EV_charging,2023,Aspect
+rane2023mif,EV_charging,2023,Proximity to water bodies
+rane2023mif,EV_charging,2023,Distance to roads
+rane2023mif,EV_charging,2023,Distance to railways
+rane2023mif,EV_charging,2023,Distance to transit stops
+rane2023mif,EV_charging,2023,Accessibility index
+rane2023mif,EV_charging,2023,Distance to power grid
+rane2023mif,EV_charging,2023,Travel time / distance
+rane2023mif,EV_charging,2023,Service coverage area
+rane2023mif,EV_charging,2023,Population density
+rane2023mif,EV_charging,2023,Population count
+rane2023mif,EV_charging,2023,Demand density
+rane2023mif,EV_charging,2023,Commercial density
+rane2023mif,EV_charging,2023,Migration / growth rate
+rane2023mif,EV_charging,2023,Flood risk
+rane2023mif,EV_charging,2023,Air quality / pollution
+rane2023mif,EV_charging,2023,Noise level
+rane2023mif,EV_charging,2023,NDVI / Vegetation index
+rane2023mif,EV_charging,2023,Green space proximity
+rane2023mif,EV_charging,2023,Carbon emissions
+rane2023mif,EV_charging,2023,Climate risk
+rane2023mif,EV_charging,2023,Solar radiation
+rane2023mif,EV_charging,2023,Wind conditions
+rane2023mif,EV_charging,2023,Zoning regulations
+rane2023mif,EV_charging,2023,Planning policy
+rashmitha2024novel,EV_charging,2024,Aspect
+rashmitha2024novel,EV_charging,2024,Land use / Land cover
+rashmitha2024novel,EV_charging,2024,Proximity to water bodies
+rashmitha2024novel,EV_charging,2024,Accessibility index
+rashmitha2024novel,EV_charging,2024,Distance to power grid
+rashmitha2024novel,EV_charging,2024,Distance to utilities
+rashmitha2024novel,EV_charging,2024,Travel time / distance
+rashmitha2024novel,EV_charging,2024,Service coverage area
+rashmitha2024novel,EV_charging,2024,Population density
+rashmitha2024novel,EV_charging,2024,Population count
+rashmitha2024novel,EV_charging,2024,Land value / price
+rashmitha2024novel,EV_charging,2024,Air quality / pollution
+rashmitha2024novel,EV_charging,2024,Green space proximity
+rashmitha2024novel,EV_charging,2024,Carbon emissions
+razeghi2024strategic,EV_charging,2024,Proximity to water bodies
+razeghi2024strategic,EV_charging,2024,Demand density
+razeghi2024strategic,EV_charging,2024,Carbon emissions
+szterlikgrzy2023assessing,EV_charging,2023,Slope
+szterlikgrzy2023assessing,EV_charging,2023,Accessibility index
+szterlikgrzy2023assessing,EV_charging,2023,Population density
+szterlikgrzy2023assessing,EV_charging,2023,Population count
+szterlikgrzy2023assessing,EV_charging,2023,Land value / price
+zhou2021geographic,EV_charging,2021,Land use / Land cover
+zhou2021geographic,EV_charging,2021,Service coverage area
+zhou2021geographic,EV_charging,2021,Population density
+zhou2021geographic,EV_charging,2021,Population count
+zhou2021geographic,EV_charging,2021,Land value / price
+zhou2021geographic,EV_charging,2021,Green space proximity
+zhou2021geographic,EV_charging,2021,Solar radiation
+zhou2022three,EV_charging,2022,Land use / Land cover
+zhou2022three,EV_charging,2022,Distance to power grid
+zhou2022three,EV_charging,2022,Service coverage area
+zhou2022three,EV_charging,2022,Population count
+zhou2022three,EV_charging,2022,Demand density
+zhou2022three,EV_charging,2022,Carbon emissions
+zhou2022three,EV_charging,2022,Solar radiation
+zhou2022three,EV_charging,2022,Temperature / Thermal
+chiteculo2022effects,Road_network,2022,Slope
+chiteculo2022effects,Road_network,2022,Elevation / DEM
+chiteculo2022effects,Road_network,2022,Aspect
+chiteculo2022effects,Road_network,2022,Land use / Land cover
+chiteculo2022effects,Road_network,2022,Soil type
+chiteculo2022effects,Road_network,2022,Geology / Lithology
+chiteculo2022effects,Road_network,2022,Proximity to water bodies
+chiteculo2022effects,Road_network,2022,Distance to roads
+chiteculo2022effects,Road_network,2022,Accessibility index
+chiteculo2022effects,Road_network,2022,Population density
+chiteculo2022effects,Road_network,2022,Population count
+chiteculo2022effects,Road_network,2022,Landslide risk
+chiteculo2022effects,Road_network,2022,Biodiversity / Habitat
+chiteculo2022effects,Road_network,2022,Solar radiation
+chiteculo2022effects,Road_network,2022,Protected areas
+dinda2018transport,Road_network,2018,Aspect
+dinda2018transport,Road_network,2018,Land use / Land cover
+dinda2018transport,Road_network,2018,Proximity to water bodies
+dinda2018transport,Road_network,2018,Road network density
+dinda2018transport,Road_network,2018,Accessibility index
+dinda2018transport,Road_network,2018,Parking availability
+dinda2018transport,Road_network,2018,Service coverage area
+dinda2018transport,Road_network,2018,Population density
+dinda2018transport,Road_network,2018,Population count
+dinda2018transport,Road_network,2018,Employment / jobs
+dinda2018transport,Road_network,2018,Protected areas
+drazic2023morphometr,Road_network,2023,Slope
+drazic2023morphometr,Road_network,2023,Elevation / DEM
+drazic2023morphometr,Road_network,2023,Aspect
+drazic2023morphometr,Road_network,2023,Land use / Land cover
+drazic2023morphometr,Road_network,2023,Soil type
+drazic2023morphometr,Road_network,2023,Proximity to water bodies
+drazic2023morphometr,Road_network,2023,Drainage density
+drazic2023morphometr,Road_network,2023,Road network density
+drazic2023morphometr,Road_network,2023,Accessibility index
+drazic2023morphometr,Road_network,2023,Biodiversity / Habitat
+drazic2023morphometr,Road_network,2023,Protected areas
+drazic2023morphometr,Road_network,2023,Exclusion / buffer zones
+kolanuvada2022ghat,Road_network,2022,Slope
+kolanuvada2022ghat,Road_network,2022,Elevation / DEM
+kolanuvada2022ghat,Road_network,2022,Aspect
+kolanuvada2022ghat,Road_network,2022,Land use / Land cover
+kolanuvada2022ghat,Road_network,2022,Soil type
+kolanuvada2022ghat,Road_network,2022,Geology / Lithology
+kolanuvada2022ghat,Road_network,2022,Proximity to water bodies
+kolanuvada2022ghat,Road_network,2022,Topographic Wetness Index
+kolanuvada2022ghat,Road_network,2022,Curvature
+kolanuvada2022ghat,Road_network,2022,Drainage density
+kolanuvada2022ghat,Road_network,2022,Road network density
+kolanuvada2022ghat,Road_network,2022,Travel time / distance
+kolanuvada2022ghat,Road_network,2022,Service coverage area
+kolanuvada2022ghat,Road_network,2022,Flood risk
+kolanuvada2022ghat,Road_network,2022,Landslide risk
+kolanuvada2022ghat,Road_network,2022,NDVI / Vegetation index
+kolanuvada2022ghat,Road_network,2022,Biodiversity / Habitat
+kolanuvada2022ghat,Road_network,2022,Erosion risk
+kolanuvada2022ghat,Road_network,2022,Cultural heritage
+kolanuvada2022ghat,Road_network,2022,Land ownership
+kolanuvada2022ghat,Road_network,2022,Disaster risk zone
+poi2021road,Road_network,2021,Slope
+poi2021road,Road_network,2021,Elevation / DEM
+poi2021road,Road_network,2021,Soil type
+poi2021road,Road_network,2021,Drainage density
+poi2021road,Road_network,2021,Accessibility index
+poi2021road,Road_network,2021,Population count
+poi2021road,Road_network,2021,Landslide risk
+talebi2019mcdm,Road_network,2019,Slope
+talebi2019mcdm,Road_network,2019,Elevation / DEM
+talebi2019mcdm,Road_network,2019,Aspect
+talebi2019mcdm,Road_network,2019,Land use / Land cover
+talebi2019mcdm,Road_network,2019,Soil type
+talebi2019mcdm,Road_network,2019,Geology / Lithology
+talebi2019mcdm,Road_network,2019,Distance to roads
+talebi2019mcdm,Road_network,2019,Road network density
+talebi2019mcdm,Road_network,2019,Accessibility index
+talebi2019mcdm,Road_network,2019,Landslide risk
+talebi2019mcdm,Road_network,2019,Protected areas
+talebi2020classifica,Road_network,2020,Slope
+talebi2020classifica,Road_network,2020,Elevation / DEM
+talebi2020classifica,Road_network,2020,Soil type
+talebi2020classifica,Road_network,2020,Road network density
+talebi2020classifica,Road_network,2020,Accessibility index
+talebi2020classifica,Road_network,2020,Biodiversity / Habitat
+talebi2020classifica,Road_network,2020,Erosion risk
+talebi2020classifica,Road_network,2020,Exclusion / buffer zones
+xia2020selecting,Road_network,2020,Slope
+xia2020selecting,Road_network,2020,Elevation / DEM
+xia2020selecting,Road_network,2020,Land use / Land cover
+xia2020selecting,Road_network,2020,Soil type
+xia2020selecting,Road_network,2020,Proximity to water bodies
+xia2020selecting,Road_network,2020,Population density
+xia2020selecting,Road_network,2020,Population count
+xia2020selecting,Road_network,2020,Land value / price
+xia2020selecting,Road_network,2020,Landslide risk
+xia2020selecting,Road_network,2020,NDVI / Vegetation index
+xia2020selecting,Road_network,2020,Land ownership
+dai2023comparativ,Multi_urban,2023,Aspect
+dai2023comparativ,Multi_urban,2023,Land use / Land cover
+dai2023comparativ,Multi_urban,2023,Proximity to water bodies
+dai2023comparativ,Multi_urban,2023,Accessibility index
+dai2023comparativ,Multi_urban,2023,Population density
+dai2023comparativ,Multi_urban,2023,Population count
+dai2023comparativ,Multi_urban,2023,Land value / price
+dai2023comparativ,Multi_urban,2023,Employment / jobs
+dai2023comparativ,Multi_urban,2023,Commercial density
+dai2023comparativ,Multi_urban,2023,Air quality / pollution
+dai2023comparativ,Multi_urban,2023,Green space proximity
+dai2023comparativ,Multi_urban,2023,Biodiversity / Habitat
+dai2023comparativ,Multi_urban,2023,Carbon emissions
+dai2023comparativ,Multi_urban,2023,Cultural heritage
+dai2023comparativ,Multi_urban,2023,Planning policy
+dai2023comparativ,Multi_urban,2023,Disaster risk zone

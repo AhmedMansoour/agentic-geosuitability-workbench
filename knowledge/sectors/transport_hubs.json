@@ -1,0 +1,1178 @@
+{
+  "slug": "transport_hubs",
+  "name": "Transport hubs",
+  "study_count": 22,
+  "review_studies": [
+    {
+      "key": "ajman2021environmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Ajman",
+      "title": "Environmental Impact Assessment (EIA) Using Geographical Information System (GIS): An Integrated Land Suitability Analysis of Filling Stations",
+      "n_factors": 10
+    },
+    {
+      "key": "blad2022methodolog",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Blad",
+      "title": "A methodology to determine suitable locations for regional shared mobility hubs",
+      "n_factors": 8
+    },
+    {
+      "key": "brunner2011analytic",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2011,
+      "first_author": "Brunner",
+      "title": "Analytic Hierarchy Process and Geographic Information Systems to Identify Optimal Transit Alignments",
+      "n_factors": 8
+    },
+    {
+      "key": "calskan2023cartograph",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Çalışkan",
+      "title": "Cartographic Modelling and Multi-Criteria Analysis (CMCA) for Rail Transit Suitability",
+      "n_factors": 17
+    },
+    {
+      "key": "colak2023multicrite",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Çolak",
+      "title": "Multicriteria decision and sensitivity analysis support for optimal airport site locations in Ordu Province, Turkey",
+      "n_factors": 16
+    },
+    {
+      "key": "erkan2020combining",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2020,
+      "first_author": "Erkan",
+      "title": "Combining AHP and ROC with GIS for Airport Site Selection: A Case Study in Libya",
+      "n_factors": 15
+    },
+    {
+      "key": "feng2023emergency",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Feng",
+      "title": "Emergency logistics centers site selection by multi-criteria decision-making and GIS",
+      "n_factors": 15
+    },
+    {
+      "key": "gumusay2016marina",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2016,
+      "first_author": "Gumusay",
+      "title": "An assessment of site suitability for marina construction in Istanbul, Turkey, using GIS and AHP multicriteria decision analysis",
+      "n_factors": 13
+    },
+    {
+      "key": "husain2012tnb",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2012,
+      "first_author": "Husain",
+      "title": "A study on TNB transmission line route sustainability and suitability using GIS-AHP",
+      "n_factors": 14
+    },
+    {
+      "key": "kine2025dry",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Kine",
+      "title": "GIS based multi-criteria decision-making approach for dry port location analysis: The case of Ethiopia",
+      "n_factors": 16
+    },
+    {
+      "key": "li2021supporting",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Li",
+      "title": "Land suitability assessment for supporting transport planning based on carrying capacity and construction demand",
+      "n_factors": 12
+    },
+    {
+      "key": "onden2016logistics",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2016,
+      "first_author": "Önden",
+      "title": "Evaluation of the logistics center locations using a multi-criteria spatial approach",
+      "n_factors": 8
+    },
+    {
+      "key": "onden2022determinat",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Önden",
+      "title": "A multi-criteria spatial approach for determination of the logistics center locations in metropolitan areas",
+      "n_factors": 7
+    },
+    {
+      "key": "onden2023planning",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Önden",
+      "title": "A spatial multi-criteria decision-making model for planning new logistic centers in metropolitan areas",
+      "n_factors": 9
+    },
+    {
+      "key": "raad2024hybrid",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2024,
+      "first_author": "Raad",
+      "title": "A hybrid robust SBM-DEA, multiple regression, and MCDM-GIS model for airport site selection: Case study of Sistan and Baluchestan Province, Iran",
+      "n_factors": 18
+    },
+    {
+      "key": "song2021railway",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Song",
+      "title": "GIS-based multi-criteria railway design with spatial environmental considerations",
+      "n_factors": 14
+    },
+    {
+      "key": "sun2025framework",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Sun",
+      "title": "Site selection decision framework for origin-based aquatic product logistics center under ecological constraints: A case study of the Nansi Lake Region, China",
+      "n_factors": 16
+    },
+    {
+      "key": "turan2018fuzzy",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2018,
+      "first_author": "Turan",
+      "title": "An Integrated Fuzzy Multi-criteria Approach for Evaluation of Energy Resources: A Case Study of Turkey",
+      "n_factors": 3
+    },
+    {
+      "key": "unknown2023constructi",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "",
+      "title": "Site suitability analysis for construction of an airport in the middle Euphrates – Iraq, using a GIS-based AHP technique",
+      "n_factors": 12
+    },
+    {
+      "key": "wan2025environmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Wan",
+      "title": "Environmental suitability analysis integrating carbon emission evaluation for green railway alignment optimization",
+      "n_factors": 10
+    },
+    {
+      "key": "zhou2025three",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Zhou",
+      "title": "A three-stage geospatial network optimal location decision model for urban green logistics centers from a sustainable perspective",
+      "n_factors": 14
+    },
+    {
+      "key": "zhu2022developmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Zhu",
+      "title": "Land development suitability analysis for transport planning evaluation and optimization in mountainous ecological region",
+      "n_factors": 13
+    }
+  ],
+  "top_harmonized_factors": [
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 19,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "domain": "Infrastructural and accessibility",
+      "n": 18,
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
+    },
+    {
+      "code": "T3.08",
+      "name": "Population count",
+      "domain": "Socioeconomic and demand",
+      "n": 18,
+      "boundary": "Absolute count of residents or people within the spatial unit."
+    },
+    {
+      "code": "T1.10",
+      "name": "Slope",
+      "domain": "Physical and topographic",
+      "n": 16,
+      "boundary": "Terrain steepness represented in degrees, percentage, or classes."
+    },
+    {
+      "code": "T1.01",
+      "name": "Aspect",
+      "domain": "Physical and topographic",
+      "n": 14,
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+    },
+    {
+      "code": "T1.05",
+      "name": "Elevation / DEM",
+      "domain": "Physical and topographic",
+      "n": 13,
+      "boundary": "Ground height represented directly or through a digital elevation model."
+    },
+    {
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "domain": "Infrastructural and accessibility",
+      "n": 12,
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "domain": "Socioeconomic and demand",
+      "n": 11,
+      "boundary": "Population concentration per unit area."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
+      "domain": "Socioeconomic and demand",
+      "n": 9,
+      "boundary": "Monetary value or acquisition cost of land or property."
+    },
+    {
+      "code": "T1.11",
+      "name": "Soil type",
+      "domain": "Physical and topographic",
+      "n": 9,
+      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
+    },
+    {
+      "code": "T2.05",
+      "name": "Distance to roads",
+      "domain": "Infrastructural and accessibility",
+      "n": 8,
+      "boundary": "Geometric proximity to roads, streets, or highways."
+    },
+    {
+      "code": "T5.08",
+      "name": "Protected areas",
+      "domain": "Policy, risk, and regulatory",
+      "n": 8,
+      "boundary": "Legally or administratively protected environmental area."
+    },
+    {
+      "code": "T3.07",
+      "name": "Migration / growth rate",
+      "domain": "Socioeconomic and demand",
+      "n": 7,
+      "boundary": "Rate of demographic or urban growth used to represent changing demand or development pressure."
+    },
+    {
+      "code": "T2.11",
+      "name": "Travel time / distance",
+      "domain": "Infrastructural and accessibility",
+      "n": 7,
+      "boundary": "Operational separation measured along a network or through estimated travel time."
+    },
+    {
+      "code": "T4.02",
+      "name": "Biodiversity / Habitat",
+      "domain": "Environmental and ecological",
+      "n": 6,
+      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
+    },
+    {
+      "code": "T2.04",
+      "name": "Distance to railways",
+      "domain": "Infrastructural and accessibility",
+      "n": 6,
+      "boundary": "Proximity to railway infrastructure, including conventional rail or metro corridors where used."
+    },
+    {
+      "code": "T5.04",
+      "name": "Exclusion / buffer zones",
+      "domain": "Policy, risk, and regulatory",
+      "n": 6,
+      "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
+    },
+    {
+      "code": "T1.07",
+      "name": "Geology / Lithology",
+      "domain": "Physical and topographic",
+      "n": 6,
+      "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
+    },
+    {
+      "code": "T4.09",
+      "name": "Landslide risk",
+      "domain": "Environmental and ecological",
+      "n": 6,
+      "boundary": "Potential for slope failure or landslide occurrence."
+    },
+    {
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
+      "domain": "Physical and topographic",
+      "n": 6,
+      "boundary": "Geometric proximity to inland surface-water features."
+    },
+    {
+      "code": "T4.01",
+      "name": "Air quality / pollution",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Ambient air quality or pollution burden."
+    },
+    {
+      "code": "T4.03",
+      "name": "Carbon emissions",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Existing or anticipated greenhouse-gas emissions associated with locations or activities."
+    },
+    {
+      "code": "T4.13",
+      "name": "Solar radiation",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Availability or intensity of solar energy."
+    },
+    {
+      "code": "T4.15",
+      "name": "Wind conditions",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Wind resource, exposure, or directional condition."
+    },
+    {
+      "code": "T3.03",
+      "name": "Employment / jobs",
+      "domain": "Socioeconomic and demand",
+      "n": 4,
+      "boundary": "Distribution or concentration of employment opportunities and workplaces."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "domain": "Policy, risk, and regulatory",
+      "n": 3,
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
+    },
+    {
+      "code": "T2.03",
+      "name": "Distance to power grid",
+      "domain": "Infrastructural and accessibility",
+      "n": 3,
+      "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
+    },
+    {
+      "code": "T4.06",
+      "name": "Erosion risk",
+      "domain": "Environmental and ecological",
+      "n": 3,
+      "boundary": "Potential for soil or coastal erosion."
+    },
+    {
+      "code": "T4.07",
+      "name": "Flood risk",
+      "domain": "Environmental and ecological",
+      "n": 3,
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
+    },
+    {
+      "code": "T4.11",
+      "name": "Noise level",
+      "domain": "Environmental and ecological",
+      "n": 3,
+      "boundary": "Existing or anticipated environmental noise."
+    },
+    {
+      "code": "T1.03",
+      "name": "Curvature",
+      "domain": "Physical and topographic",
+      "n": 2,
+      "boundary": "Local terrain-shape measure describing convexity or concavity."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
+      "n": 2,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+    },
+    {
+      "code": "T1.06",
+      "name": "Floodplain",
+      "domain": "Physical and topographic",
+      "n": 2,
+      "boundary": "Land identified as part of a riverine or coastal floodplain."
+    },
+    {
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "boundary": "Proximity to parks, green areas, or open spaces."
+    },
+    {
+      "code": "T3.05",
+      "name": "Income level",
+      "domain": "Socioeconomic and demand",
+      "n": 2,
+      "boundary": "Income-related measure representing purchasing power or socioeconomic condition."
+    },
+    {
+      "code": "T4.10",
+      "name": "NDVI / Vegetation index",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "boundary": "Remote-sensing or related indicator of vegetation presence or condition."
+    },
+    {
+      "code": "T3.10",
+      "name": "Poverty index",
+      "domain": "Socioeconomic and demand",
+      "n": 2,
+      "boundary": "Spatial indicator of poverty or socioeconomic deprivation."
+    },
+    {
+      "code": "T4.12",
+      "name": "Seismic hazard",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
+    },
+    {
+      "code": "T3.01",
+      "name": "Commercial density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
+    },
+    {
+      "code": "T3.02",
+      "name": "Demand density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Spatial concentration of expected users, trips, service needs, or facility demand."
+    },
+    {
+      "code": "T2.06",
+      "name": "Distance to transit stops",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Proximity to public-transport stops, stations, or entrances."
+    },
+    {
+      "code": "T5.03",
+      "name": "Environmental regulation",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Regulatory requirement governing environmental protection or permissible development."
+    },
+    {
+      "code": "T2.08",
+      "name": "Parking availability",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Availability, capacity, or prevalence of parking provision."
+    },
+    {
+      "code": "T5.07",
+      "name": "Planning policy",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Policy direction or planning designation guiding preferred development."
+    },
+    {
+      "code": "T3.12",
+      "name": "Social vulnerability",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Population characteristics associated with reduced capacity to access, respond, or adapt."
+    },
+    {
+      "code": "T4.14",
+      "name": "Temperature / Thermal",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance."
+    }
+  ],
+  "method_signals": [
+    {
+      "signal": "AHP",
+      "workflow_function": "Structured weight derivation",
+      "n": 20,
+      "rule": "Pairwise judgments were used to derive criterion weights."
+    },
+    {
+      "signal": "Fuzzy",
+      "workflow_function": "Preference or uncertainty representation",
+      "n": 10,
+      "rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented."
+    },
+    {
+      "signal": "Overlay/WLC",
+      "workflow_function": "Comparative-criterion aggregation",
+      "n": 9,
+      "rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule."
+    },
+    {
+      "signal": "TOPSIS",
+      "workflow_function": "Alternative ranking",
+      "n": 7,
+      "rule": "A finite alternative set was ranked by distance from ideal and undesirable solutions."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "n": 5,
+      "rule": "Pairwise weighting explicitly represented dependence or feedback among criteria."
+    },
+    {
+      "signal": "Entropy/MIF",
+      "workflow_function": "Data-derived or hybrid weight derivation",
+      "n": 5,
+      "rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights."
+    },
+    {
+      "signal": "PROMETHEE",
+      "workflow_function": "Outranking",
+      "n": 5,
+      "rule": "Finite alternatives were compared through preference flows."
+    },
+    {
+      "signal": "VIKOR",
+      "workflow_function": "Compromise ranking",
+      "n": 5,
+      "rule": "Finite alternatives were ordered through a compromise-ranking procedure."
+    },
+    {
+      "signal": "BWM",
+      "workflow_function": "Structured weight derivation",
+      "n": 4,
+      "rule": "Weights were derived from comparisons with best and worst criteria."
+    },
+    {
+      "signal": "ELECTRE",
+      "workflow_function": "Outranking",
+      "n": 4,
+      "rule": "Finite alternatives were screened or ordered using concordance and discordance."
+    },
+    {
+      "signal": "Machine learning",
+      "workflow_function": "Predictive modeling",
+      "n": 1,
+      "rule": "A learned model estimated suitability, class membership, factor influence, or another spatial outcome."
+    },
+    {
+      "signal": "SWARA",
+      "workflow_function": "Structured weight derivation",
+      "n": 1,
+      "rule": "Weights were derived through stepwise expert comparison."
+    },
+    {
+      "signal": "FUCOM",
+      "workflow_function": "Consistency-controlled weight derivation",
+      "n": 1,
+      "rule": "Weights were derived while explicitly controlling full consistency among comparisons."
+    }
+  ],
+  "observed_original_factor_labels": [
+    {
+      "label": "Slope",
+      "study_rows_with_signal": 13
+    },
+    {
+      "label": "Highways",
+      "study_rows_with_signal": 12
+    },
+    {
+      "label": "surface water",
+      "study_rows_with_signal": 9
+    },
+    {
+      "label": "Geological suitability of the land (earthquake, landslide, etc.)",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "Railway",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "LULC",
+      "study_rows_with_signal": 7
+    },
+    {
+      "label": "Residential area",
+      "study_rows_with_signal": 7
+    },
+    {
+      "label": "airports",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Average annual temperature",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Elevation",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Population density",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Precipitation",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "River/stream distribution",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Seaports",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Average wind speed",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Industrial centers",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Proximity to power lines",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Proximity to the city center",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Soil characteristics",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Construction cost",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Distance to main transportation network",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Faults",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Infrastructure availability",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Land cost",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Relative humidity",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Societal impact",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Animal habitat protection",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Aspect",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Atmospheric pressure",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Attractor places",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Carbon dioxide emission reduction",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Clearness index",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Distance from lines of oil and gas",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Distance from oil wells and fields",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Distance from wetland and wildlife",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Erosion",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Expansion capabilities of the facilities",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Hospital location",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Location of colleges and universities",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Nature conservation",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Protected areas",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Proximity to communications stations",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Terrain relief",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Terrain roughness",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Vegetation",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Accessibility to supply and demand nodes",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Accessibility to the city center",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Airway",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Aquifer",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Availability of the personal accessibility",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Bridge",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Canal",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Capital costs",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Closeness to potential marketing area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Closeness to production",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Commercial Zone",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Crime rate and risk of terrorism",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Cultural Diversity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Dangers (as smoke, birds, etc.)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "degree of remoteness",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Demography (36–45 age ratio)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Demography (household income)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Demography (socioeconomic)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Dimension of the site",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from greenfield park",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from high-quality farmland",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from scenic spots",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from Tx Tower",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from woodland",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "DNI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ecological Balance",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Economic aggregation effect",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Facility Specialties",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Fishery concentration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Flood and storm risk",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Forest",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Fracture zone buffer zone",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Free Trade Zones",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Frost and fog",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Future scalability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Generalized travel costs to/from the hub",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Geology",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "handling capabilities (throughput) of seaports.",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "handling capabilities (throughput) of seaports.",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Historic Zone",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Impact on local ecosystems",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Intersection location",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Investment payback period",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land topography suitability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Landslide",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Link to surroundings",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Local policy",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Logistics Facilities",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Logistics industry concentration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Logistics support service capacity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Logistics Warehouses",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Manufacturing Zones",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Marine energy transmission",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Maritime traffic",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Meteorological conditions",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Metro location",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Mining region",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Network Coverage",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of potential customers",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Packaging and waste impacts",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Parks & Play Grounds",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Places of employment",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "POI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Possibility of sharing the existing roads",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Potential demand at a location",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Potential for transit-oriented development",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Quantity of inhabited species",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Religious Zone",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Resource endowment",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rockfall",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Seaway",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Serving places with low income population",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Serving the areas where traffic problems exist",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "structure stability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Traffic jam location",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Tsunami wave height",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Vacant Land",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water Pipes",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water purification",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "observed_method_labels": [
+    {
+      "label": "GIS",
+      "study_rows_with_signal": 22
+    },
+    {
+      "label": "WLC",
+      "study_rows_with_signal": 21
+    },
+    {
+      "label": "AHP",
+      "study_rows_with_signal": 17
+    },
+    {
+      "label": "Regression",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Entropy",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "ROC",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "CRITIC",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "DEA/SBM",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "FAHP",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "PROMETHEE",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "VIKOR",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "study_locations": [
+    "Zahedan, Iran",
+    "Rotterdam Region, Netherlands",
+    "Istanbul, Turkey",
+    "Istanbul, Turkey",
+    "Beijing, China",
+    "Istanbul, Turkey",
+    "Honolulu, USA",
+    "Istanbul (Beylikdüzü–Esenyurt–Avcılar–Başakşehir Corridor), Turkey",
+    "Northern Libya (coastal region), Libya",
+    "Xi’an, China",
+    "Malaysian urban area (city not specified), Malaysia",
+    "Railway corridor (location unspecified), China",
+    "Coastal regions nationwide, Turkey",
+    "Nationwide (19 logistics centers), Turkey",
+    "National scale, Ethiopia",
+    "Yichang–Xingshan Corridor, China",
+    "Aba Prefecture, China",
+    "Sichuan Province, China",
+    "Ordu, Turkey",
+    "Cameron Highlands, Malaysia",
+    "Nansi Lake Region, China",
+    "Middle Euphrates Region, Iraq"
+  ],
+  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+}

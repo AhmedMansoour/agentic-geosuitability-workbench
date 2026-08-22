@@ -1,0 +1,7 @@
+[
+  {"id":"E01","name":"Missing planning objective","context":{"question":"","area":{"display_name":"Example City"},"factors":[],"constraints":[]},"expect_code":"SPEC_MISSING"},
+  {"id":"E02","name":"Missing factor register","context":{"question":"Find suitable sites","area":{"display_name":"Example City"},"factors":[],"constraints":[]},"expect_code":"FACTORS_MISSING"},
+  {"id":"E03","name":"Weights do not sum to one","context":{"question":"Find sites","area":{"display_name":"Example City"},"factors":[{"name":"A","role":"criterion","weight":0.7},{"name":"B","role":"criterion","weight":0.7}],"constraints":[]},"expect_code":"WEIGHT_SUM"},
+  {"id":"E04","name":"Constraint without eligibility rule","context":{"question":"Find sites","area":{"display_name":"Example City"},"factors":[{"name":"Demand","role":"criterion","weight":1.0}],"constraints":[{"name":"Protected areas","rule":""}]},"expect_code":"CONSTRAINT_RULE_MISSING"},
+  {"id":"E05","name":"Duplicate factor entry","context":{"question":"Find sites","area":{"display_name":"Example City"},"factors":[{"name":"Slope","role":"criterion","weight":0.5},{"name":"Slope","role":"criterion","weight":0.5}],"constraints":[]},"expect_code":"DUP_FACTOR"}
+]

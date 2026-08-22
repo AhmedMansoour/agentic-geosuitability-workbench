@@ -1,0 +1,11 @@
+services:
+  workbench:
+    build: .
+    ports:
+      - "8765:8765"
+    environment:
+      PROJECT_TTL_HOURS: "24"
+      MAX_UPLOAD_MB: "25"
+      ALLOWED_HOSTS: "localhost,127.0.0.1"
+      FORWARDED_ALLOW_IPS: "127.0.0.1"
+    restart: unless-stopped

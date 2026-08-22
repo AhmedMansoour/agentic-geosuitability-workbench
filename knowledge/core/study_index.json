@@ -1,0 +1,1796 @@
+{
+  "n": 199,
+  "studies": [
+    {
+      "key": "abdelkarim2020mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Abd El Karim",
+      "title": "Mapping of GIS-Land Use Suitability in the Rural–Urban Continuum between Ar Riyadh and Al Kharj Cities, KSA Based on the Integrating GIS Multi Criteria Decision Analysis and Analytic Hierarchy Process",
+      "n_factors": 13
+    },
+    {
+      "key": "abdelkarim2022temporal",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Abdelkarim",
+      "title": "Spatial–temporal prediction model for land cover of the rural–urban continuum axis between Ar-Riyadh and Al-Kharj cities in KSA in the year of 2030 using the integration of CA–Markov model, GIS-MCA, and AHP",
+      "n_factors": 14
+    },
+    {
+      "key": "abdelkarim2024index",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Abdelkarim",
+      "title": "Spatial Suitability Index for Sustainable Urban Development in Desert Hinterland Using a Geographical-Information-System-Based Multicriteria Decision-Making Approach",
+      "n_factors": 17
+    },
+    {
+      "key": "abdullahi2013modelling",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Abdullahi",
+      "title": "Spatial modelling of site suitability assessment for hospitals using geographical information system-based multicriteria approach at Qazvin city, Iran",
+      "n_factors": 16
+    },
+    {
+      "key": "ahmed2024hybrid",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Ahmed",
+      "title": "Hybrid GIS-MCDM approach for Hospital site selection suitability analysis in Poonch District, Jammu and Kashmir, India",
+      "n_factors": 16
+    },
+    {
+      "key": "ahmed2025adaptive",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Ahmed",
+      "title": "Adaptive Reuse of ministerial buildings in Egypt to achieve sustainable urban development",
+      "n_factors": 12
+    },
+    {
+      "key": "akbari2019evaluating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Akbari",
+      "title": "Evaluating land suitability for spatial planning in arid regions of eastern Iran using fuzzy logic and multi-criteria analysis",
+      "n_factors": 15
+    },
+    {
+      "key": "akbulut2018evaluating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Akbulut",
+      "title": "Evaluating suitability of a GIS–AHP combined method for sustainable urban and environmental planning in Beykoz District, Istanbul",
+      "n_factors": 10
+    },
+    {
+      "key": "alam2023settlement",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Alam",
+      "title": "Settlement suitability analysis of a riverine floodplain in the perspective of GIS-based multicriteria decision analysis",
+      "n_factors": 23
+    },
+    {
+      "key": "aliani2021developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Aliani",
+      "title": "Land suitability analysis for urban development using TOPSIS, WLC and ANP techniques (Eastern cities of Gilan-Iran)",
+      "n_factors": 16
+    },
+    {
+      "key": "almamany2022growth",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Al-Mamany",
+      "title": "Urban Growth Prediction by Land Suitability Index for Erbil City using Remote Sensing data, road networks and GIS Techniques",
+      "n_factors": 13
+    },
+    {
+      "key": "almasi2022investigat",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Almasi",
+      "title": "Investigating geographical accessibility and site suitability of medical laboratories in Kermanshah-Iran",
+      "n_factors": 9
+    },
+    {
+      "key": "alogayell2024geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Alogayell",
+      "title": "Geospatial modeling of optimal zones for sustainable urbanization in southwestern NEOM, Saudi Arabia using geomatics techniques",
+      "n_factors": 18
+    },
+    {
+      "key": "alqahtani2024residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Alqahtani",
+      "title": "Optimizing Residential Construction Site Selection in Mountainous Regions Using Geospatial Data and eXplainable AI",
+      "n_factors": 27
+    },
+    {
+      "key": "aly2005minia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2005,
+      "first_author": "Aly",
+      "title": "Suitability Assessment for New Minia City, Egypt: A GIS Approach to Engineering Geology",
+      "n_factors": 7
+    },
+    {
+      "key": "anikvegaviti2024mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Anik Vega Vitianingsih",
+      "title": "Mapping Residential Land Suitability Using a WEB-GIS-Based Multi-Criteria Spatial Analysis Approach: Integration of AHP and WPM Methods",
+      "n_factors": 10
+    },
+    {
+      "key": "anugya2016developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Anugya",
+      "title": "Site Suitability Evaluation for Urban Development Using Remote Sensing, GIS and Analytic Hierarchy Process (AHP)",
+      "n_factors": 9
+    },
+    {
+      "key": "arabsheibani2016locating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Arabsheibani",
+      "title": "Land suitability assessment for locating industrial parks: a hybrid multi criteria decision‐making approach using Geographical Information System",
+      "n_factors": 11
+    },
+    {
+      "key": "arfiansyah2024residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Arfiansyah",
+      "title": "Land Suitability Analysis for Residential Development in an Ecologically Sensitive Area: A Case Study of Nusantara, the New Indonesian Capital",
+      "n_factors": 21
+    },
+    {
+      "key": "badwi2024multicrite",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Badwi",
+      "title": "Integrated Multicriteria Approach for Assessing Land Suitability and Predicting Informal Growth: The Case of the Greater Cairo Region, Egypt",
+      "n_factors": 11
+    },
+    {
+      "key": "bagheri2012geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Bagheri",
+      "title": "Application of geographic information system technique and analytical hierarchy process model for land-use suitability analysis on coastal area",
+      "n_factors": 6
+    },
+    {
+      "key": "bagheri2021use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Bagheri",
+      "title": "Land-Use Suitability Assessment Using Delphi and Analytical Hierarchy Process (D-AHP) Hybrid Model for Coastal City Management: Kuala Terengganu, Peninsular Malaysia",
+      "n_factors": 18
+    },
+    {
+      "key": "basegmez2025management",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Başeğmez",
+      "title": "Management of sustainable urban green spaces through machine learning–supported MCDM and GIS integration",
+      "n_factors": 18
+    },
+    {
+      "key": "bathrellos2011potential",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Bathrellos",
+      "title": "Potential suitability for urban planning and industry development using natural hazard maps and geological–geomorphological parameters",
+      "n_factors": 15
+    },
+    {
+      "key": "berry2015integratin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Berry",
+      "title": "Integrating sea level rise into development suitability analysis",
+      "n_factors": 12
+    },
+    {
+      "key": "boutaghane2022geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Boutaghane",
+      "title": "Geospatial modelling of the future urban expansion map using AHP and GIS in Bordj Bou Arreridj, Algeria",
+      "n_factors": 7
+    },
+    {
+      "key": "burayu2022surface",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Burayu",
+      "title": "Site Suitability Analysis for Surface Irrigation using GIS, Remote Sensing, and Analytical Hierarchy Process (AHP) Integration in Wama Watershed, Western Ethiopia",
+      "n_factors": 0
+    },
+    {
+      "key": "bwadi2018water",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Bwadi",
+      "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
+      "n_factors": 8
+    },
+    {
+      "key": "caprioli2021addressing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Caprioli",
+      "title": "Addressing complex challenges in transformations and planning: A fuzzy spatial multicriteria analysis for identifying suitable locations for urban infrastructures",
+      "n_factors": 10
+    },
+    {
+      "key": "centralunive2024unravellin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Central University of Haryana, School of Basic Sciences, Department of Geography, Jant-Pali, Mahendragarh, Haryana, INDIA",
+      "title": "Unravelling the Role of Socio-Physical Drivers for Potential Built-up Site Selection in the Kumaun Himalayas Using GIS-Based Fuzzy-AHP and Machine Learning",
+      "n_factors": 16
+    },
+    {
+      "key": "cerreta2012urbanizati",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Cerreta",
+      "title": "Urbanization suitability maps: a dynamic spatial decision support system for sustainable land use",
+      "n_factors": 12
+    },
+    {
+      "key": "chandio2011ahp_a",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Chandio",
+      "title": "GIS- based Land Suitability Analysis Using AHP for Public Parks Planning in Larkana City",
+      "n_factors": 9
+    },
+    {
+      "key": "chandio2011ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Chandio",
+      "title": "GIS- based Land Suitability Analysis Using AHP for Public Parks Planning in Larkana City",
+      "n_factors": 7
+    },
+    {
+      "key": "chow2010consensus",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2010,
+      "first_author": "Chow",
+      "title": "The consensus of local stakeholders and outside experts in suitability modeling for future camp development",
+      "n_factors": 9
+    },
+    {
+      "key": "dai2001geo",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2001,
+      "first_author": "Dai",
+      "title": "GIS-based geo-environmental evaluation for urban land-use planning: a case study",
+      "n_factors": 2
+    },
+    {
+      "key": "dong2008developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2008,
+      "first_author": "Dong",
+      "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
+      "n_factors": 9
+    },
+    {
+      "key": "du2019ecological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Du",
+      "title": "Optimisation of Ecological Leisure Industrial Planning Based on Improved GIS-AHP: A Case Study in Shapingba District, Chongqing, China",
+      "n_factors": 8
+    },
+    {
+      "key": "duan2021undergroun",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Duan",
+      "title": "Suitability of Underground Space Development in Plateau Cities Based on Geological Environment Analysis: Case Study in Kunming, China",
+      "n_factors": 14
+    },
+    {
+      "key": "dutta2015environmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Dutta",
+      "title": "Environmental Impact Assessment of Housing Colonies in Lucknow City, India with Special Reference to Land Capability and Spatial Development Using AHP and GIS",
+      "n_factors": 17
+    },
+    {
+      "key": "dutta2021modelling",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Dutta",
+      "title": "Spatial analysis and modelling for primary healthcare site selection in Midnapore town, West Bengal",
+      "n_factors": 14
+    },
+    {
+      "key": "eldemir2016geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Eldemir",
+      "title": "Geographical Information Systems and Multicriteria Decisions Integration Approach for Hospital Location Selection",
+      "n_factors": 10
+    },
+    {
+      "key": "eldrandaly2013exploring",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Eldrandaly",
+      "title": "Exploring multi-criteria decision strategies in GIS with linguistic quantifiers: an extension of the analytical network process using ordered weighted averaging operators",
+      "n_factors": 7
+    },
+    {
+      "key": "elghazouly2024framework",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Elghazouly",
+      "title": "Framework for integrating multi-criteria decision analysis and geographic information system (MCDA-GIS) for improving slums interventions policies in Cairo, Egypt",
+      "n_factors": 15
+    },
+    {
+      "key": "erkan2020combining_a",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Erkan",
+      "title": "Combining AHP and ROC with GIS for Airport Site Selection: A Case Study in Libya",
+      "n_factors": 0
+    },
+    {
+      "key": "fratuniversi2019geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Fırat University, Faculty of Humanities and Social Sciences, Department of Geography, University Mah, 23200, Elazig, Turkey",
+      "title": "GEOGRAPHICAL ANALYSIS OF SUMMER HOUSES BY THE LAKE HAZAR IN TERMS OF THEIR LOCATION OF CONSTRUCTION (PROVINCE OF ELAZIĞ-TURKEY)",
+      "n_factors": 10
+    },
+    {
+      "key": "guechi2024sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Guechi",
+      "title": "Spatial Suitability Analysis for Sustainable Urban Growth Using the AHPGeoTOPSIS Model. A Case Study in Guelma, Algeria",
+      "n_factors": 17
+    },
+    {
+      "key": "gupta2022developing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Gupta",
+      "title": "Developing sustainable development Index as a tool for appropriate urban land take",
+      "n_factors": 11
+    },
+    {
+      "key": "halder2020hospital",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Halder",
+      "title": "Assessment of hospital sites’ suitability by spatial information technologies using AHP and GIS-based multi-criteria approach of Rajpur–Sonarpur Municipality",
+      "n_factors": 9
+    },
+    {
+      "key": "he2014empirical",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "He",
+      "title": "Suitability Evaluation and Empirical Study of Green-way Network Selection Based on GIS",
+      "n_factors": 9
+    },
+    {
+      "key": "hoque2022identifica",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Hoque",
+      "title": "Identification of Potential Urban Residential Area by Integrating AHP and WCL in RS and GIS Environment: A Case Study of Siliguri Municipal Corporation and Its Buffer of 7 km, West Bengal",
+      "n_factors": 20
+    },
+    {
+      "key": "ismaeel2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Ismaeel",
+      "title": "Sustainable sites in two generations of city development using GIS-MCDM and LEED LT and SS categories",
+      "n_factors": 13
+    },
+    {
+      "key": "ismaeel2023areas",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Ismaeel",
+      "title": "Land suitability analysis of new urban areas using MIF-AHP and bivariate analysis methods in Latakia, Syria",
+      "n_factors": 14
+    },
+    {
+      "key": "jeong2013planning",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Jeong",
+      "title": "A site planning approach for rural buildings into a landscape using a spatial multi-criteria decision analysis methodology",
+      "n_factors": 9
+    },
+    {
+      "key": "jia2021ecological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Jia",
+      "title": "Study on ecological evaluation of urban land based on GIS and RS technology",
+      "n_factors": 15
+    },
+    {
+      "key": "kara2021predict",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Kara",
+      "title": "Predict and Simulate Sustainable Urban Growth by Using GIS and MCE Based CA. Case of Famagusta in Northern Cyprus",
+      "n_factors": 14
+    },
+    {
+      "key": "karalidis2024post",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Karalidis",
+      "title": "Post-mining planning under the prism of land use alternatives: a cellular automata model",
+      "n_factors": 12
+    },
+    {
+      "key": "karna2023residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Karna",
+      "title": "GIS based Approach for Suitability Analysis of Residential Land Use",
+      "n_factors": 15
+    },
+    {
+      "key": "kaur2023sustainabi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Kaur",
+      "title": "Urban Sustainability Assessment Tool for Hillside Planning, Design, and Development",
+      "n_factors": 15
+    },
+    {
+      "key": "kayitete2025applying",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Kayitete",
+      "title": "Applying Multi-Criteria Analysis in GIS to predict suitability for recreational green space interventions in Kigali City, Rwanda",
+      "n_factors": 20
+    },
+    {
+      "key": "kiberet2025integratin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Kiberet",
+      "title": "Integrating geospatial technologies and AHP for optimal urban green space development: a case study of Gondar, Ethiopia",
+      "n_factors": 20
+    },
+    {
+      "key": "klc2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Kılıc",
+      "title": "A GIS-based multi-criteria decision analysis approach using AHP for rural settlement site selection and eco-village design in Erzincan, Turkey",
+      "n_factors": 17
+    },
+    {
+      "key": "krishnaveni2020managing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Krishnaveni",
+      "title": "MANAGING URBAN SPRAWL USING REMOTE SENSING AND GIS",
+      "n_factors": 13
+    },
+    {
+      "key": "kumar2014comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Kumar",
+      "title": "Comparison of Weighting Assessment Techniques and its Integration with GIS-Based Multicriteria Decision Making",
+      "n_factors": 8
+    },
+    {
+      "key": "kuznichenko2019suitable",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Kuznichenko",
+      "title": "Suitable Site Selection Using Two-Stage GIS-Based Fuzzy Multi-criteria Decision Analysis",
+      "n_factors": 15
+    },
+    {
+      "key": "levend2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "LEVEND",
+      "title": "Suitability Analysis based on GIS and AHP for Urban Development Projects",
+      "n_factors": 14
+    },
+    {
+      "key": "li2018green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Li",
+      "title": "Urban Green Space Suitability Evaluation Based on the AHP-CV Combined Weight Method: A Case Study of Fuping County, China",
+      "n_factors": 13
+    },
+    {
+      "key": "li2022parks",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Li",
+      "title": "Site Selection of Urban Parks Based on Fuzzy-Analytic Hierarchy Process (F-AHP): A Case Study of Nanjing, China",
+      "n_factors": 20
+    },
+    {
+      "key": "liladharrane2023identifica",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Liladhar Rane",
+      "title": "Identification of sustainable urban settlement sites using interrelationship based multi-influencing factor technique and GIS",
+      "n_factors": 27
+    },
+    {
+      "key": "liladharrane2024delineatio",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Liladhar Rane",
+      "title": "Delineation of environmentally sustainable urban settlement using GIS-based MIF and AHP techniques",
+      "n_factors": 18
+    },
+    {
+      "key": "mahmood2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mahmood",
+      "title": "GIS-AHP for selecting the best locations for residential lands—case study: Erbil City, Iraq",
+      "n_factors": 15
+    },
+    {
+      "key": "mallick2022support",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Mallick",
+      "title": "GIS-Based Decision Support System for Safe and Sustainable Building Construction Site in a Mountainous Region",
+      "n_factors": 24
+    },
+    {
+      "key": "mishra2019geo",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Mishra",
+      "title": "Geo-spatial site suitability analysis for development of health care units in rural India: Effects on habitation accessibility, facility utilization and zonal equity in facility distribution",
+      "n_factors": 11
+    },
+    {
+      "key": "mobarak2022assessing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Mobarak",
+      "title": "Assessing Green Infrastructures Using GIS and the Multi-Criteria Decision-Making Method: The Case of the Al Baha Region (Saudi Arabia)",
+      "n_factors": 23
+    },
+    {
+      "key": "mokhtar2023geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mokhtar",
+      "title": "GEOSPATIAL ANALYSIS OF SUSTAINABLE LIVING RESIDENTIAL SITE SUITABILITY USING ANALYTICAL HIERARCHY PROCESS",
+      "n_factors": 11
+    },
+    {
+      "key": "montgomery2016comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Montgomery",
+      "title": "Comparison of GIS‐Based Logic Scoring of Preference and Multicriteria Evaluation Methods: Urban Land Use Suitability",
+      "n_factors": 12
+    },
+    {
+      "key": "morales2021establishm",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Morales",
+      "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
+      "n_factors": 17
+    },
+    {
+      "key": "mosadeghi2015comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Mosadeghi",
+      "title": "Comparison of Fuzzy-AHP and AHP in a spatial multi-criteria decision making model for urban land-use planning",
+      "n_factors": 13
+    },
+    {
+      "key": "mundhe2023situ",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mundhe",
+      "title": "Land Suitability Analysis for In Situ Slum Redevelopment of Pune City Using AHP, Remote Sensing and GIS Techniques",
+      "n_factors": 15
+    },
+    {
+      "key": "okten2021residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Okten",
+      "title": "RESIDENTIAL LAND USE CHANGE AND URBAN SPRAWL THROUGH ANALYTIC HIERARCHY PROCESS (AHP) IN MERSIN, TURKEY",
+      "n_factors": 10
+    },
+    {
+      "key": "othman2021geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Othman",
+      "title": "APPLICATION OF GEOGRAPHIC INFORMATION SYSTEM (GIS) AND ANALYTIC HIERARCHY PROCESS (AHP) TECHNIQUE TO STUDY LAND USE CHANGES IN PENDANG, KEDAH",
+      "n_factors": 10
+    },
+    {
+      "key": "park2011prediction",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Park",
+      "title": "Prediction and comparison of urban growth by land suitability index mapping using GIS and RS in South Korea",
+      "n_factors": 11
+    },
+    {
+      "key": "parry2018ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Parry",
+      "title": "GIS based land suitability analysis using AHP model for urban services planning in Srinagar and Jammu urban centers of J&amp;K, India",
+      "n_factors": 11
+    },
+    {
+      "key": "peng2018undergroun",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Peng",
+      "title": "A GIS-based evaluation method of underground space resources for urban spatial planning: Part 1 methodology",
+      "n_factors": 13
+    },
+    {
+      "key": "pokhrel2019green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Pokhrel",
+      "title": "Green space suitability evaluation for urban resilience: an analysis of Kathmandu Metropolitan city, Nepal",
+      "n_factors": 18
+    },
+    {
+      "key": "prasetyo2018public",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Prasetyo",
+      "title": "A GIS-based Multi-Criteria Decision Analysis Approach for Public School Site Selection in Surabaya Indonesia",
+      "n_factors": 12
+    },
+    {
+      "key": "rahman2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Rahman",
+      "title": "Sustainable Urban Land-Use Optimization Using GIS-Based Multicriteria Decision-Making (GIS-MCDM) Approach",
+      "n_factors": 14
+    },
+    {
+      "key": "ramadan2021geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Ramadan",
+      "title": "Geospatial modeling for a sustainable urban development zoning map using AHP in Ismailia Governorate, Egypt",
+      "n_factors": 16
+    },
+    {
+      "key": "rashid2018capabiliti",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Rashid",
+      "title": "Capabilities of a GIS-based multi-criteria decision analysis approach in modelling migration",
+      "n_factors": 7
+    },
+    {
+      "key": "romano2015mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Romano",
+      "title": "Multi-criteria decision analysis for land suitability mapping in a rural area of Southern Italy",
+      "n_factors": 12
+    },
+    {
+      "key": "rovelli2020railways",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Rovelli",
+      "title": "From railways to greenways: a complex index for supporting policymaking and planning. A case study in Piedmont (Italy)",
+      "n_factors": 13
+    },
+    {
+      "key": "saha2021identify",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Saha",
+      "title": "An integrated approach to identify suitable areas for built-up development using GIS-based multi-criteria analysis and AHP in Siliguri planning area, India",
+      "n_factors": 14
+    },
+    {
+      "key": "sahin2024remote",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Sahin",
+      "title": "Remote Sensing-Enabled Urban Growth Simulation Overlaid with AHP-GIS-Based Urban Land Suitability for Potential Development in Mersin Metropolitan Area, Türkiye",
+      "n_factors": 21
+    },
+    {
+      "key": "salamatnia2019temporal",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Salamatnia",
+      "title": "Assessment of the Temporal and Spatial Variations of Urban Development Using RS and GIS: A Case Study—Yasuj, Iran",
+      "n_factors": 11
+    },
+    {
+      "key": "sangwan2024developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Sangwan",
+      "title": "Development of site suitability framework for urban greenspace: a case study of Sikar city, Rajasthan, India",
+      "n_factors": 18
+    },
+    {
+      "key": "shamai2024use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Shamai",
+      "title": "Land use evaluation and capacity assessment for sustainable urban physical development: case of study Ahvaz city",
+      "n_factors": 16
+    },
+    {
+      "key": "shamshiry2015regional",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Shamshiry",
+      "title": "Regional Landfill Site Selection with GIS and Analytical Hierarchy Process Techniques",
+      "n_factors": 0
+    },
+    {
+      "key": "shen2014framework",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Shen",
+      "title": "A decision-making framework for sustainable land use in Hong Kong's urban renewal projects",
+      "n_factors": 16
+    },
+    {
+      "key": "su2023geological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Su",
+      "title": "Geological suitability of natural sponge body for the construction of sponge city—a case study of Shuanghe Lake district in Zhengzhou airport zone",
+      "n_factors": 5
+    },
+    {
+      "key": "subedi2025abuse",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Subedi",
+      "title": "Abuse and its associated factors among elderly population of Kamalamai Municipality of Sindhuli District, Nepal",
+      "n_factors": 1
+    },
+    {
+      "key": "suthar2024use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Suthar",
+      "title": "Land-use suitability assessment for urban development using Multi-Criteria Decision-Making Analysis in the Himalayan districts of Shimla, Nainital, and Darjeeling, India",
+      "n_factors": 20
+    },
+    {
+      "key": "taiwo2022mce",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Taiwo",
+      "title": "GIS-MCE based suitability analysis for sustainable estate development in Ede North LGA Osun State, Nigeria",
+      "n_factors": 15
+    },
+    {
+      "key": "tanjung2022suitable",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Tanjung",
+      "title": "Suitable and Available Land for Settlement Development in Cianjur Regency",
+      "n_factors": 14
+    },
+    {
+      "key": "teimouri2018assessing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Teimouri",
+      "title": "Assessing Potential of Physical Development with an Emphasis on Geomorphological Indicators Using AHP-FUZZY (Case Study: Estahban City)",
+      "n_factors": 9
+    },
+    {
+      "key": "thaibaoui2022measuring",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Thaibaoui",
+      "title": "Measuring inter-neighborhood disparities by tribal origin and academic achievement: Case of Bousaâda, Algeria",
+      "n_factors": 3
+    },
+    {
+      "key": "tudes2009preparatio",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2009,
+      "first_author": "Tudes",
+      "title": "Preparation of land use planning model using GIS based on AHP: case study Adana-Turkey",
+      "n_factors": 9
+    },
+    {
+      "key": "ullah2015use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Ullah",
+      "title": "Evaluation of Land Suitability for Urban Land‐Use Planning: Case Study <scp>D</scp>haka City",
+      "n_factors": 15
+    },
+    {
+      "key": "universityof2019use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "University of Delhi, Kalindi College, Department of Geography, Delhi, INDIA",
+      "title": "\"Land Use Planning for Hillside Development Using GIS Based Analytic Hierarchy Process \"",
+      "n_factors": 13
+    },
+    {
+      "key": "ustaoglu2020constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Ustaoglu",
+      "title": "Suitability evaluation of urban construction land in Pendik district of Istanbul, Turkey",
+      "n_factors": 20
+    },
+    {
+      "key": "ustaoglu2020green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Ustaoglu",
+      "title": "Site suitability analysis for green space development of Pendik district (Turkey)",
+      "n_factors": 25
+    },
+    {
+      "key": "vadivelu2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Vadivelu",
+      "title": "ASSESSMENT OF LAND SUITABILITY FOR SUSTAINABLE DEVELOPMENT OF PERI-URBAN AREAS IN COIMBATORE USING GIS, AHP AND MULTI-CRITERIA DECISION MAKING",
+      "n_factors": 18
+    },
+    {
+      "key": "wahba2024constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Wahba",
+      "title": "Optimizing Site Selection for Construction: Integrating GIS Modeling, Geophysical, Geotechnical, and Geomorphological Data Using the Analytic Hierarchy Process",
+      "n_factors": 16
+    },
+    {
+      "key": "waheeb2023enhancing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Waheeb",
+      "title": "Enhancing Sustainable Urban Planning through GIS and Multiple-Criteria Decision Analysis: A Case Study of Green Space Infrastructure in Taif Province, Saudi Arabia",
+      "n_factors": 22
+    },
+    {
+      "key": "wang2013supporting",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Wang",
+      "title": "An integrated approach to supporting land-use decisions in site redevelopment for urban renewal in Hong Kong",
+      "n_factors": 23
+    },
+    {
+      "key": "wang2015eco",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Wang",
+      "title": "An eco-city evaluation method based on spatial analysis technology: A case study of Jiangsu Province, China",
+      "n_factors": 8
+    },
+    {
+      "key": "wu2021green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Wu",
+      "title": "Urban Green Land Ecological Suitability\nAssessment Based on GIS in Arid Areas: Beitun\nCity, Xinjiang, as an Example",
+      "n_factors": 15
+    },
+    {
+      "key": "xu2011constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Xu",
+      "title": "Suitability evaluation of urban construction land based on geo-environmental factors of Hangzhou, China",
+      "n_factors": 7
+    },
+    {
+      "key": "xu2012combining",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Xu",
+      "title": "Combining AHP with GIS in synthetic evaluation of environmental suitability for living in China's 35 major cities",
+      "n_factors": 9
+    },
+    {
+      "key": "xu2023bayesian",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Xu",
+      "title": "A Bayesian network model for suitability evaluation of underground space development in urban areas: The case of Changsha, China",
+      "n_factors": 12
+    },
+    {
+      "key": "yang2008analyzing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2008,
+      "first_author": "Yang",
+      "title": "Spatial analyzing system for urban land-use management based on GIS and multi-criteria assessment modeling",
+      "n_factors": 0
+    },
+    {
+      "key": "yang2014multitarge",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Yang",
+      "title": "A Multitarget Land Use Change Simulation Model Based on Cellular Automata and Its Application",
+      "n_factors": 8
+    },
+    {
+      "key": "yang2021use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Yang",
+      "title": "Land use suitability analysis for town development planning in Nanjing hilly areas: A case study of Tangshan new town, China",
+      "n_factors": 15
+    },
+    {
+      "key": "yasin2023abattoir",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Yasin",
+      "title": "Abattoir Site Suitability Modeling Using a Geographic Information System and Multi-Criteria Evaluation–A Case Study of Dire Dawa City, Ethiopia",
+      "n_factors": 22
+    },
+    {
+      "key": "youssef2014use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Youssef",
+      "title": "Use of geological and geomorphological parameters in potential suitability assessment for urban planning development at Wadi Al-Asla basin, Jeddah, Kingdom of Saudi Arabia",
+      "n_factors": 17
+    },
+    {
+      "key": "yu2023comprehens",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Yu",
+      "title": "A comprehensive evaluation method for the site selection of new healthcare facilities in geological hazard-prone areas",
+      "n_factors": 14
+    },
+    {
+      "key": "yuzer2024industrial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Yüzer",
+      "title": "Industrial location and urban macroform prediction model based on cellular automata and multi-criteria decision-making methods (ILAUFM)",
+      "n_factors": 19
+    },
+    {
+      "key": "zandi2024enabled",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zandi",
+      "title": "GIS-Enabled Multi-Criteria Assessment for Hospital Site Suitability: A Case Study of Tehran",
+      "n_factors": 10
+    },
+    {
+      "key": "zeydan2018hybrid",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Zeydan",
+      "title": "A New Hybrid Decision Making Approach for Housing Suitability Mapping of an Urban Area",
+      "n_factors": 9
+    },
+    {
+      "key": "zhang2013constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Zhang",
+      "title": "Urban construction land suitability evaluation based on improved multi-criteria evaluation based on GIS (MCE-GIS): Case of New Hefei City, China",
+      "n_factors": 11
+    },
+    {
+      "key": "zhao2024machine",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zhao",
+      "title": "Machine Learning for Criteria Weighting in GIS-Based Multi-Criteria Evaluation: A Case Study of Urban Suitability Analysis",
+      "n_factors": 17
+    },
+    {
+      "key": "zhou2024shopping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zhou",
+      "title": "Shopping Mall Site Selection Based on Consumer Behavior Changes in the New Retail Era",
+      "n_factors": 12
+    },
+    {
+      "key": "ajman2021environmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Ajman",
+      "title": "Environmental Impact Assessment (EIA) Using Geographical Information System (GIS): An Integrated Land Suitability Analysis of Filling Stations",
+      "n_factors": 10
+    },
+    {
+      "key": "blad2022methodolog",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Blad",
+      "title": "A methodology to determine suitable locations for regional shared mobility hubs",
+      "n_factors": 8
+    },
+    {
+      "key": "brunner2011analytic",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2011,
+      "first_author": "Brunner",
+      "title": "Analytic Hierarchy Process and Geographic Information Systems to Identify Optimal Transit Alignments",
+      "n_factors": 8
+    },
+    {
+      "key": "calskan2023cartograph",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Çalışkan",
+      "title": "Cartographic Modelling and Multi-Criteria Analysis (CMCA) for Rail Transit Suitability",
+      "n_factors": 17
+    },
+    {
+      "key": "colak2023multicrite",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Çolak",
+      "title": "Multicriteria decision and sensitivity analysis support for optimal airport site locations in Ordu Province, Turkey",
+      "n_factors": 16
+    },
+    {
+      "key": "erkan2020combining",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2020,
+      "first_author": "Erkan",
+      "title": "Combining AHP and ROC with GIS for Airport Site Selection: A Case Study in Libya",
+      "n_factors": 15
+    },
+    {
+      "key": "feng2023emergency",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Feng",
+      "title": "Emergency logistics centers site selection by multi-criteria decision-making and GIS",
+      "n_factors": 15
+    },
+    {
+      "key": "gumusay2016marina",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2016,
+      "first_author": "Gumusay",
+      "title": "An assessment of site suitability for marina construction in Istanbul, Turkey, using GIS and AHP multicriteria decision analysis",
+      "n_factors": 13
+    },
+    {
+      "key": "husain2012tnb",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2012,
+      "first_author": "Husain",
+      "title": "A study on TNB transmission line route sustainability and suitability using GIS-AHP",
+      "n_factors": 14
+    },
+    {
+      "key": "kine2025dry",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Kine",
+      "title": "GIS based multi-criteria decision-making approach for dry port location analysis: The case of Ethiopia",
+      "n_factors": 16
+    },
+    {
+      "key": "li2021supporting",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Li",
+      "title": "Land suitability assessment for supporting transport planning based on carrying capacity and construction demand",
+      "n_factors": 12
+    },
+    {
+      "key": "onden2016logistics",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2016,
+      "first_author": "Önden",
+      "title": "Evaluation of the logistics center locations using a multi-criteria spatial approach",
+      "n_factors": 8
+    },
+    {
+      "key": "onden2022determinat",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Önden",
+      "title": "A multi-criteria spatial approach for determination of the logistics center locations in metropolitan areas",
+      "n_factors": 7
+    },
+    {
+      "key": "onden2023planning",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "Önden",
+      "title": "A spatial multi-criteria decision-making model for planning new logistic centers in metropolitan areas",
+      "n_factors": 9
+    },
+    {
+      "key": "raad2024hybrid",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2024,
+      "first_author": "Raad",
+      "title": "A hybrid robust SBM-DEA, multiple regression, and MCDM-GIS model for airport site selection: Case study of Sistan and Baluchestan Province, Iran",
+      "n_factors": 18
+    },
+    {
+      "key": "song2021railway",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2021,
+      "first_author": "Song",
+      "title": "GIS-based multi-criteria railway design with spatial environmental considerations",
+      "n_factors": 14
+    },
+    {
+      "key": "sun2025framework",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Sun",
+      "title": "Site selection decision framework for origin-based aquatic product logistics center under ecological constraints: A case study of the Nansi Lake Region, China",
+      "n_factors": 16
+    },
+    {
+      "key": "turan2018fuzzy",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2018,
+      "first_author": "Turan",
+      "title": "An Integrated Fuzzy Multi-criteria Approach for Evaluation of Energy Resources: A Case Study of Turkey",
+      "n_factors": 3
+    },
+    {
+      "key": "unknown2023constructi",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2023,
+      "first_author": "",
+      "title": "Site suitability analysis for construction of an airport in the middle Euphrates – Iraq, using a GIS-based AHP technique",
+      "n_factors": 12
+    },
+    {
+      "key": "wan2025environmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Wan",
+      "title": "Environmental suitability analysis integrating carbon emission evaluation for green railway alignment optimization",
+      "n_factors": 10
+    },
+    {
+      "key": "zhou2025three",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2025,
+      "first_author": "Zhou",
+      "title": "A three-stage geospatial network optimal location decision model for urban green logistics centers from a sustainable perspective",
+      "n_factors": 14
+    },
+    {
+      "key": "zhu2022developmen",
+      "sector": "Transport_hubs",
+      "sector_short": "TH",
+      "year": 2022,
+      "first_author": "Zhu",
+      "title": "Land development suitability analysis for transport planning evaluation and optimization in mountainous ecological region",
+      "n_factors": 13
+    },
+    {
+      "key": "aghataher2023mapping",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2023,
+      "first_author": "Aghataher",
+      "title": "The suitability mapping of an urban spatial structure for earthquake disaster response using a gradient rain optimization algorithm (GROA)",
+      "n_factors": 12
+    },
+    {
+      "key": "alihosseini2025deploying",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2025,
+      "first_author": "Alihosseini",
+      "title": "Deploying a GIS-based decision model for disaster management support bases (DMSBs) siting in urban environments based on ordered weighted average (OWA) procedure",
+      "n_factors": 11
+    },
+    {
+      "key": "ambarwulan2022delineatin",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2022,
+      "first_author": "Ambarwulan",
+      "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, Indonesia",
+      "n_factors": 14
+    },
+    {
+      "key": "azmi2024identifyin",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Azmi",
+      "title": "IDENTIFYING EVACUATION CENTRE FOR FLOOD DISASTER IN HULU TERENGGANU BY USING AHP AND GIS",
+      "n_factors": 17
+    },
+    {
+      "key": "bashir2021selecting",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2021,
+      "first_author": "Bashir",
+      "title": "New Approach to Selecting Civil Defense Centers in Al-Riyadh City (KSA) Based on Multi-Criteria Decision Analysis and GIS",
+      "n_factors": 13
+    },
+    {
+      "key": "bathrellos2017estimation",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2017,
+      "first_author": "Bathrellos",
+      "title": "Suitability estimation for urban development using multi-hazard assessment map",
+      "n_factors": 18
+    },
+    {
+      "key": "cetinkaya2022ahp",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2022,
+      "first_author": "Çetinkaya",
+      "title": "A GIS-based AHP approach for emergency warehouse site selection: A case close to Turkey-Syria border",
+      "n_factors": 9
+    },
+    {
+      "key": "chaudhary2016analytic",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2016,
+      "first_author": "Chaudhary",
+      "title": "Application of an Analytic Hierarchy Process (AHP) in the GIS interface for suitable fire site selection: A case study from Kathmandu Metropolitan City, Nepal",
+      "n_factors": 12
+    },
+    {
+      "key": "denekos2021siting",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2021,
+      "first_author": "Denekos",
+      "title": "Siting refugee camps in mainland Greece using geographic information systems-based multi-criteria decision-making",
+      "n_factors": 15
+    },
+    {
+      "key": "ersayin2024post",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Ersayin",
+      "title": "Post-disaster temporary shelter site location determination with BWM and GIS: a case study of Tokat, Turkey",
+      "n_factors": 16
+    },
+    {
+      "key": "hasan2024geo",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Hasan",
+      "title": "Geo-spatial based cyclone shelter suitability assessment using analytical hierarchy process (AHP) in the coastal region of Bangladesh",
+      "n_factors": 26
+    },
+    {
+      "key": "izere2024resettleme",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Izere",
+      "title": "Suitability Analysis for Resettlement Potential Sites of Flood Vulnerable Community in Kigali city, Rwanda",
+      "n_factors": 26
+    },
+    {
+      "key": "lam2024topologica",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Lam",
+      "title": "Topological network and fuzzy AHP modeling framework for the suitability analysis of evacuation shelters: A case study in Japan",
+      "n_factors": 7
+    },
+    {
+      "key": "liu2022mcdm",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2022,
+      "first_author": "Liu",
+      "title": "GIS-based MCDM framework combined with coupled multi-hazard assessment for site selection of post-earthquake emergency medical service facilities in Wenchuan, China",
+      "n_factors": 12
+    },
+    {
+      "key": "moustafa2022seismic",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2022,
+      "first_author": "Moustafa",
+      "title": "Seismic Hazard and Site Suitability Evaluation Based on Multicriteria Decision Analysis",
+      "n_factors": 15
+    },
+    {
+      "key": "nyimbili2020comparativ",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2020,
+      "first_author": "Nyimbili",
+      "title": "Comparative evaluation of GIS-based best–worst method (BWM) for emergency facility planning: perspectives from two decision-maker groups",
+      "n_factors": 11
+    },
+    {
+      "key": "nyimbili2020hybrid",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2020,
+      "first_author": "Nyimbili",
+      "title": "A Hybrid Approach Integrating Entropy-AHP and GIS for Suitability Assessment of Urban Emergency Facilities",
+      "n_factors": 14
+    },
+    {
+      "key": "rendana2023flood",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2023,
+      "first_author": "Rendana",
+      "title": "Flood risk and shelter suitability mapping using geospatial technique for sustainable urban flood management: a case study in Palembang city, South Sumatera, Indonesia",
+      "n_factors": 18
+    },
+    {
+      "key": "skilodimou2019hazard",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2019,
+      "first_author": "Skilodimou",
+      "title": "Multi-hazard assessment modeling via multi-criteria analysis and GIS: a case study",
+      "n_factors": 15
+    },
+    {
+      "key": "turker2024reimaginin",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Türker",
+      "title": "Reimagining resilience: The transformative role of urban green areas in Türkiye's disaster preparedness",
+      "n_factors": 14
+    },
+    {
+      "key": "younes2022refugee",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2022,
+      "first_author": "Younes",
+      "title": "Spatial suitability analysis for site selection of refugee camps using hybrid GIS and fuzzy AHP approach: The case of Kenya",
+      "n_factors": 22
+    },
+    {
+      "key": "departmentof2024factors",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Department of Mechanical Engineering, Faculty of Engineering, Thammasat School of Engineering, Thammasat University, 12120, Thailand.",
+      "title": "Suitability Factors for Electric Vehicle Charging Stations using Analytic Hierarchy Process: A Case Study in Chonburi Thailand",
+      "n_factors": 10
+    },
+    {
+      "key": "elomiya2024hybrid",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Elomiya",
+      "title": "A hybrid suitability mapping model integrating GIS, machine learning, and multi-criteria decision analytics for optimizing service quality of electric vehicle charging stations",
+      "n_factors": 30
+    },
+    {
+      "key": "ghosh2021hexagonal",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2021,
+      "first_author": "Ghosh",
+      "title": "Application of Hexagonal Fuzzy MCDM Methodology for Site Selection of Electric Vehicle Charging Station",
+      "n_factors": 15
+    },
+    {
+      "key": "guler2020suitable",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2020,
+      "first_author": "Guler",
+      "title": "Suitable location selection for the electric vehicle fast charging station with AHP and fuzzy AHP methods using GIS",
+      "n_factors": 8
+    },
+    {
+      "key": "haticegokler2024electric",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Hatice Gökler",
+      "title": "Optimal site selection for electric vehicle charging stations: Analysis with hybrid FUCOM and geographic information systems",
+      "n_factors": 19
+    },
+    {
+      "key": "kaya2021developmen",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2021,
+      "first_author": "Kaya",
+      "title": "The Development of Decarbonisation Strategies: A Three-Step Methodology for the Suitable Analysis of Current EVCS Locations Applied to Istanbul, Turkey",
+      "n_factors": 15
+    },
+    {
+      "key": "kaya2022electric",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Kaya",
+      "title": "Electric car sharing stations site selection from the perspective of sustainability: A GIS-based multi-criteria decision making approach",
+      "n_factors": 12
+    },
+    {
+      "key": "kazempour2025geospatial",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2025,
+      "first_author": "Kazempour",
+      "title": "GIS-based geospatial analysis for identifying optimal locations of residential on-street electric vehicle charging points in Birmingham, UK",
+      "n_factors": 20
+    },
+    {
+      "key": "khalife2022public",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Khalife",
+      "title": "Optimizing Public Charging: An Integrated Approach Based on GIS and Multi-Criteria Decision Analysis",
+      "n_factors": 12
+    },
+    {
+      "key": "mahdy2022optimise",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Mahdy",
+      "title": "Multi Criteria Decision Analysis to Optimise Siting of Electric Vehicle Charging Points—Case Study Winchester District, UK",
+      "n_factors": 14
+    },
+    {
+      "key": "momin2025siting",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2025,
+      "first_author": "Momin",
+      "title": "Application of multi-criteria decision analysis for optimal siting of electric vehicle charging stations in Oklahoma",
+      "n_factors": 23
+    },
+    {
+      "key": "rane2023mif",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2023,
+      "first_author": "Rane",
+      "title": "An integrated GIS, MIF, and TOPSIS approach for appraising electric vehicle charging station suitability zones in Mumbai, India",
+      "n_factors": 27
+    },
+    {
+      "key": "rashmitha2024novel",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Rashmitha",
+      "title": "A novel multi-criteria framework for selecting optimal sites for electric vehicle charging stations from a sustainable perspective: evidence from India",
+      "n_factors": 14
+    },
+    {
+      "key": "razeghi2024strategic",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Razeghi",
+      "title": "Strategic deployment of GIS-optimized solar charging stations for electric vehicles: A multi-criteria decision-making approach",
+      "n_factors": 3
+    },
+    {
+      "key": "szterlikgrzy2023assessing",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2023,
+      "first_author": "Szterlik-Grzybek",
+      "title": "Assessing of the possibility of locating electric car charging stations using Fuzzy AHP and GIS - the case of Łódź, Poland",
+      "n_factors": 5
+    },
+    {
+      "key": "zhou2021geographic",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2021,
+      "first_author": "Zhou",
+      "title": "Geographic information big data-driven two-stage optimization model for location decision of hydrogen refueling stations: An empirical study in China",
+      "n_factors": 7
+    },
+    {
+      "key": "zhou2022three",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Zhou",
+      "title": "A three-stage geospatial multi-criteria optimization model for location identification of integrated energy service stations from macro market to micro site",
+      "n_factors": 8
+    },
+    {
+      "key": "chiteculo2022effects",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2022,
+      "first_author": "Chiteculo",
+      "title": "Effects, Monitoring and Management of Forest Roads Using Remote Sensing and GIS in Angolan Miombo Woodlands",
+      "n_factors": 15
+    },
+    {
+      "key": "dinda2018transport",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2018,
+      "first_author": "Dinda",
+      "title": "An analysis of transport suitability, modal choice and trip pattern using accessibility and network approach: a study of Jamshedpur city, India",
+      "n_factors": 11
+    },
+    {
+      "key": "drazic2023morphometr",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2023,
+      "first_author": "Dražić",
+      "title": "Evaluation of Morphometric Terrain Parameters and Their Influence on Determining Optimal Density of Primary Forest Road Network",
+      "n_factors": 12
+    },
+    {
+      "key": "kolanuvada2022ghat",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2022,
+      "first_author": "Kolanuvada",
+      "title": "Evaluation of Optimal Ghat Road Alignment integrating Engineering, Environmental and Landslide Parameters using Geospatial Analysis",
+      "n_factors": 21
+    },
+    {
+      "key": "poi2021road",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2021,
+      "first_author": "Poi",
+      "title": "Site Suitability Analysis for Road in Mountainous Terrain Region of Papua New Guinea (A Case Study of Salt Noname Karimui District of Simbu Province)",
+      "n_factors": 7
+    },
+    {
+      "key": "talebi2019mcdm",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2019,
+      "first_author": "Talebi",
+      "title": "A GIS-MCDM-based road network planning for tourism development and management in Arasbaran forest, Iran",
+      "n_factors": 11
+    },
+    {
+      "key": "talebi2020classifica",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2020,
+      "first_author": "Talebi",
+      "title": "Classification of Protected Forest Areas for Road Network Planning (Case Study: Arasbaran Area)",
+      "n_factors": 8
+    },
+    {
+      "key": "xia2020selecting",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2020,
+      "first_author": "Xia",
+      "title": "Selecting Inter-city Transportation Routes in Complex Terrains Using Quantitative Methods – A Case Study from Northern Yunnan, China",
+      "n_factors": 11
+    },
+    {
+      "key": "dai2023comparativ",
+      "sector": "Multi_urban",
+      "sector_short": "MU",
+      "year": 2023,
+      "first_author": "Dai",
+      "title": "Comparative Hotspot Analysis of Urban Living Environments and Transit-Oriented Development (TOD) Strategies: A Case Study of Beijing and Xi’an",
+      "n_factors": 16
+    }
+  ]
+}

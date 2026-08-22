@@ -1,0 +1,539 @@
+{
+  "slug": "road_network",
+  "name": "Road network optimization",
+  "study_count": 8,
+  "review_studies": [
+    {
+      "key": "chiteculo2022effects",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2022,
+      "first_author": "Chiteculo",
+      "title": "Effects, Monitoring and Management of Forest Roads Using Remote Sensing and GIS in Angolan Miombo Woodlands",
+      "n_factors": 15
+    },
+    {
+      "key": "dinda2018transport",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2018,
+      "first_author": "Dinda",
+      "title": "An analysis of transport suitability, modal choice and trip pattern using accessibility and network approach: a study of Jamshedpur city, India",
+      "n_factors": 11
+    },
+    {
+      "key": "drazic2023morphometr",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2023,
+      "first_author": "Dražić",
+      "title": "Evaluation of Morphometric Terrain Parameters and Their Influence on Determining Optimal Density of Primary Forest Road Network",
+      "n_factors": 12
+    },
+    {
+      "key": "kolanuvada2022ghat",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2022,
+      "first_author": "Kolanuvada",
+      "title": "Evaluation of Optimal Ghat Road Alignment integrating Engineering, Environmental and Landslide Parameters using Geospatial Analysis",
+      "n_factors": 21
+    },
+    {
+      "key": "poi2021road",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2021,
+      "first_author": "Poi",
+      "title": "Site Suitability Analysis for Road in Mountainous Terrain Region of Papua New Guinea (A Case Study of Salt Noname Karimui District of Simbu Province)",
+      "n_factors": 7
+    },
+    {
+      "key": "talebi2019mcdm",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2019,
+      "first_author": "Talebi",
+      "title": "A GIS-MCDM-based road network planning for tourism development and management in Arasbaran forest, Iran",
+      "n_factors": 11
+    },
+    {
+      "key": "talebi2020classifica",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2020,
+      "first_author": "Talebi",
+      "title": "Classification of Protected Forest Areas for Road Network Planning (Case Study: Arasbaran Area)",
+      "n_factors": 8
+    },
+    {
+      "key": "xia2020selecting",
+      "sector": "Road_network",
+      "sector_short": "RN",
+      "year": 2020,
+      "first_author": "Xia",
+      "title": "Selecting Inter-city Transportation Routes in Complex Terrains Using Quantitative Methods – A Case Study from Northern Yunnan, China",
+      "n_factors": 11
+    }
+  ],
+  "top_harmonized_factors": [
+    {
+      "code": "T1.05",
+      "name": "Elevation / DEM",
+      "domain": "Physical and topographic",
+      "n": 7,
+      "boundary": "Ground height represented directly or through a digital elevation model."
+    },
+    {
+      "code": "T1.10",
+      "name": "Slope",
+      "domain": "Physical and topographic",
+      "n": 7,
+      "boundary": "Terrain steepness represented in degrees, percentage, or classes."
+    },
+    {
+      "code": "T1.11",
+      "name": "Soil type",
+      "domain": "Physical and topographic",
+      "n": 7,
+      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
+    },
+    {
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "domain": "Infrastructural and accessibility",
+      "n": 6,
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
+    },
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 6,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T1.01",
+      "name": "Aspect",
+      "domain": "Physical and topographic",
+      "n": 5,
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+    },
+    {
+      "code": "T4.09",
+      "name": "Landslide risk",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Potential for slope failure or landslide occurrence."
+    },
+    {
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
+      "domain": "Physical and topographic",
+      "n": 5,
+      "boundary": "Geometric proximity to inland surface-water features."
+    },
+    {
+      "code": "T2.09",
+      "name": "Road network density",
+      "domain": "Infrastructural and accessibility",
+      "n": 5,
+      "boundary": "Density or concentration of road links within a defined area."
+    },
+    {
+      "code": "T4.02",
+      "name": "Biodiversity / Habitat",
+      "domain": "Environmental and ecological",
+      "n": 4,
+      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
+    },
+    {
+      "code": "T3.08",
+      "name": "Population count",
+      "domain": "Socioeconomic and demand",
+      "n": 4,
+      "boundary": "Absolute count of residents or people within the spatial unit."
+    },
+    {
+      "code": "T5.08",
+      "name": "Protected areas",
+      "domain": "Policy, risk, and regulatory",
+      "n": 4,
+      "boundary": "Legally or administratively protected environmental area."
+    },
+    {
+      "code": "T1.04",
+      "name": "Drainage density",
+      "domain": "Physical and topographic",
+      "n": 3,
+      "boundary": "Concentration of mapped drainage channels within a defined area."
+    },
+    {
+      "code": "T1.07",
+      "name": "Geology / Lithology",
+      "domain": "Physical and topographic",
+      "n": 3,
+      "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "domain": "Socioeconomic and demand",
+      "n": 3,
+      "boundary": "Population concentration per unit area."
+    },
+    {
+      "code": "T2.05",
+      "name": "Distance to roads",
+      "domain": "Infrastructural and accessibility",
+      "n": 2,
+      "boundary": "Geometric proximity to roads, streets, or highways."
+    },
+    {
+      "code": "T4.06",
+      "name": "Erosion risk",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "boundary": "Potential for soil or coastal erosion."
+    },
+    {
+      "code": "T5.04",
+      "name": "Exclusion / buffer zones",
+      "domain": "Policy, risk, and regulatory",
+      "n": 2,
+      "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
+    },
+    {
+      "code": "T5.06",
+      "name": "Land ownership",
+      "domain": "Policy, risk, and regulatory",
+      "n": 2,
+      "boundary": "Ownership or tenure condition affecting availability, acquisition, or implementation."
+    },
+    {
+      "code": "T4.10",
+      "name": "NDVI / Vegetation index",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "boundary": "Remote-sensing or related indicator of vegetation presence or condition."
+    },
+    {
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "domain": "Infrastructural and accessibility",
+      "n": 2,
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
+    },
+    {
+      "code": "T1.03",
+      "name": "Curvature",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "boundary": "Local terrain-shape measure describing convexity or concavity."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+    },
+    {
+      "code": "T3.03",
+      "name": "Employment / jobs",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Distribution or concentration of employment opportunities and workplaces."
+    },
+    {
+      "code": "T4.07",
+      "name": "Flood risk",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Monetary value or acquisition cost of land or property."
+    },
+    {
+      "code": "T2.08",
+      "name": "Parking availability",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Availability, capacity, or prevalence of parking provision."
+    },
+    {
+      "code": "T4.13",
+      "name": "Solar radiation",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Availability or intensity of solar energy."
+    },
+    {
+      "code": "T1.12",
+      "name": "Topographic Wetness Index",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "boundary": "Terrain-derived indicator of potential water accumulation."
+    },
+    {
+      "code": "T2.11",
+      "name": "Travel time / distance",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Operational separation measured along a network or through estimated travel time."
+    }
+  ],
+  "method_signals": [
+    {
+      "signal": "AHP",
+      "workflow_function": "Structured weight derivation",
+      "n": 8,
+      "rule": "Pairwise judgments were used to derive criterion weights."
+    },
+    {
+      "signal": "Overlay/WLC",
+      "workflow_function": "Comparative-criterion aggregation",
+      "n": 4,
+      "rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule."
+    },
+    {
+      "signal": "Fuzzy",
+      "workflow_function": "Preference or uncertainty representation",
+      "n": 1,
+      "rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "n": 1,
+      "rule": "Pairwise weighting explicitly represented dependence or feedback among criteria."
+    }
+  ],
+  "observed_original_factor_labels": [
+    {
+      "label": "Slope",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Altitude (elevation)",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Aspect",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Land Use Land Cover",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Geology",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "NDVI",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Population density",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Road network",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Soil texture",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Soil type",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Age",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Average traffic volume",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Average trip duration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Bedrock",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance to the main stream",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Drainage",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Drainage density (river network)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Education",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Erosion susceptibility",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Flow accumulation / drainage",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Gender",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Geological disaster",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Growing stock",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Household size",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Hydrography (HYD)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Hypsometry (HYP, elevation)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Landform",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Lithology",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "NTSI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of accidents",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of trips",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Percentage of built-up area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Percentage of trips by private vehicle",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Percentage of trips by public vehicle",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Purpose of the trip",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rainfall",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Road density",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Sinuosity (SIN)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Soil depth",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "SPI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Terrain Ruggedness Index (TRI)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Topographic Position Index (TPI)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Trip duration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Trip mode",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "TSI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "TWI",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Vegetation density",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Vertical terrain dissection",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "observed_method_labels": [
+    {
+      "label": "AHP",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "GIS",
+      "study_rows_with_signal": 8
+    }
+  ],
+  "study_locations": [
+    "Arasbaran Region (near Ahar/Kalbajar), Iran",
+    "Jamshedpur, India",
+    "Huambo, Angola",
+    "Republic of Srpska (multiple forest areas), Bosnia and Herzegovina",
+    "Sathuragiri Hills (near Thaniparai–Varusanadu), India",
+    "Prosara Area (near Gradiška), Bosnia and Herzegovina",
+    "Northern Yunnan (multi-city region), China",
+    "Salt Nomane Karimui District (Simbu Province), Papua New Guinea"
+  ],
+  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+}

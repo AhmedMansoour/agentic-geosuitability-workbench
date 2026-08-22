@@ -1,0 +1,77 @@
+{
+  "source": "SM3 processing rules",
+  "operations": [
+    {
+      "operation": "Spatial preparation",
+      "function": "Derive, align, resample, buffer, normalize, or otherwise prepare spatial inputs.",
+      "coding_boundary": "Record only when the operation formed part of the implemented workflow; software use or map display alone was insufficient.",
+      "immediate_output": "Prepared criterion or constraint layer."
+    },
+    {
+      "operation": "Standardization",
+      "function": "Convert heterogeneous criterion values to a comparable preference scale.",
+      "coding_boundary": "Distinguish the transformation function and preference direction from the later weighting operation.",
+      "immediate_output": "Comparable criterion scores."
+    },
+    {
+      "operation": "Mandatory-constraint enforcement",
+      "function": "Exclude unacceptable or infeasible cells, parcels, routes, or candidates.",
+      "coding_boundary": "Code a mask, exclusion, hard threshold, or equivalent noncompensatory rule; a low suitability score alone was not treated as a mandatory constraint.",
+      "immediate_output": "Eligible decision space or feasible set."
+    },
+    {
+      "operation": "Weight derivation",
+      "function": "Assign relative influence to comparative criteria.",
+      "coding_boundary": "Record the elicitation or data-derived procedure separately from consistency assessment and from spatial aggregation.",
+      "immediate_output": "Criterion weights."
+    },
+    {
+      "operation": "Comparative aggregation",
+      "function": "Combine standardized, weighted criteria within the eligible space.",
+      "coding_boundary": "Code weighted addition, fuzzy overlay, OWA, or another explicit combination rule and retain its compensation logic.",
+      "immediate_output": "Continuous suitability score or surface."
+    },
+    {
+      "operation": "Classification",
+      "function": "Convert continuous scores into ordered suitability classes.",
+      "coding_boundary": "Record the class rule or threshold system separately from the continuous score; class labels alone were insufficient.",
+      "immediate_output": "Suitability classes and class-area shares."
+    },
+    {
+      "operation": "Candidate extraction",
+      "function": "Derive discrete sites, parcels, zones, or route sections from a surface or feasible set.",
+      "coding_boundary": "Record thresholding, contiguity, minimum-size, spacing, or other candidate-generation rules.",
+      "immediate_output": "Candidate set."
+    },
+    {
+      "operation": "Alternative ranking or outranking",
+      "function": "Order a finite set of candidates.",
+      "coding_boundary": "Code only when defined alternatives were compared; ranking-method names mentioned only in background text were excluded.",
+      "immediate_output": "Ranked alternatives or shortlist."
+    },
+    {
+      "operation": "Prediction",
+      "function": "Estimate suitability or another spatial outcome from observed data.",
+      "coding_boundary": "Record the learned outcome, training reference, and evaluation design separately from rule-based aggregation.",
+      "immediate_output": "Predicted surface, class, or probability."
+    },
+    {
+      "operation": "Simulation",
+      "function": "Represent spatial change or future development under stated transition rules.",
+      "coding_boundary": "Record the simulated process, time horizon, and scenario assumptions.",
+      "immediate_output": "Future spatial configuration or scenario surface."
+    },
+    {
+      "operation": "Optimization",
+      "function": "Search for a configuration that satisfies an explicit objective and constraints.",
+      "coding_boundary": "Record the objective, decision variables, constraints, and solution structure; use of the word \"optimal alone was insufficient.",
+      "immediate_output": "Allocation, network, route, or selected configuration."
+    },
+    {
+      "operation": "Model explanation",
+      "function": "Interpret predictor contributions or learned relationships.",
+      "coding_boundary": "Code only when an explicit explainability or interpretation procedure was applied to a learned model.",
+      "immediate_output": "Variable contributions or local/global explanations."
+    }
+  ]
+}

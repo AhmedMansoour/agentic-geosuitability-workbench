@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agentic GeoSuitability Workbench</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css" />
+<link rel="stylesheet" href="/static/vendor/fontawesome/css/all.min.css" />
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><i class="fa-solid fa-location-crosshairs"></i></div>
+      <div><div class="brand-title">Agentic GeoSuitability</div><div class="brand-sub">Public research application · Reliable · Traceable · Revisable spatial decisions</div></div>
+      <span class="version">v1.0.0</span>
+    </div>
+    <div class="top-actions">
+      <div class="knowledge-pill"><b>199</b> studies <span>·</span> <b>59</b> factors <span>·</span> <b>2,653</b> incidences <span>·</span> <b id="projectBadge">PROJECT …</b></div>
+      <button class="btn ghost" id="newDecision"><i class="fa-solid fa-plus"></i> New decision</button>
+      <button class="btn ghost" id="loadMerced"><i class="fa-solid fa-bolt"></i> Reproduce Merced case</button>
+      <button class="btn ghost" id="exportState"><i class="fa-solid fa-file-export"></i> Export decision record</button>
+      <button class="btn ghost" id="openAbout"><i class="fa-solid fa-circle-info"></i> About</button>
+      <button class="btn primary" id="openAiSettings"><i class="fa-solid fa-key"></i> Connect AI</button>
+    </div>
+  </header>
+
+  <nav class="stepper" id="stepper">
+    <button class="active" data-step="define"><span>1</span>Define</button>
+    <button data-step="area"><span>2</span>Area</button>
+    <button data-step="data"><span>3</span>Data</button>
+    <button data-step="factors"><span>4</span>Factors</button>
+    <button data-step="logic"><span>5</span>Decision logic</button>
+    <button data-step="workflow"><span>6</span>Workflow</button>
+    <button data-step="execute"><span>7</span>Execute</button>
+    <button data-step="check"><span>8</span>Check & revise</button>
+    <button data-step="decision"><span>9</span>Decision</button>
+  </nav>
+
+  <main class="workspace">
+    <aside class="left-panel panel">
+      <div class="panel-tabs">
+        <button class="panel-tab active" data-left="planner">Planner</button>
+        <button class="panel-tab" data-left="agents">Agents</button>
+        <button class="panel-tab" data-left="evidence">Evidence</button>
+      </div>
+
+      <section class="left-view active" id="left-planner">
+        <div class="section-head"><div><h2>Planning request</h2><p>Start with the decision, not a method.</p></div></div>
+        <textarea id="plannerQuestion" rows="5" placeholder="Example: Identify five suitable public EV charging locations in Merced that respond to unmet demand while respecting grid-screening feasibility."></textarea>
+        <div class="inline-grid two">
+          <label>Planning group<select id="sectorSelect"><option value="">Auto-detect / other</option></select></label>
+          <label>Decision output<select id="outputSelect"><option value="sites">Sites / locations</option><option value="surface">Suitability surface</option><option value="classes">Suitability classes</option><option value="route">Route / corridor</option><option value="allocation">Allocation</option></select></label>
+        </div>
+        <button class="btn primary wide" id="interpretBtn"><i class="fa-solid fa-wand-magic-sparkles"></i> Interpret planning request</button>
+
+        <div class="separator"><span>study area</span></div>
+        <div class="search-row"><input id="placeSearch" placeholder="City, region, or place"/><button class="icon-btn" id="searchPlace" title="Locate"><i class="fa-solid fa-magnifying-glass-location"></i></button></div>
+        <div class="mini-card" id="areaCard"><div class="mini-icon"><i class="fa-regular fa-map"></i></div><div><b id="areaText">Not set</b><span id="areaMeta">Search a place or load an example</span></div><span class="status" id="areaStatus">OPEN</span></div>
+
+        <div class="separator"><span>project inputs</span></div>
+        <button class="dropzone" id="attachBtn"><i class="fa-solid fa-paperclip"></i><b>Attach spatial data or planning evidence</b><span>GeoJSON, CSV, GeoPackage, ZIP, raster, PDF, DOCX, or text · maximum 25 MB per file</span></button><button class="mini-action" id="addTextEvidence"><i class="fa-solid fa-link"></i> Add URL or paste planning text</button>
+        <input type="file" id="fileInput" accept=".geojson,.json,.csv,.gpkg,.zip,.tif,.tiff,.pdf,.docx,.txt,.md" multiple hidden />
+        <div class="privacy-inline"><i class="fa-solid fa-clock-rotate-left"></i> Anonymous project files are isolated by session and deleted after the configured temporary retention period. Do not upload confidential or personal data.</div>
+        <div id="uploads" class="upload-list"></div>
+
+        <div class="separator"><span>conversation</span></div>
+        <div class="chat" id="chat"></div>
+      </section>
+
+      <section class="left-view" id="left-agents">
+        <div class="section-head"><div><h2>Specialist agents</h2><p>Controlled roles operating on one decision state.</p></div></div>
+        <div class="agent-list" id="agentList"></div>
+      </section>
+
+      <section class="left-view" id="left-evidence">
+        <div class="section-head"><div><h2>Evidence basis</h2><p>Curated review knowledge and project provenance.</p></div></div>
+        <div class="evidence-card"><span class="badge review">REVIEW</span><b>Authoritative factor glossary</b><p>59 harmonized factors with operational boundaries and principal labels.</p></div>
+        <div class="evidence-card"><span class="badge review">REVIEW</span><b>Study incidence layer</b><p>2,653 study–factor incidences across 199 GIS-based studies.</p></div>
+        <div class="evidence-card"><span class="badge rule">RULE</span><b>Interpretation boundary</b><p>Frequency supports retrieval and completeness. It is never a weight or proof of importance.</p></div>
+        <div class="evidence-card"><span class="badge rule">RULE</span><b>Relationship boundary</b><p>Study co-selection is not spatial correlation, multicollinearity, redundancy, or causation.</p></div>
+        <div class="evidence-card"><span class="badge human">HUMAN</span><b>Authority</b><p>Contested requirements, consequential assumptions, and implementation approval remain human decisions.</p></div>
+      </section>
+    </aside>
+
+    <section class="center-panel panel">
+      <div class="view-tabs" id="viewTabs">
+        <button class="view-tab active" data-view="map"><i class="fa-regular fa-map"></i> Map</button>
+        <button class="view-tab" data-view="bindings"><i class="fa-solid fa-link"></i> Data bindings</button>
+        <button class="view-tab" data-view="factors"><i class="fa-solid fa-layer-group"></i> Factors</button>
+        <button class="view-tab" data-view="relations"><i class="fa-solid fa-share-nodes"></i> Relationships</button>
+        <button class="view-tab" data-view="workflow"><i class="fa-solid fa-diagram-project"></i> Workflow</button>
+        <button class="view-tab" data-view="trace"><i class="fa-solid fa-route"></i> Decision trace</button>
+        <button class="view-tab" data-view="results"><i class="fa-solid fa-chart-column"></i> Results</button>
+      </div>
+
+      <div class="center-view active" id="view-map">
+        <div id="map"></div>
+        <div class="map-toolbar">
+          <label><input type="checkbox" id="showDemand" checked> Demand</label>
+          <label><input type="checkbox" id="showEdge" checked> Grid screening</label>
+          <label><input type="checkbox" id="showInitial" checked> Initial sites</label>
+          <label><input type="checkbox" id="showRevised" checked> Archived revised</label>
+          <label><input type="checkbox" id="showLiveInitial" checked> Live initial</label>
+          <label><input type="checkbox" id="showLiveRevised" checked> Live revised</label>
+        </div>
+        <div class="map-note" id="mapNote"><b>Spatial workspace</b><span>Locate a study area, attach data, or load the Merced example.</span></div>
+      </div>
+
+
+      <div class="center-view" id="view-bindings">
+        <div class="view-head"><div><h2>Data binding and factor operationalization</h2><p>Connect each accepted criterion and mandatory constraint to an explicit dataset, layer, field, spatial operation, direction, and threshold before execution.</p></div><div class="top-actions"><button class="btn ghost" id="proposeBindings"><i class="fa-solid fa-wand-magic-sparkles"></i> Propose bindings</button><button class="btn primary" id="validateBindings"><i class="fa-solid fa-circle-check"></i> Validate</button></div></div>
+        <div class="binding-guidance"><i class="fa-solid fa-shield-halved"></i><div><b>Safe execution rule</b><span>The agent may propose a binding, but it never becomes executable until you accept the dataset, representation, direction, and any constraint threshold. Review frequency is never used as a weight or local necessity rule.</span><div class="open-data-actions"><button class="mini-action" id="fetchOsmRoads"><i class="fa-solid fa-road"></i> Fetch OSM major roads</button><button class="mini-action" id="fetchOsmLanduse"><i class="fa-solid fa-map"></i> Fetch OSM land use</button><span>OpenStreetMap layers are screening inputs and must be checked for local completeness.</span></div></div></div>
+        <div class="execution-settings">
+          <label>Grid size (m)<input id="gridSizeM" type="number" min="0" step="50" placeholder="Auto"></label>
+          <label>Selected sites<input id="candidateCount" type="number" min="1" max="50" value="5"></label>
+          <label>Minimum separation (m)<input id="minSeparationM" type="number" min="0" step="100" value="1000"></label>
+          <div class="settings-note">Leave grid size blank for adaptive resolution based on the AOI size.</div>
+        </div>
+        <div class="binding-summary" id="bindingSummary"><div class="empty-state">Select factors and attach spatial data, then propose or define bindings.</div></div>
+        <div class="binding-board" id="bindingBoard"></div>
+      </div>
+
+      <div class="center-view" id="view-factors">
+        <div class="view-head"><div><h2>Factor intelligence workspace</h2><p>Exact 59-factor review glossary, filtered by current planning context.</p></div><button class="btn primary" id="suggestFactors"><i class="fa-solid fa-sparkles"></i> Suggest factors</button></div>
+        <div class="filters"><input id="factorSearch" placeholder="Search factors, labels, or operational boundaries"><select id="domainFilter"><option value="">All domains</option><option value="T1">Physical and topographic</option><option value="T2">Infrastructure and accessibility</option><option value="T3">Socioeconomic and demand</option><option value="T4">Environmental and ecological</option><option value="T5">Policy, risk, and regulatory</option></select><label class="toggle"><input id="selectedOnly" type="checkbox"> selected only</label></div>
+        <div class="factor-grid" id="factorGrid"></div>
+      </div>
+
+      <div class="center-view" id="view-relations">
+        <div class="view-head"><div><h2>Factor relationship explorer</h2><p>Study co-selection patterns for dependence and completeness prompts.</p></div><div class="threshold"><span>|φ| ≥</span><input id="phiThreshold" type="range" min="0.05" max="0.6" step="0.01" value="0.22"><b id="phiValue">0.22</b></div></div>
+        <div class="warning-strip"><i class="fa-solid fa-triangle-exclamation"></i> Co-selection does not establish spatial correlation, multicollinearity, redundancy, causal dependence, or required joint use.</div>
+        <div id="relationCanvas" class="relation-canvas"><svg id="relationSvg"></svg></div>
+        <div id="relationDetail" class="relation-detail">Select a node or link to inspect its review basis.</div>
+      </div>
+
+      <div class="center-view" id="view-workflow">
+        <div class="view-head"><div><h2>Function-aware analytical workflow</h2><p>The accepted decision state is compiled into typed operations before deterministic GIS execution.</p></div><div class="top-actions"><select id="executionEngine" class="engine-select"><option value="local">Deterministic GIS</option></select><button class="btn ghost" id="compileExecution"><i class="fa-solid fa-gears"></i> Compile</button><button class="btn primary" id="runExecution"><i class="fa-solid fa-play"></i> Run GIS</button><button class="btn ghost" id="buildWorkflow"><i class="fa-solid fa-diagram-project"></i> Build workflow</button></div></div>
+        <div class="workflow-board" id="workflowBoard"></div>
+        <div id="executionConsole" class="execution-console"><div class="empty-state">No deterministic execution run yet.</div></div>
+        <div class="method-board" id="methodBoard"></div>
+      </div>
+
+      <div class="center-view" id="view-trace">
+        <div class="view-head"><div><h2>Checking, diagnosis, and backward revision</h2><p>Trace weaknesses to plausible earlier decisions and preserve unaffected state.</p></div><button class="btn danger" id="runCritic"><i class="fa-solid fa-shield-halved"></i> Run independent checks</button></div>
+        <div class="trace-layout"><div><h3>Checks</h3><div id="checksPanel"></div></div><div><h3>Diagnostic trace</h3><div id="diagnosisPanel" class="empty-state">Run checks to identify issues.</div></div><div><h3>Revision plan</h3><div id="revisionPanel" class="empty-state">No revision proposed.</div></div></div>
+      </div>
+
+      <div class="center-view" id="view-results">
+        <div class="view-head"><div><h2>Decision results and revision consequences</h2><p>Map outcomes do not terminate the decision process; remaining trade-offs stay visible.</p></div></div>
+        <div class="result-subhead"><b>Archived publication metrics</b><span>Reference values from the paper demonstration.</span></div><div class="metrics" id="metrics"></div>
+        <div class="result-subhead"><b>Live deterministic execution</b><span>Computed by the deterministic v1.0.0 GIS engine from the accepted project data bindings.</span></div><div class="metrics" id="liveMetrics"><div class="empty-state">Run deterministic GIS execution to populate live metrics.</div></div>
+        <div class="result-layout"><div class="result-card"><h3>Publication reference</h3><img id="publicationFigure" alt="Merced demonstration reference figure" /><p>The archived paper figure is shown separately from interactive prototype layers so UI recomputation is not misrepresented as the exact publication run.</p></div><div class="result-card"><h3>Decision record snapshot</h3><div id="recordSnapshot"></div></div></div>
+      </div>
+    </section>
+
+    <aside class="right-panel panel">
+      <div class="right-head"><div><h2>Decision state</h2><p>Accepted state controls execution.</p></div><span class="state-badge" id="stateStatus">DRAFT</span></div>
+      <div class="state-scroll">
+        <div class="state-block"><div class="state-label">Objective</div><div class="state-value" id="objectiveText">Not interpreted</div></div>
+        <div class="state-block"><div class="state-label">Planning group</div><div class="state-value" id="sectorText">Not resolved</div></div>
+        <div class="state-block"><div class="state-label">Study area</div><div class="state-value" id="stateArea">Not set</div></div>
+
+        <div class="state-section"><div class="state-title"><span>Selected factors</span><b id="factorCount">0</b></div><div id="selectedFactors" class="selected-list"></div><button class="mini-action" id="addFactor"><i class="fa-solid fa-plus"></i> Add manually</button></div>
+        <div class="state-section"><div class="state-title"><span>Comparative weighting</span><button class="link-btn" id="suggestWeights">guidance</button></div><div id="weightPanel"></div><button class="mini-action" id="normalizeWeights"><i class="fa-solid fa-scale-balanced"></i> Normalize accepted weights</button></div>
+        <div class="state-section"><div class="state-title"><span>Data bindings</span><b id="bindingCount">0</b></div><div id="bindingState" class="selected-list"><div class="empty-state">No accepted bindings.</div></div><button class="mini-action" id="openBindings"><i class="fa-solid fa-link"></i> Open binding workspace</button></div>
+        <div class="state-section"><div class="state-title"><span>Mandatory constraints</span><b id="constraintCount">0</b></div><div id="constraintsPanel"></div><button class="mini-action" id="addConstraint"><i class="fa-solid fa-ban"></i> Add constraint</button></div>
+        <div class="state-section"><div class="state-title"><span>Human gates</span><b id="gateCount">0</b></div><div id="gatesPanel"></div></div>
+        <div class="state-section"><div class="state-title"><span>Provenance legend</span></div><div class="legend-list"><span><i class="dot planner"></i>Planner supplied</span><span><i class="dot authority"></i>Authoritative source</span><span><i class="dot data"></i>Current spatial data</span><span><i class="dot review"></i>Review synthesis</span><span><i class="dot inference"></i>Agent inference</span></div></div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<div class="modal" id="aiModal"><div class="modal-card"><div class="modal-head"><div><h2>AI connection</h2><p>Use the built-in review-grounded mode or provide a key for an approved provider.</p></div><button class="close" id="closeAiSettings">×</button></div>
+  <div class="provider-grid" id="providerGrid"></div>
+  <div class="form-grid"><label>Provider<select id="provider"><option value="demo">Built-in review logic</option><option value="openai">OpenAI</option><option value="anthropic">Anthropic</option><option value="gemini">Google Gemini</option><option value="openrouter">OpenRouter</option></select></label><label>Model<input id="model" placeholder="Enter provider model name"></label><label class="span2">API key<input id="apiKey" type="password" autocomplete="off" placeholder="Required only for an external provider"></label></div>
+  <div class="security-note"><i class="fa-solid fa-shield"></i><span>An entered key is held only in this page's memory, transmitted through the workbench for the requested inference, and not written to project files. Closing or reloading the page clears it. Use a limited research key and do not enter institutional master credentials.</span></div>
+  <div class="modal-actions"><span id="aiTestResult"></span><button class="btn ghost" id="testAi">Test</button><button class="btn primary" id="saveAi">Use connection</button></div>
+</div></div>
+
+<div class="modal" id="aboutModal"><div class="modal-card about-modal"><div class="modal-head"><div><h2>About this research service</h2><p>Agentic GeoSuitability Workbench · v1.0.0</p></div><button class="close" id="closeAbout">×</button></div>
+  <div class="about-grid">
+    <section><h3>Purpose</h3><p>This planner-facing research application operationalizes the suitability-enabled Agentic Generative GeoAI architecture developed in the accompanying manuscript, <i>Agentic Generative GeoAI for Reliable and Revisable Spatial Suitability Decisions</i>.</p></section>
+    <section><h3>Public access and source status</h3><p>The hosted user interface is publicly accessible. The underlying application source code and deployment repository are private and are not distributed through this service.</p></section>
+    <section><h3>Paper demonstration</h3><p>The Merced mode exposes the real-data EV-charging case, including the initial criterion–constraint failure, checking, failure-source diagnosis, targeted revision, selective re-execution, and resulting trade-offs.</p></section>
+    <section><h3>Temporary project data</h3><p>Anonymous project workspaces are protected by a session-specific token and automatically deleted after the configured retention period. Do not upload confidential, personally identifiable, or legally restricted information.</p></section>
+    <section><h3>Decision boundary</h3><p>This is a research decision-support service, not an automatic planning-approval system. Data suitability, authoritative requirements, contested assumptions, and final implementation decisions remain under human responsibility.</p></section>
+    <section><h3>Data attribution</h3><p>Map and geocoding services use OpenStreetMap. The Merced demonstration uses public California Energy Commission SB 1000 and EDGE inputs described in the accompanying manuscript.</p></section>
+  </div>
+  <div class="modal-actions"><button class="btn danger" id="deleteSession"><i class="fa-solid fa-trash"></i> Delete my temporary session</button><button class="btn primary" id="closeAboutAction">Continue</button></div>
+</div></div>
+
+<div class="modal" id="factorModal"><div class="modal-card factor-modal"><div class="modal-head"><div><h2 id="factorModalTitle">Factor</h2><p id="factorModalCode"></p></div><button class="close" id="closeFactorModal">×</button></div><div id="factorModalBody"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

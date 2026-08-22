@@ -1,0 +1,1612 @@
+{
+  "version": "0.2.0",
+  "authoritative_source": "SM2 Table S6",
+  "domains": {
+    "T1": "Physical and topographic",
+    "T2": "Infrastructural and accessibility",
+    "T3": "Socioeconomic and demand",
+    "T4": "Environmental and ecological",
+    "T5": "Policy, risk, and regulatory"
+  },
+  "factors": [
+    {
+      "code": "T1.01",
+      "name": "Aspect",
+      "labels": "Aspect; slope orientation",
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 105,
+      "review_share_pct": 52.76,
+      "domain_breadth": 6,
+      "first_year": 2010,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 71,
+        "transport_hubs": 14,
+        "disaster_shelters": 6,
+        "ev_charging": 8,
+        "road_network": 5,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Aspect",
+        "slope orientation"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.02",
+      "name": "Coastline proximity",
+      "labels": "Distance to coast; shoreline proximity; coastal distance",
+      "boundary": "Geometric proximity to the coastline or marine edge.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 9,
+      "review_share_pct": 4.52,
+      "domain_breadth": 2,
+      "first_year": 2014,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 6,
+        "transport_hubs": 0,
+        "disaster_shelters": 3,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Distance to coast",
+        "shoreline proximity",
+        "coastal distance"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.03",
+      "name": "Curvature",
+      "labels": "Profile curvature; plan curvature; terrain curvature",
+      "boundary": "Local terrain-shape measure describing convexity or concavity.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 3,
+      "review_share_pct": 1.51,
+      "domain_breadth": 2,
+      "first_year": 2021,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 0,
+        "transport_hubs": 2,
+        "disaster_shelters": 0,
+        "ev_charging": 0,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Profile curvature",
+        "plan curvature",
+        "terrain curvature"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.04",
+      "name": "Drainage density",
+      "labels": "Drainage density; stream density",
+      "boundary": "Concentration of mapped drainage channels within a defined area.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 22,
+      "review_share_pct": 11.06,
+      "domain_breadth": 3,
+      "first_year": 2011,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 12,
+        "transport_hubs": 0,
+        "disaster_shelters": 7,
+        "ev_charging": 0,
+        "road_network": 3,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Drainage density",
+        "stream density"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.05",
+      "name": "Elevation / DEM",
+      "labels": "Elevation; altitude; digital elevation model (DEM)",
+      "boundary": "Ground height represented directly or through a digital elevation model.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 129,
+      "review_share_pct": 64.82,
+      "domain_breadth": 5,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 89,
+        "transport_hubs": 13,
+        "disaster_shelters": 16,
+        "ev_charging": 4,
+        "road_network": 7,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Elevation",
+        "altitude",
+        "digital elevation model (DEM)"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.06",
+      "name": "Floodplain",
+      "labels": "Flood plain; floodplain extent; inundation plain",
+      "boundary": "Land identified as part of a riverine or coastal floodplain.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 24,
+      "review_share_pct": 12.06,
+      "domain_breadth": 4,
+      "first_year": 2015,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 13,
+        "transport_hubs": 2,
+        "disaster_shelters": 7,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Flood plain",
+        "floodplain extent",
+        "inundation plain"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.07",
+      "name": "Geology / Lithology",
+      "labels": "Geology; lithology; rock type; geological formation",
+      "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 75,
+      "review_share_pct": 37.69,
+      "domain_breadth": 5,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 57,
+        "transport_hubs": 6,
+        "disaster_shelters": 8,
+        "ev_charging": 1,
+        "road_network": 3,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Geology",
+        "lithology",
+        "rock type",
+        "geological formation"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "labels": "Land use; land cover; LULC; built-up or vacant land class",
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 171,
+      "review_share_pct": 85.93,
+      "domain_breadth": 6,
+      "first_year": 2001,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 120,
+        "transport_hubs": 19,
+        "disaster_shelters": 16,
+        "ev_charging": 9,
+        "road_network": 6,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Land use",
+        "land cover",
+        "LULC",
+        "built-up or vacant land class"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
+      "labels": "Distance to rivers; streams; lakes; reservoirs; water sources",
+      "boundary": "Geometric proximity to inland surface-water features.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 101,
+      "review_share_pct": 50.75,
+      "domain_breadth": 6,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 74,
+        "transport_hubs": 6,
+        "disaster_shelters": 8,
+        "ev_charging": 7,
+        "road_network": 5,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Distance to rivers",
+        "streams",
+        "lakes",
+        "reservoirs",
+        "water sources"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.10",
+      "name": "Slope",
+      "labels": "Slope; terrain gradient; percent slope",
+      "boundary": "Terrain steepness represented in degrees, percentage, or classes.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 150,
+      "review_share_pct": 75.38,
+      "domain_breadth": 5,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 100,
+        "transport_hubs": 16,
+        "disaster_shelters": 16,
+        "ev_charging": 11,
+        "road_network": 7,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Slope",
+        "terrain gradient",
+        "percent slope"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.11",
+      "name": "Soil type",
+      "labels": "Soil type; soil texture; soil depth; soil drainage",
+      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 121,
+      "review_share_pct": 60.8,
+      "domain_breadth": 5,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 88,
+        "transport_hubs": 9,
+        "disaster_shelters": 16,
+        "ev_charging": 1,
+        "road_network": 7,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Soil type",
+        "soil texture",
+        "soil depth",
+        "soil drainage"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T1.12",
+      "name": "Topographic Wetness Index",
+      "labels": "Topographic wetness index; TWI",
+      "boundary": "Terrain-derived indicator of potential water accumulation.",
+      "domain_code": "T1",
+      "domain": "Physical and topographic",
+      "review_frequency": 5,
+      "review_share_pct": 2.51,
+      "domain_breadth": 3,
+      "first_year": 2022,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 3,
+        "transport_hubs": 0,
+        "disaster_shelters": 0,
+        "ev_charging": 1,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Topographic wetness index",
+        "TWI"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "labels": "Accessibility; accessibility score; connectivity index",
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 134,
+      "review_share_pct": 67.34,
+      "domain_breadth": 6,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 83,
+        "transport_hubs": 18,
+        "disaster_shelters": 16,
+        "ev_charging": 10,
+        "road_network": 6,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Accessibility",
+        "accessibility score",
+        "connectivity index"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.02",
+      "name": "Distance to airports",
+      "labels": "Airport proximity; distance to airport",
+      "boundary": "Proximity to airports or aviation facilities.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 4,
+      "review_share_pct": 2.01,
+      "domain_breadth": 1,
+      "first_year": 2013,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 4,
+        "transport_hubs": 0,
+        "disaster_shelters": 0,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Airport proximity",
+        "distance to airport"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.03",
+      "name": "Distance to power grid",
+      "labels": "Power-line distance; grid proximity; substation proximity; transmission-line distance",
+      "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 15,
+      "review_share_pct": 7.54,
+      "domain_breadth": 4,
+      "first_year": 2012,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 1,
+        "transport_hubs": 3,
+        "disaster_shelters": 1,
+        "ev_charging": 10,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Power-line distance",
+        "grid proximity",
+        "substation proximity",
+        "transmission-line distance"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.04",
+      "name": "Distance to railways",
+      "labels": "Railway proximity; distance to rail or metro lines",
+      "boundary": "Proximity to railway infrastructure, including conventional rail or metro corridors where used.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 20,
+      "review_share_pct": 10.05,
+      "domain_breadth": 4,
+      "first_year": 2013,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 10,
+        "transport_hubs": 6,
+        "disaster_shelters": 2,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Railway proximity",
+        "distance to rail or metro lines"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.05",
+      "name": "Distance to roads",
+      "labels": "Road proximity; distance to highways; proximity to main roads",
+      "boundary": "Geometric proximity to roads, streets, or highways.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 72,
+      "review_share_pct": 36.18,
+      "domain_breadth": 5,
+      "first_year": 2010,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 46,
+        "transport_hubs": 8,
+        "disaster_shelters": 10,
+        "ev_charging": 6,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Road proximity",
+        "distance to highways",
+        "proximity to main roads"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.06",
+      "name": "Distance to transit stops",
+      "labels": "Bus-stop proximity; transport-stop distance; metro-entrance proximity",
+      "boundary": "Proximity to public-transport stops, stations, or entrances.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 26,
+      "review_share_pct": 13.07,
+      "domain_breadth": 4,
+      "first_year": 2013,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 13,
+        "transport_hubs": 1,
+        "disaster_shelters": 4,
+        "ev_charging": 8,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Bus-stop proximity",
+        "transport-stop distance",
+        "metro-entrance proximity"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.07",
+      "name": "Distance to utilities",
+      "labels": "Utility proximity; water, sewer, gas, or electricity access",
+      "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 5,
+      "review_share_pct": 2.51,
+      "domain_breadth": 3,
+      "first_year": 2013,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 2,
+        "transport_hubs": 0,
+        "disaster_shelters": 1,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Utility proximity",
+        "water, sewer, gas, or electricity access"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.08",
+      "name": "Parking availability",
+      "labels": "Parking areas; on-road parking; off-road parking; parking supply",
+      "boundary": "Availability, capacity, or prevalence of parking provision.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 9,
+      "review_share_pct": 4.52,
+      "domain_breadth": 4,
+      "first_year": 2018,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 1,
+        "transport_hubs": 1,
+        "disaster_shelters": 0,
+        "ev_charging": 6,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Parking areas",
+        "on-road parking",
+        "off-road parking",
+        "parking supply"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.09",
+      "name": "Road network density",
+      "labels": "Road density; street density; road-network concentration",
+      "boundary": "Density or concentration of road links within a defined area.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 12,
+      "review_share_pct": 6.03,
+      "domain_breadth": 3,
+      "first_year": 2008,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 6,
+        "transport_hubs": 0,
+        "disaster_shelters": 0,
+        "ev_charging": 1,
+        "road_network": 5,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Road density",
+        "street density",
+        "road-network concentration"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "labels": "Coverage area; service radius; service capacity area",
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 56,
+      "review_share_pct": 28.14,
+      "domain_breadth": 5,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 24,
+        "transport_hubs": 12,
+        "disaster_shelters": 7,
+        "ev_charging": 11,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Coverage area",
+        "service radius",
+        "service capacity area"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T2.11",
+      "name": "Travel time / distance",
+      "labels": "Travel time; network distance; route distance; generalized access cost",
+      "boundary": "Operational separation measured along a network or through estimated travel time.",
+      "domain_code": "T2",
+      "domain": "Infrastructural and accessibility",
+      "review_frequency": 31,
+      "review_share_pct": 15.58,
+      "domain_breadth": 5,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 14,
+        "transport_hubs": 7,
+        "disaster_shelters": 4,
+        "ev_charging": 5,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Travel time",
+        "network distance",
+        "route distance",
+        "generalized access cost"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.01",
+      "name": "Commercial density",
+      "labels": "Commercial centers; commercial land concentration; business density",
+      "boundary": "Concentration of commercial activities, establishments, or commercial land uses.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 25,
+      "review_share_pct": 12.56,
+      "domain_breadth": 5,
+      "first_year": 2015,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 16,
+        "transport_hubs": 1,
+        "disaster_shelters": 2,
+        "ev_charging": 5,
+        "road_network": 0,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Commercial centers",
+        "commercial land concentration",
+        "business density"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.02",
+      "name": "Demand density",
+      "labels": "Demand intensity; trip demand; service demand; charging demand",
+      "boundary": "Spatial concentration of expected users, trips, service needs, or facility demand.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 11,
+      "review_share_pct": 5.53,
+      "domain_breadth": 3,
+      "first_year": 2021,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 1,
+        "transport_hubs": 1,
+        "disaster_shelters": 0,
+        "ev_charging": 9,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Demand intensity",
+        "trip demand",
+        "service demand",
+        "charging demand"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.03",
+      "name": "Employment / jobs",
+      "labels": "Employment density; jobs; workplace concentration",
+      "boundary": "Distribution or concentration of employment opportunities and workplaces.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 42,
+      "review_share_pct": 21.11,
+      "domain_breadth": 6,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 27,
+        "transport_hubs": 4,
+        "disaster_shelters": 4,
+        "ev_charging": 5,
+        "road_network": 1,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Employment density",
+        "jobs",
+        "workplace concentration"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.04",
+      "name": "Hospital proximity",
+      "labels": "Hospital distance; health-center proximity; medical-facility access",
+      "boundary": "Proximity to hospitals or other health-care facilities.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 9,
+      "review_share_pct": 4.52,
+      "domain_breadth": 2,
+      "first_year": 2013,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 6,
+        "transport_hubs": 0,
+        "disaster_shelters": 3,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Hospital distance",
+        "health-center proximity",
+        "medical-facility access"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.05",
+      "name": "Income level",
+      "labels": "Income; household income; consumption level; GDP proxy",
+      "boundary": "Income-related measure representing purchasing power or socioeconomic condition.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 16,
+      "review_share_pct": 8.04,
+      "domain_breadth": 4,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 10,
+        "transport_hubs": 2,
+        "disaster_shelters": 2,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Income",
+        "household income",
+        "consumption level",
+        "GDP proxy"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
+      "labels": "Land price; land cost; property value",
+      "boundary": "Monetary value or acquisition cost of land or property.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 70,
+      "review_share_pct": 35.18,
+      "domain_breadth": 6,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 53,
+        "transport_hubs": 9,
+        "disaster_shelters": 1,
+        "ev_charging": 5,
+        "road_network": 1,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Land price",
+        "land cost",
+        "property value"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.07",
+      "name": "Migration / growth rate",
+      "labels": "Migration rate; population growth; urban growth rate",
+      "boundary": "Rate of demographic or urban growth used to represent changing demand or development pressure.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 93,
+      "review_share_pct": 46.73,
+      "domain_breadth": 4,
+      "first_year": 2008,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 71,
+        "transport_hubs": 7,
+        "disaster_shelters": 12,
+        "ev_charging": 3,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Migration rate",
+        "population growth",
+        "urban growth rate"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.08",
+      "name": "Population count",
+      "labels": "Population; total residents; households or persons",
+      "boundary": "Absolute count of residents or people within the spatial unit.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 174,
+      "review_share_pct": 87.44,
+      "domain_breadth": 6,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 116,
+        "transport_hubs": 18,
+        "disaster_shelters": 19,
+        "ev_charging": 16,
+        "road_network": 4,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Population",
+        "total residents",
+        "households or persons"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "labels": "Population density; residential density; high-population-density areas",
+      "boundary": "Population concentration per unit area.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 95,
+      "review_share_pct": 47.74,
+      "domain_breadth": 6,
+      "first_year": 2008,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 55,
+        "transport_hubs": 11,
+        "disaster_shelters": 12,
+        "ev_charging": 13,
+        "road_network": 3,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Population density",
+        "residential density",
+        "high-population-density areas"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.10",
+      "name": "Poverty index",
+      "labels": "Poverty rate; poverty density; deprivation index",
+      "boundary": "Spatial indicator of poverty or socioeconomic deprivation.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 25,
+      "review_share_pct": 12.56,
+      "domain_breadth": 3,
+      "first_year": 2013,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 18,
+        "transport_hubs": 2,
+        "disaster_shelters": 5,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Poverty rate",
+        "poverty density",
+        "deprivation index"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.11",
+      "name": "School proximity",
+      "labels": "School distance; educational-service proximity",
+      "boundary": "Proximity to schools or educational facilities.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 6,
+      "review_share_pct": 3.02,
+      "domain_breadth": 2,
+      "first_year": 2015,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 4,
+        "transport_hubs": 0,
+        "disaster_shelters": 2,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "School distance",
+        "educational-service proximity"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T3.12",
+      "name": "Social vulnerability",
+      "labels": "Vulnerable population; age vulnerability; disability; social vulnerability index",
+      "boundary": "Population characteristics associated with reduced capacity to access, respond, or adapt.",
+      "domain_code": "T3",
+      "domain": "Socioeconomic and demand",
+      "review_frequency": 9,
+      "review_share_pct": 4.52,
+      "domain_breadth": 3,
+      "first_year": 2018,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 6,
+        "transport_hubs": 1,
+        "disaster_shelters": 2,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Vulnerable population",
+        "age vulnerability",
+        "disability",
+        "social vulnerability index"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.01",
+      "name": "Air quality / pollution",
+      "labels": "Air-quality index; air pollution; environmental pollution",
+      "boundary": "Ambient air quality or pollution burden.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 48,
+      "review_share_pct": 24.12,
+      "domain_breadth": 5,
+      "first_year": 2012,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 30,
+        "transport_hubs": 5,
+        "disaster_shelters": 1,
+        "ev_charging": 11,
+        "road_network": 0,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Air-quality index",
+        "air pollution",
+        "environmental pollution"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.02",
+      "name": "Biodiversity / Habitat",
+      "labels": "Biodiversity; habitat; flora and fauna; ecological sensitivity",
+      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 88,
+      "review_share_pct": 44.22,
+      "domain_breadth": 6,
+      "first_year": 2010,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 69,
+        "transport_hubs": 6,
+        "disaster_shelters": 7,
+        "ev_charging": 1,
+        "road_network": 4,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Biodiversity",
+        "habitat",
+        "flora and fauna",
+        "ecological sensitivity"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.03",
+      "name": "Carbon emissions",
+      "labels": "Carbon emissions; greenhouse-gas emissions; carbon intensity",
+      "boundary": "Existing or anticipated greenhouse-gas emissions associated with locations or activities.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 28,
+      "review_share_pct": 14.07,
+      "domain_breadth": 4,
+      "first_year": 2019,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 9,
+        "transport_hubs": 5,
+        "disaster_shelters": 0,
+        "ev_charging": 13,
+        "road_network": 0,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Carbon emissions",
+        "greenhouse-gas emissions",
+        "carbon intensity"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.04",
+      "name": "Climate risk",
+      "labels": "Climate exposure; climate hazard; climate vulnerability",
+      "boundary": "Composite or explicit risk associated with climate-related conditions.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 11,
+      "review_share_pct": 5.53,
+      "domain_breadth": 3,
+      "first_year": 2015,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 5,
+        "transport_hubs": 0,
+        "disaster_shelters": 4,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Climate exposure",
+        "climate hazard",
+        "climate vulnerability"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.05",
+      "name": "Drought risk",
+      "labels": "Drought hazard; drought danger; water-scarcity risk",
+      "boundary": "Exposure or susceptibility to drought or prolonged water shortage.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 16,
+      "review_share_pct": 8.04,
+      "domain_breadth": 3,
+      "first_year": 2015,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 10,
+        "transport_hubs": 0,
+        "disaster_shelters": 5,
+        "ev_charging": 1,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Drought hazard",
+        "drought danger",
+        "water-scarcity risk"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.06",
+      "name": "Erosion risk",
+      "labels": "Erosion hazard; soil erosion susceptibility",
+      "boundary": "Potential for soil or coastal erosion.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 40,
+      "review_share_pct": 20.1,
+      "domain_breadth": 4,
+      "first_year": 2010,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 31,
+        "transport_hubs": 3,
+        "disaster_shelters": 4,
+        "ev_charging": 0,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Erosion hazard",
+        "soil erosion susceptibility"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.07",
+      "name": "Flood risk",
+      "labels": "Flood hazard; flood susceptibility; inundation risk",
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 47,
+      "review_share_pct": 23.62,
+      "domain_breadth": 5,
+      "first_year": 2012,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 25,
+        "transport_hubs": 3,
+        "disaster_shelters": 14,
+        "ev_charging": 4,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Flood hazard",
+        "flood susceptibility",
+        "inundation risk"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "labels": "Distance to green space; parks; open-space access",
+      "boundary": "Proximity to parks, green areas, or open spaces.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 59,
+      "review_share_pct": 29.65,
+      "domain_breadth": 5,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 43,
+        "transport_hubs": 2,
+        "disaster_shelters": 4,
+        "ev_charging": 9,
+        "road_network": 0,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Distance to green space",
+        "parks",
+        "open-space access"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.09",
+      "name": "Landslide risk",
+      "labels": "Landslide hazard; landslide susceptibility",
+      "boundary": "Potential for slope failure or landslide occurrence.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 71,
+      "review_share_pct": 35.68,
+      "domain_breadth": 5,
+      "first_year": 2005,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 42,
+        "transport_hubs": 6,
+        "disaster_shelters": 13,
+        "ev_charging": 5,
+        "road_network": 5,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Landslide hazard",
+        "landslide susceptibility"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.10",
+      "name": "NDVI / Vegetation index",
+      "labels": "NDVI; vegetation index; vegetation density",
+      "boundary": "Remote-sensing or related indicator of vegetation presence or condition.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 23,
+      "review_share_pct": 11.56,
+      "domain_breadth": 4,
+      "first_year": 2015,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 17,
+        "transport_hubs": 2,
+        "disaster_shelters": 0,
+        "ev_charging": 2,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "NDVI",
+        "vegetation index",
+        "vegetation density"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.11",
+      "name": "Noise level",
+      "labels": "Noise; acoustic pollution; traffic noise",
+      "boundary": "Existing or anticipated environmental noise.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 19,
+      "review_share_pct": 9.55,
+      "domain_breadth": 3,
+      "first_year": 2013,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 10,
+        "transport_hubs": 3,
+        "disaster_shelters": 0,
+        "ev_charging": 6,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Noise",
+        "acoustic pollution",
+        "traffic noise"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.12",
+      "name": "Seismic hazard",
+      "labels": "Fault distance; PGA; seismic vulnerability; earthquake risk",
+      "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 31,
+      "review_share_pct": 15.58,
+      "domain_breadth": 4,
+      "first_year": 2009,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 11,
+        "transport_hubs": 2,
+        "disaster_shelters": 16,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Fault distance",
+        "PGA",
+        "seismic vulnerability",
+        "earthquake risk"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.13",
+      "name": "Solar radiation",
+      "labels": "Solar radiation; irradiance; direct normal irradiance (DNI)",
+      "boundary": "Availability or intensity of solar energy.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 23,
+      "review_share_pct": 11.56,
+      "domain_breadth": 5,
+      "first_year": 2012,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 11,
+        "transport_hubs": 5,
+        "disaster_shelters": 1,
+        "ev_charging": 5,
+        "road_network": 1,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Solar radiation",
+        "irradiance",
+        "direct normal irradiance (DNI)"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.14",
+      "name": "Temperature / Thermal",
+      "labels": "Temperature; land-surface temperature; thermal condition",
+      "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 24,
+      "review_share_pct": 12.06,
+      "domain_breadth": 4,
+      "first_year": 2012,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 21,
+        "transport_hubs": 1,
+        "disaster_shelters": 1,
+        "ev_charging": 1,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Temperature",
+        "land-surface temperature",
+        "thermal condition"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T4.15",
+      "name": "Wind conditions",
+      "labels": "Wind speed; prevailing wind; windy areas",
+      "boundary": "Wind resource, exposure, or directional condition.",
+      "domain_code": "T4",
+      "domain": "Environmental and ecological",
+      "review_frequency": 22,
+      "review_share_pct": 11.06,
+      "domain_breadth": 4,
+      "first_year": 2013,
+      "last_year": 2024,
+      "sector_counts": {
+        "urban_expansion": 12,
+        "transport_hubs": 5,
+        "disaster_shelters": 2,
+        "ev_charging": 3,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Wind speed",
+        "prevailing wind",
+        "windy areas"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "labels": "Heritage sites; archaeological areas; cultural assets",
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 26,
+      "review_share_pct": 13.07,
+      "domain_breadth": 5,
+      "first_year": 2014,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 17,
+        "transport_hubs": 3,
+        "disaster_shelters": 4,
+        "ev_charging": 0,
+        "road_network": 1,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Heritage sites",
+        "archaeological areas",
+        "cultural assets"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "labels": "Hazard zone; disaster-warning area; conflict or emergency-risk zone",
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 28,
+      "review_share_pct": 14.07,
+      "domain_breadth": 6,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 10,
+        "transport_hubs": 2,
+        "disaster_shelters": 12,
+        "ev_charging": 2,
+        "road_network": 1,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Hazard zone",
+        "disaster-warning area",
+        "conflict or emergency-risk zone"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.03",
+      "name": "Environmental regulation",
+      "labels": "Environmental regulation; environmental-protection rule",
+      "boundary": "Regulatory requirement governing environmental protection or permissible development.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 8,
+      "review_share_pct": 4.02,
+      "domain_breadth": 3,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 6,
+        "transport_hubs": 1,
+        "disaster_shelters": 1,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Environmental regulation",
+        "environmental-protection rule"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.04",
+      "name": "Exclusion / buffer zones",
+      "labels": "Exclusion zone; setback; safety buffer; restricted area",
+      "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 52,
+      "review_share_pct": 26.13,
+      "domain_breadth": 5,
+      "first_year": 2011,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 32,
+        "transport_hubs": 6,
+        "disaster_shelters": 9,
+        "ev_charging": 3,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Exclusion zone",
+        "setback",
+        "safety buffer",
+        "restricted area"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.05",
+      "name": "Governance quality",
+      "labels": "Governance; institutional capacity; administrative quality",
+      "boundary": "Institutional or governance condition affecting implementation or service delivery.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 3,
+      "review_share_pct": 1.51,
+      "domain_breadth": 1,
+      "first_year": 2022,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 3,
+        "transport_hubs": 0,
+        "disaster_shelters": 0,
+        "ev_charging": 0,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Governance",
+        "institutional capacity",
+        "administrative quality"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.06",
+      "name": "Land ownership",
+      "labels": "Ownership; public or private land; tenure",
+      "boundary": "Ownership or tenure condition affecting availability, acquisition, or implementation.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 9,
+      "review_share_pct": 4.52,
+      "domain_breadth": 2,
+      "first_year": 2010,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 7,
+        "transport_hubs": 0,
+        "disaster_shelters": 0,
+        "ev_charging": 0,
+        "road_network": 2,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Ownership",
+        "public or private land",
+        "tenure"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.07",
+      "name": "Planning policy",
+      "labels": "Planning policy; development plan; strategic planning designation",
+      "boundary": "Policy direction or planning designation guiding preferred development.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 32,
+      "review_share_pct": 16.08,
+      "domain_breadth": 5,
+      "first_year": 2001,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 25,
+        "transport_hubs": 1,
+        "disaster_shelters": 2,
+        "ev_charging": 3,
+        "road_network": 0,
+        "multi_urban": 1
+      },
+      "synonyms": [
+        "Planning policy",
+        "development plan",
+        "strategic planning designation"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.08",
+      "name": "Protected areas",
+      "labels": "Protected area; conservation area; nature reserve",
+      "boundary": "Legally or administratively protected environmental area.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 56,
+      "review_share_pct": 28.14,
+      "domain_breadth": 5,
+      "first_year": 2009,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 38,
+        "transport_hubs": 8,
+        "disaster_shelters": 4,
+        "ev_charging": 2,
+        "road_network": 4,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Protected area",
+        "conservation area",
+        "nature reserve"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    },
+    {
+      "code": "T5.09",
+      "name": "Zoning regulations",
+      "labels": "Zoning; land-use regulation; permitted-use zone",
+      "boundary": "Statutory zoning or land-use regulation defining permitted or prohibited uses.",
+      "domain_code": "T5",
+      "domain": "Policy, risk, and regulatory",
+      "review_frequency": 15,
+      "review_share_pct": 7.54,
+      "domain_breadth": 3,
+      "first_year": 2014,
+      "last_year": 2025,
+      "sector_counts": {
+        "urban_expansion": 12,
+        "transport_hubs": 0,
+        "disaster_shelters": 1,
+        "ev_charging": 2,
+        "road_network": 0,
+        "multi_urban": 0
+      },
+      "synonyms": [
+        "Zoning",
+        "land-use regulation",
+        "permitted-use zone"
+      ],
+      "recommendation_rule": "Use as a context-sensitive candidate or completeness prompt only. Review prevalence is not importance, necessity, superiority, or a numerical weight."
+    }
+  ],
+  "legacy_analysis_names_not_in_glossary": [],
+  "glossary_names_not_in_legacy_analysis": []
+}

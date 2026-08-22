@@ -1,0 +1,163 @@
+{
+  "slug": "multi_urban",
+  "name": "Multi urban",
+  "study_count": 1,
+  "review_studies": [
+    {
+      "key": "dai2023comparativ",
+      "sector": "Multi_urban",
+      "sector_short": "MU",
+      "year": 2023,
+      "first_author": "Dai",
+      "title": "Comparative Hotspot Analysis of Urban Living Environments and Transit-Oriented Development (TOD) Strategies: A Case Study of Beijing and Xi’an",
+      "n_factors": 16
+    }
+  ],
+  "top_harmonized_factors": [
+    {
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
+    },
+    {
+      "code": "T4.01",
+      "name": "Air quality / pollution",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Ambient air quality or pollution burden."
+    },
+    {
+      "code": "T1.01",
+      "name": "Aspect",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+    },
+    {
+      "code": "T4.02",
+      "name": "Biodiversity / Habitat",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
+    },
+    {
+      "code": "T4.03",
+      "name": "Carbon emissions",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Existing or anticipated greenhouse-gas emissions associated with locations or activities."
+    },
+    {
+      "code": "T3.01",
+      "name": "Commercial density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+    },
+    {
+      "code": "T3.03",
+      "name": "Employment / jobs",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Distribution or concentration of employment opportunities and workplaces."
+    },
+    {
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "boundary": "Proximity to parks, green areas, or open spaces."
+    },
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Monetary value or acquisition cost of land or property."
+    },
+    {
+      "code": "T5.07",
+      "name": "Planning policy",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "boundary": "Policy direction or planning designation guiding preferred development."
+    },
+    {
+      "code": "T3.08",
+      "name": "Population count",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Absolute count of residents or people within the spatial unit."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Population concentration per unit area."
+    },
+    {
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "boundary": "Geometric proximity to inland surface-water features."
+    }
+  ],
+  "method_signals": [
+    {
+      "signal": "AHP",
+      "workflow_function": "Structured weight derivation",
+      "n": 1,
+      "rule": "Pairwise judgments were used to derive criterion weights."
+    },
+    {
+      "signal": "Entropy/MIF",
+      "workflow_function": "Data-derived or hybrid weight derivation",
+      "n": 1,
+      "rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights."
+    }
+  ],
+  "observed_original_factor_labels": [],
+  "observed_method_labels": [
+    {
+      "label": "AHP",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Entropy",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "GIS",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "study_locations": [
+    "Beijing and Xi’an, China"
+  ],
+  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+}

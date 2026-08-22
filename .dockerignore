@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+.env
+runtime
+project_exports
+private_evidence
+*.zip

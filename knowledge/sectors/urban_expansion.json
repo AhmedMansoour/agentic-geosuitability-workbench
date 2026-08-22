@@ -1,0 +1,3184 @@
+{
+  "slug": "urban_expansion",
+  "name": "Urban expansion and zoning",
+  "study_count": 130,
+  "review_studies": [
+    {
+      "key": "abdelkarim2020mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Abd El Karim",
+      "title": "Mapping of GIS-Land Use Suitability in the Rural–Urban Continuum between Ar Riyadh and Al Kharj Cities, KSA Based on the Integrating GIS Multi Criteria Decision Analysis and Analytic Hierarchy Process",
+      "n_factors": 13
+    },
+    {
+      "key": "abdelkarim2022temporal",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Abdelkarim",
+      "title": "Spatial–temporal prediction model for land cover of the rural–urban continuum axis between Ar-Riyadh and Al-Kharj cities in KSA in the year of 2030 using the integration of CA–Markov model, GIS-MCA, and AHP",
+      "n_factors": 14
+    },
+    {
+      "key": "abdelkarim2024index",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Abdelkarim",
+      "title": "Spatial Suitability Index for Sustainable Urban Development in Desert Hinterland Using a Geographical-Information-System-Based Multicriteria Decision-Making Approach",
+      "n_factors": 17
+    },
+    {
+      "key": "abdullahi2013modelling",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Abdullahi",
+      "title": "Spatial modelling of site suitability assessment for hospitals using geographical information system-based multicriteria approach at Qazvin city, Iran",
+      "n_factors": 16
+    },
+    {
+      "key": "ahmed2024hybrid",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Ahmed",
+      "title": "Hybrid GIS-MCDM approach for Hospital site selection suitability analysis in Poonch District, Jammu and Kashmir, India",
+      "n_factors": 16
+    },
+    {
+      "key": "ahmed2025adaptive",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Ahmed",
+      "title": "Adaptive Reuse of ministerial buildings in Egypt to achieve sustainable urban development",
+      "n_factors": 12
+    },
+    {
+      "key": "akbari2019evaluating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Akbari",
+      "title": "Evaluating land suitability for spatial planning in arid regions of eastern Iran using fuzzy logic and multi-criteria analysis",
+      "n_factors": 15
+    },
+    {
+      "key": "akbulut2018evaluating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Akbulut",
+      "title": "Evaluating suitability of a GIS–AHP combined method for sustainable urban and environmental planning in Beykoz District, Istanbul",
+      "n_factors": 10
+    },
+    {
+      "key": "alam2023settlement",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Alam",
+      "title": "Settlement suitability analysis of a riverine floodplain in the perspective of GIS-based multicriteria decision analysis",
+      "n_factors": 23
+    },
+    {
+      "key": "aliani2021developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Aliani",
+      "title": "Land suitability analysis for urban development using TOPSIS, WLC and ANP techniques (Eastern cities of Gilan-Iran)",
+      "n_factors": 16
+    },
+    {
+      "key": "almamany2022growth",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Al-Mamany",
+      "title": "Urban Growth Prediction by Land Suitability Index for Erbil City using Remote Sensing data, road networks and GIS Techniques",
+      "n_factors": 13
+    },
+    {
+      "key": "almasi2022investigat",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Almasi",
+      "title": "Investigating geographical accessibility and site suitability of medical laboratories in Kermanshah-Iran",
+      "n_factors": 9
+    },
+    {
+      "key": "alogayell2024geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Alogayell",
+      "title": "Geospatial modeling of optimal zones for sustainable urbanization in southwestern NEOM, Saudi Arabia using geomatics techniques",
+      "n_factors": 18
+    },
+    {
+      "key": "alqahtani2024residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Alqahtani",
+      "title": "Optimizing Residential Construction Site Selection in Mountainous Regions Using Geospatial Data and eXplainable AI",
+      "n_factors": 27
+    },
+    {
+      "key": "aly2005minia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2005,
+      "first_author": "Aly",
+      "title": "Suitability Assessment for New Minia City, Egypt: A GIS Approach to Engineering Geology",
+      "n_factors": 7
+    },
+    {
+      "key": "anikvegaviti2024mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Anik Vega Vitianingsih",
+      "title": "Mapping Residential Land Suitability Using a WEB-GIS-Based Multi-Criteria Spatial Analysis Approach: Integration of AHP and WPM Methods",
+      "n_factors": 10
+    },
+    {
+      "key": "anugya2016developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Anugya",
+      "title": "Site Suitability Evaluation for Urban Development Using Remote Sensing, GIS and Analytic Hierarchy Process (AHP)",
+      "n_factors": 9
+    },
+    {
+      "key": "arabsheibani2016locating",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Arabsheibani",
+      "title": "Land suitability assessment for locating industrial parks: a hybrid multi criteria decision‐making approach using Geographical Information System",
+      "n_factors": 11
+    },
+    {
+      "key": "arfiansyah2024residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Arfiansyah",
+      "title": "Land Suitability Analysis for Residential Development in an Ecologically Sensitive Area: A Case Study of Nusantara, the New Indonesian Capital",
+      "n_factors": 21
+    },
+    {
+      "key": "badwi2024multicrite",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Badwi",
+      "title": "Integrated Multicriteria Approach for Assessing Land Suitability and Predicting Informal Growth: The Case of the Greater Cairo Region, Egypt",
+      "n_factors": 11
+    },
+    {
+      "key": "bagheri2012geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Bagheri",
+      "title": "Application of geographic information system technique and analytical hierarchy process model for land-use suitability analysis on coastal area",
+      "n_factors": 6
+    },
+    {
+      "key": "bagheri2021use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Bagheri",
+      "title": "Land-Use Suitability Assessment Using Delphi and Analytical Hierarchy Process (D-AHP) Hybrid Model for Coastal City Management: Kuala Terengganu, Peninsular Malaysia",
+      "n_factors": 18
+    },
+    {
+      "key": "basegmez2025management",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Başeğmez",
+      "title": "Management of sustainable urban green spaces through machine learning–supported MCDM and GIS integration",
+      "n_factors": 18
+    },
+    {
+      "key": "bathrellos2011potential",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Bathrellos",
+      "title": "Potential suitability for urban planning and industry development using natural hazard maps and geological–geomorphological parameters",
+      "n_factors": 15
+    },
+    {
+      "key": "berry2015integratin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Berry",
+      "title": "Integrating sea level rise into development suitability analysis",
+      "n_factors": 12
+    },
+    {
+      "key": "boutaghane2022geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Boutaghane",
+      "title": "Geospatial modelling of the future urban expansion map using AHP and GIS in Bordj Bou Arreridj, Algeria",
+      "n_factors": 7
+    },
+    {
+      "key": "burayu2022surface",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Burayu",
+      "title": "Site Suitability Analysis for Surface Irrigation using GIS, Remote Sensing, and Analytical Hierarchy Process (AHP) Integration in Wama Watershed, Western Ethiopia",
+      "n_factors": 0
+    },
+    {
+      "key": "bwadi2018water",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Bwadi",
+      "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
+      "n_factors": 8
+    },
+    {
+      "key": "caprioli2021addressing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Caprioli",
+      "title": "Addressing complex challenges in transformations and planning: A fuzzy spatial multicriteria analysis for identifying suitable locations for urban infrastructures",
+      "n_factors": 10
+    },
+    {
+      "key": "centralunive2024unravellin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Central University of Haryana, School of Basic Sciences, Department of Geography, Jant-Pali, Mahendragarh, Haryana, INDIA",
+      "title": "Unravelling the Role of Socio-Physical Drivers for Potential Built-up Site Selection in the Kumaun Himalayas Using GIS-Based Fuzzy-AHP and Machine Learning",
+      "n_factors": 16
+    },
+    {
+      "key": "cerreta2012urbanizati",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Cerreta",
+      "title": "Urbanization suitability maps: a dynamic spatial decision support system for sustainable land use",
+      "n_factors": 12
+    },
+    {
+      "key": "chandio2011ahp_a",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Chandio",
+      "title": "GIS- based Land Suitability Analysis Using AHP for Public Parks Planning in Larkana City",
+      "n_factors": 9
+    },
+    {
+      "key": "chandio2011ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Chandio",
+      "title": "GIS- based Land Suitability Analysis Using AHP for Public Parks Planning in Larkana City",
+      "n_factors": 7
+    },
+    {
+      "key": "chow2010consensus",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2010,
+      "first_author": "Chow",
+      "title": "The consensus of local stakeholders and outside experts in suitability modeling for future camp development",
+      "n_factors": 9
+    },
+    {
+      "key": "dai2001geo",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2001,
+      "first_author": "Dai",
+      "title": "GIS-based geo-environmental evaluation for urban land-use planning: a case study",
+      "n_factors": 2
+    },
+    {
+      "key": "dong2008developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2008,
+      "first_author": "Dong",
+      "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
+      "n_factors": 9
+    },
+    {
+      "key": "du2019ecological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Du",
+      "title": "Optimisation of Ecological Leisure Industrial Planning Based on Improved GIS-AHP: A Case Study in Shapingba District, Chongqing, China",
+      "n_factors": 8
+    },
+    {
+      "key": "duan2021undergroun",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Duan",
+      "title": "Suitability of Underground Space Development in Plateau Cities Based on Geological Environment Analysis: Case Study in Kunming, China",
+      "n_factors": 14
+    },
+    {
+      "key": "dutta2015environmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Dutta",
+      "title": "Environmental Impact Assessment of Housing Colonies in Lucknow City, India with Special Reference to Land Capability and Spatial Development Using AHP and GIS",
+      "n_factors": 17
+    },
+    {
+      "key": "dutta2021modelling",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Dutta",
+      "title": "Spatial analysis and modelling for primary healthcare site selection in Midnapore town, West Bengal",
+      "n_factors": 14
+    },
+    {
+      "key": "eldemir2016geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Eldemir",
+      "title": "Geographical Information Systems and Multicriteria Decisions Integration Approach for Hospital Location Selection",
+      "n_factors": 10
+    },
+    {
+      "key": "eldrandaly2013exploring",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Eldrandaly",
+      "title": "Exploring multi-criteria decision strategies in GIS with linguistic quantifiers: an extension of the analytical network process using ordered weighted averaging operators",
+      "n_factors": 7
+    },
+    {
+      "key": "elghazouly2024framework",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Elghazouly",
+      "title": "Framework for integrating multi-criteria decision analysis and geographic information system (MCDA-GIS) for improving slums interventions policies in Cairo, Egypt",
+      "n_factors": 15
+    },
+    {
+      "key": "erkan2020combining_a",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Erkan",
+      "title": "Combining AHP and ROC with GIS for Airport Site Selection: A Case Study in Libya",
+      "n_factors": 0
+    },
+    {
+      "key": "fratuniversi2019geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Fırat University, Faculty of Humanities and Social Sciences, Department of Geography, University Mah, 23200, Elazig, Turkey",
+      "title": "GEOGRAPHICAL ANALYSIS OF SUMMER HOUSES BY THE LAKE HAZAR IN TERMS OF THEIR LOCATION OF CONSTRUCTION (PROVINCE OF ELAZIĞ-TURKEY)",
+      "n_factors": 10
+    },
+    {
+      "key": "guechi2024sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Guechi",
+      "title": "Spatial Suitability Analysis for Sustainable Urban Growth Using the AHPGeoTOPSIS Model. A Case Study in Guelma, Algeria",
+      "n_factors": 17
+    },
+    {
+      "key": "gupta2022developing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Gupta",
+      "title": "Developing sustainable development Index as a tool for appropriate urban land take",
+      "n_factors": 11
+    },
+    {
+      "key": "halder2020hospital",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Halder",
+      "title": "Assessment of hospital sites’ suitability by spatial information technologies using AHP and GIS-based multi-criteria approach of Rajpur–Sonarpur Municipality",
+      "n_factors": 9
+    },
+    {
+      "key": "he2014empirical",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "He",
+      "title": "Suitability Evaluation and Empirical Study of Green-way Network Selection Based on GIS",
+      "n_factors": 9
+    },
+    {
+      "key": "hoque2022identifica",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Hoque",
+      "title": "Identification of Potential Urban Residential Area by Integrating AHP and WCL in RS and GIS Environment: A Case Study of Siliguri Municipal Corporation and Its Buffer of 7 km, West Bengal",
+      "n_factors": 20
+    },
+    {
+      "key": "ismaeel2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Ismaeel",
+      "title": "Sustainable sites in two generations of city development using GIS-MCDM and LEED LT and SS categories",
+      "n_factors": 13
+    },
+    {
+      "key": "ismaeel2023areas",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Ismaeel",
+      "title": "Land suitability analysis of new urban areas using MIF-AHP and bivariate analysis methods in Latakia, Syria",
+      "n_factors": 14
+    },
+    {
+      "key": "jeong2013planning",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Jeong",
+      "title": "A site planning approach for rural buildings into a landscape using a spatial multi-criteria decision analysis methodology",
+      "n_factors": 9
+    },
+    {
+      "key": "jia2021ecological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Jia",
+      "title": "Study on ecological evaluation of urban land based on GIS and RS technology",
+      "n_factors": 15
+    },
+    {
+      "key": "kara2021predict",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Kara",
+      "title": "Predict and Simulate Sustainable Urban Growth by Using GIS and MCE Based CA. Case of Famagusta in Northern Cyprus",
+      "n_factors": 14
+    },
+    {
+      "key": "karalidis2024post",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Karalidis",
+      "title": "Post-mining planning under the prism of land use alternatives: a cellular automata model",
+      "n_factors": 12
+    },
+    {
+      "key": "karna2023residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Karna",
+      "title": "GIS based Approach for Suitability Analysis of Residential Land Use",
+      "n_factors": 15
+    },
+    {
+      "key": "kaur2023sustainabi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Kaur",
+      "title": "Urban Sustainability Assessment Tool for Hillside Planning, Design, and Development",
+      "n_factors": 15
+    },
+    {
+      "key": "kayitete2025applying",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Kayitete",
+      "title": "Applying Multi-Criteria Analysis in GIS to predict suitability for recreational green space interventions in Kigali City, Rwanda",
+      "n_factors": 20
+    },
+    {
+      "key": "kiberet2025integratin",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Kiberet",
+      "title": "Integrating geospatial technologies and AHP for optimal urban green space development: a case study of Gondar, Ethiopia",
+      "n_factors": 20
+    },
+    {
+      "key": "klc2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Kılıc",
+      "title": "A GIS-based multi-criteria decision analysis approach using AHP for rural settlement site selection and eco-village design in Erzincan, Turkey",
+      "n_factors": 17
+    },
+    {
+      "key": "krishnaveni2020managing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Krishnaveni",
+      "title": "MANAGING URBAN SPRAWL USING REMOTE SENSING AND GIS",
+      "n_factors": 13
+    },
+    {
+      "key": "kumar2014comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Kumar",
+      "title": "Comparison of Weighting Assessment Techniques and its Integration with GIS-Based Multicriteria Decision Making",
+      "n_factors": 8
+    },
+    {
+      "key": "kuznichenko2019suitable",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Kuznichenko",
+      "title": "Suitable Site Selection Using Two-Stage GIS-Based Fuzzy Multi-criteria Decision Analysis",
+      "n_factors": 15
+    },
+    {
+      "key": "levend2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "LEVEND",
+      "title": "Suitability Analysis based on GIS and AHP for Urban Development Projects",
+      "n_factors": 14
+    },
+    {
+      "key": "li2018green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Li",
+      "title": "Urban Green Space Suitability Evaluation Based on the AHP-CV Combined Weight Method: A Case Study of Fuping County, China",
+      "n_factors": 13
+    },
+    {
+      "key": "li2022parks",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Li",
+      "title": "Site Selection of Urban Parks Based on Fuzzy-Analytic Hierarchy Process (F-AHP): A Case Study of Nanjing, China",
+      "n_factors": 20
+    },
+    {
+      "key": "liladharrane2023identifica",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Liladhar Rane",
+      "title": "Identification of sustainable urban settlement sites using interrelationship based multi-influencing factor technique and GIS",
+      "n_factors": 27
+    },
+    {
+      "key": "liladharrane2024delineatio",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Liladhar Rane",
+      "title": "Delineation of environmentally sustainable urban settlement using GIS-based MIF and AHP techniques",
+      "n_factors": 18
+    },
+    {
+      "key": "mahmood2023ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mahmood",
+      "title": "GIS-AHP for selecting the best locations for residential lands—case study: Erbil City, Iraq",
+      "n_factors": 15
+    },
+    {
+      "key": "mallick2022support",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Mallick",
+      "title": "GIS-Based Decision Support System for Safe and Sustainable Building Construction Site in a Mountainous Region",
+      "n_factors": 24
+    },
+    {
+      "key": "mishra2019geo",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Mishra",
+      "title": "Geo-spatial site suitability analysis for development of health care units in rural India: Effects on habitation accessibility, facility utilization and zonal equity in facility distribution",
+      "n_factors": 11
+    },
+    {
+      "key": "mobarak2022assessing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Mobarak",
+      "title": "Assessing Green Infrastructures Using GIS and the Multi-Criteria Decision-Making Method: The Case of the Al Baha Region (Saudi Arabia)",
+      "n_factors": 23
+    },
+    {
+      "key": "mokhtar2023geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mokhtar",
+      "title": "GEOSPATIAL ANALYSIS OF SUSTAINABLE LIVING RESIDENTIAL SITE SUITABILITY USING ANALYTICAL HIERARCHY PROCESS",
+      "n_factors": 11
+    },
+    {
+      "key": "montgomery2016comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2016,
+      "first_author": "Montgomery",
+      "title": "Comparison of GIS‐Based Logic Scoring of Preference and Multicriteria Evaluation Methods: Urban Land Use Suitability",
+      "n_factors": 12
+    },
+    {
+      "key": "morales2021establishm",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Morales",
+      "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
+      "n_factors": 17
+    },
+    {
+      "key": "mosadeghi2015comparison",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Mosadeghi",
+      "title": "Comparison of Fuzzy-AHP and AHP in a spatial multi-criteria decision making model for urban land-use planning",
+      "n_factors": 13
+    },
+    {
+      "key": "mundhe2023situ",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Mundhe",
+      "title": "Land Suitability Analysis for In Situ Slum Redevelopment of Pune City Using AHP, Remote Sensing and GIS Techniques",
+      "n_factors": 15
+    },
+    {
+      "key": "okten2021residentia",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Okten",
+      "title": "RESIDENTIAL LAND USE CHANGE AND URBAN SPRAWL THROUGH ANALYTIC HIERARCHY PROCESS (AHP) IN MERSIN, TURKEY",
+      "n_factors": 10
+    },
+    {
+      "key": "othman2021geographic",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Othman",
+      "title": "APPLICATION OF GEOGRAPHIC INFORMATION SYSTEM (GIS) AND ANALYTIC HIERARCHY PROCESS (AHP) TECHNIQUE TO STUDY LAND USE CHANGES IN PENDANG, KEDAH",
+      "n_factors": 10
+    },
+    {
+      "key": "park2011prediction",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Park",
+      "title": "Prediction and comparison of urban growth by land suitability index mapping using GIS and RS in South Korea",
+      "n_factors": 11
+    },
+    {
+      "key": "parry2018ahp",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Parry",
+      "title": "GIS based land suitability analysis using AHP model for urban services planning in Srinagar and Jammu urban centers of J&amp;K, India",
+      "n_factors": 11
+    },
+    {
+      "key": "peng2018undergroun",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Peng",
+      "title": "A GIS-based evaluation method of underground space resources for urban spatial planning: Part 1 methodology",
+      "n_factors": 13
+    },
+    {
+      "key": "pokhrel2019green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Pokhrel",
+      "title": "Green space suitability evaluation for urban resilience: an analysis of Kathmandu Metropolitan city, Nepal",
+      "n_factors": 18
+    },
+    {
+      "key": "prasetyo2018public",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Prasetyo",
+      "title": "A GIS-based Multi-Criteria Decision Analysis Approach for Public School Site Selection in Surabaya Indonesia",
+      "n_factors": 12
+    },
+    {
+      "key": "rahman2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Rahman",
+      "title": "Sustainable Urban Land-Use Optimization Using GIS-Based Multicriteria Decision-Making (GIS-MCDM) Approach",
+      "n_factors": 14
+    },
+    {
+      "key": "ramadan2021geospatial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Ramadan",
+      "title": "Geospatial modeling for a sustainable urban development zoning map using AHP in Ismailia Governorate, Egypt",
+      "n_factors": 16
+    },
+    {
+      "key": "rashid2018capabiliti",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Rashid",
+      "title": "Capabilities of a GIS-based multi-criteria decision analysis approach in modelling migration",
+      "n_factors": 7
+    },
+    {
+      "key": "romano2015mapping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Romano",
+      "title": "Multi-criteria decision analysis for land suitability mapping in a rural area of Southern Italy",
+      "n_factors": 12
+    },
+    {
+      "key": "rovelli2020railways",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Rovelli",
+      "title": "From railways to greenways: a complex index for supporting policymaking and planning. A case study in Piedmont (Italy)",
+      "n_factors": 13
+    },
+    {
+      "key": "saha2021identify",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Saha",
+      "title": "An integrated approach to identify suitable areas for built-up development using GIS-based multi-criteria analysis and AHP in Siliguri planning area, India",
+      "n_factors": 14
+    },
+    {
+      "key": "sahin2024remote",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Sahin",
+      "title": "Remote Sensing-Enabled Urban Growth Simulation Overlaid with AHP-GIS-Based Urban Land Suitability for Potential Development in Mersin Metropolitan Area, Türkiye",
+      "n_factors": 21
+    },
+    {
+      "key": "salamatnia2019temporal",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "Salamatnia",
+      "title": "Assessment of the Temporal and Spatial Variations of Urban Development Using RS and GIS: A Case Study—Yasuj, Iran",
+      "n_factors": 11
+    },
+    {
+      "key": "sangwan2024developmen",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Sangwan",
+      "title": "Development of site suitability framework for urban greenspace: a case study of Sikar city, Rajasthan, India",
+      "n_factors": 18
+    },
+    {
+      "key": "shamai2024use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Shamai",
+      "title": "Land use evaluation and capacity assessment for sustainable urban physical development: case of study Ahvaz city",
+      "n_factors": 16
+    },
+    {
+      "key": "shamshiry2015regional",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Shamshiry",
+      "title": "Regional Landfill Site Selection with GIS and Analytical Hierarchy Process Techniques",
+      "n_factors": 0
+    },
+    {
+      "key": "shen2014framework",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Shen",
+      "title": "A decision-making framework for sustainable land use in Hong Kong's urban renewal projects",
+      "n_factors": 16
+    },
+    {
+      "key": "su2023geological",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Su",
+      "title": "Geological suitability of natural sponge body for the construction of sponge city—a case study of Shuanghe Lake district in Zhengzhou airport zone",
+      "n_factors": 5
+    },
+    {
+      "key": "subedi2025abuse",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2025,
+      "first_author": "Subedi",
+      "title": "Abuse and its associated factors among elderly population of Kamalamai Municipality of Sindhuli District, Nepal",
+      "n_factors": 1
+    },
+    {
+      "key": "suthar2024use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Suthar",
+      "title": "Land-use suitability assessment for urban development using Multi-Criteria Decision-Making Analysis in the Himalayan districts of Shimla, Nainital, and Darjeeling, India",
+      "n_factors": 20
+    },
+    {
+      "key": "taiwo2022mce",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Taiwo",
+      "title": "GIS-MCE based suitability analysis for sustainable estate development in Ede North LGA Osun State, Nigeria",
+      "n_factors": 15
+    },
+    {
+      "key": "tanjung2022suitable",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Tanjung",
+      "title": "Suitable and Available Land for Settlement Development in Cianjur Regency",
+      "n_factors": 14
+    },
+    {
+      "key": "teimouri2018assessing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Teimouri",
+      "title": "Assessing Potential of Physical Development with an Emphasis on Geomorphological Indicators Using AHP-FUZZY (Case Study: Estahban City)",
+      "n_factors": 9
+    },
+    {
+      "key": "thaibaoui2022measuring",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Thaibaoui",
+      "title": "Measuring inter-neighborhood disparities by tribal origin and academic achievement: Case of Bousaâda, Algeria",
+      "n_factors": 3
+    },
+    {
+      "key": "tudes2009preparatio",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2009,
+      "first_author": "Tudes",
+      "title": "Preparation of land use planning model using GIS based on AHP: case study Adana-Turkey",
+      "n_factors": 9
+    },
+    {
+      "key": "ullah2015use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Ullah",
+      "title": "Evaluation of Land Suitability for Urban Land‐Use Planning: Case Study <scp>D</scp>haka City",
+      "n_factors": 15
+    },
+    {
+      "key": "universityof2019use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2019,
+      "first_author": "University of Delhi, Kalindi College, Department of Geography, Delhi, INDIA",
+      "title": "\"Land Use Planning for Hillside Development Using GIS Based Analytic Hierarchy Process \"",
+      "n_factors": 13
+    },
+    {
+      "key": "ustaoglu2020constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Ustaoglu",
+      "title": "Suitability evaluation of urban construction land in Pendik district of Istanbul, Turkey",
+      "n_factors": 20
+    },
+    {
+      "key": "ustaoglu2020green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2020,
+      "first_author": "Ustaoglu",
+      "title": "Site suitability analysis for green space development of Pendik district (Turkey)",
+      "n_factors": 25
+    },
+    {
+      "key": "vadivelu2022sustainabl",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2022,
+      "first_author": "Vadivelu",
+      "title": "ASSESSMENT OF LAND SUITABILITY FOR SUSTAINABLE DEVELOPMENT OF PERI-URBAN AREAS IN COIMBATORE USING GIS, AHP AND MULTI-CRITERIA DECISION MAKING",
+      "n_factors": 18
+    },
+    {
+      "key": "wahba2024constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Wahba",
+      "title": "Optimizing Site Selection for Construction: Integrating GIS Modeling, Geophysical, Geotechnical, and Geomorphological Data Using the Analytic Hierarchy Process",
+      "n_factors": 16
+    },
+    {
+      "key": "waheeb2023enhancing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Waheeb",
+      "title": "Enhancing Sustainable Urban Planning through GIS and Multiple-Criteria Decision Analysis: A Case Study of Green Space Infrastructure in Taif Province, Saudi Arabia",
+      "n_factors": 22
+    },
+    {
+      "key": "wang2013supporting",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Wang",
+      "title": "An integrated approach to supporting land-use decisions in site redevelopment for urban renewal in Hong Kong",
+      "n_factors": 23
+    },
+    {
+      "key": "wang2015eco",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2015,
+      "first_author": "Wang",
+      "title": "An eco-city evaluation method based on spatial analysis technology: A case study of Jiangsu Province, China",
+      "n_factors": 8
+    },
+    {
+      "key": "wu2021green",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Wu",
+      "title": "Urban Green Land Ecological Suitability\nAssessment Based on GIS in Arid Areas: Beitun\nCity, Xinjiang, as an Example",
+      "n_factors": 15
+    },
+    {
+      "key": "xu2011constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2011,
+      "first_author": "Xu",
+      "title": "Suitability evaluation of urban construction land based on geo-environmental factors of Hangzhou, China",
+      "n_factors": 7
+    },
+    {
+      "key": "xu2012combining",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2012,
+      "first_author": "Xu",
+      "title": "Combining AHP with GIS in synthetic evaluation of environmental suitability for living in China's 35 major cities",
+      "n_factors": 9
+    },
+    {
+      "key": "xu2023bayesian",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Xu",
+      "title": "A Bayesian network model for suitability evaluation of underground space development in urban areas: The case of Changsha, China",
+      "n_factors": 12
+    },
+    {
+      "key": "yang2008analyzing",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2008,
+      "first_author": "Yang",
+      "title": "Spatial analyzing system for urban land-use management based on GIS and multi-criteria assessment modeling",
+      "n_factors": 0
+    },
+    {
+      "key": "yang2014multitarge",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Yang",
+      "title": "A Multitarget Land Use Change Simulation Model Based on Cellular Automata and Its Application",
+      "n_factors": 8
+    },
+    {
+      "key": "yang2021use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2021,
+      "first_author": "Yang",
+      "title": "Land use suitability analysis for town development planning in Nanjing hilly areas: A case study of Tangshan new town, China",
+      "n_factors": 15
+    },
+    {
+      "key": "yasin2023abattoir",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Yasin",
+      "title": "Abattoir Site Suitability Modeling Using a Geographic Information System and Multi-Criteria Evaluation–A Case Study of Dire Dawa City, Ethiopia",
+      "n_factors": 22
+    },
+    {
+      "key": "youssef2014use",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2014,
+      "first_author": "Youssef",
+      "title": "Use of geological and geomorphological parameters in potential suitability assessment for urban planning development at Wadi Al-Asla basin, Jeddah, Kingdom of Saudi Arabia",
+      "n_factors": 17
+    },
+    {
+      "key": "yu2023comprehens",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2023,
+      "first_author": "Yu",
+      "title": "A comprehensive evaluation method for the site selection of new healthcare facilities in geological hazard-prone areas",
+      "n_factors": 14
+    },
+    {
+      "key": "yuzer2024industrial",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Yüzer",
+      "title": "Industrial location and urban macroform prediction model based on cellular automata and multi-criteria decision-making methods (ILAUFM)",
+      "n_factors": 19
+    },
+    {
+      "key": "zandi2024enabled",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zandi",
+      "title": "GIS-Enabled Multi-Criteria Assessment for Hospital Site Suitability: A Case Study of Tehran",
+      "n_factors": 10
+    },
+    {
+      "key": "zeydan2018hybrid",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2018,
+      "first_author": "Zeydan",
+      "title": "A New Hybrid Decision Making Approach for Housing Suitability Mapping of an Urban Area",
+      "n_factors": 9
+    },
+    {
+      "key": "zhang2013constructi",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2013,
+      "first_author": "Zhang",
+      "title": "Urban construction land suitability evaluation based on improved multi-criteria evaluation based on GIS (MCE-GIS): Case of New Hefei City, China",
+      "n_factors": 11
+    },
+    {
+      "key": "zhao2024machine",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zhao",
+      "title": "Machine Learning for Criteria Weighting in GIS-Based Multi-Criteria Evaluation: A Case Study of Urban Suitability Analysis",
+      "n_factors": 17
+    },
+    {
+      "key": "zhou2024shopping",
+      "sector": "Urban_expansion",
+      "sector_short": "UE",
+      "year": 2024,
+      "first_author": "Zhou",
+      "title": "Shopping Mall Site Selection Based on Consumer Behavior Changes in the New Retail Era",
+      "n_factors": 12
+    }
+  ],
+  "top_harmonized_factors": [
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 120,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T3.08",
+      "name": "Population count",
+      "domain": "Socioeconomic and demand",
+      "n": 116,
+      "boundary": "Absolute count of residents or people within the spatial unit."
+    },
+    {
+      "code": "T1.10",
+      "name": "Slope",
+      "domain": "Physical and topographic",
+      "n": 100,
+      "boundary": "Terrain steepness represented in degrees, percentage, or classes."
+    },
+    {
+      "code": "T1.05",
+      "name": "Elevation / DEM",
+      "domain": "Physical and topographic",
+      "n": 89,
+      "boundary": "Ground height represented directly or through a digital elevation model."
+    },
+    {
+      "code": "T1.11",
+      "name": "Soil type",
+      "domain": "Physical and topographic",
+      "n": 88,
+      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
+    },
+    {
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "domain": "Infrastructural and accessibility",
+      "n": 83,
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
+    },
+    {
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
+      "domain": "Physical and topographic",
+      "n": 74,
+      "boundary": "Geometric proximity to inland surface-water features."
+    },
+    {
+      "code": "T1.01",
+      "name": "Aspect",
+      "domain": "Physical and topographic",
+      "n": 71,
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+    },
+    {
+      "code": "T3.07",
+      "name": "Migration / growth rate",
+      "domain": "Socioeconomic and demand",
+      "n": 71,
+      "boundary": "Rate of demographic or urban growth used to represent changing demand or development pressure."
+    },
+    {
+      "code": "T4.02",
+      "name": "Biodiversity / Habitat",
+      "domain": "Environmental and ecological",
+      "n": 69,
+      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
+    },
+    {
+      "code": "T1.07",
+      "name": "Geology / Lithology",
+      "domain": "Physical and topographic",
+      "n": 57,
+      "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "domain": "Socioeconomic and demand",
+      "n": 55,
+      "boundary": "Population concentration per unit area."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
+      "domain": "Socioeconomic and demand",
+      "n": 53,
+      "boundary": "Monetary value or acquisition cost of land or property."
+    },
+    {
+      "code": "T2.05",
+      "name": "Distance to roads",
+      "domain": "Infrastructural and accessibility",
+      "n": 46,
+      "boundary": "Geometric proximity to roads, streets, or highways."
+    },
+    {
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "domain": "Environmental and ecological",
+      "n": 43,
+      "boundary": "Proximity to parks, green areas, or open spaces."
+    },
+    {
+      "code": "T4.09",
+      "name": "Landslide risk",
+      "domain": "Environmental and ecological",
+      "n": 42,
+      "boundary": "Potential for slope failure or landslide occurrence."
+    },
+    {
+      "code": "T5.08",
+      "name": "Protected areas",
+      "domain": "Policy, risk, and regulatory",
+      "n": 38,
+      "boundary": "Legally or administratively protected environmental area."
+    },
+    {
+      "code": "T5.04",
+      "name": "Exclusion / buffer zones",
+      "domain": "Policy, risk, and regulatory",
+      "n": 32,
+      "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
+    },
+    {
+      "code": "T4.06",
+      "name": "Erosion risk",
+      "domain": "Environmental and ecological",
+      "n": 31,
+      "boundary": "Potential for soil or coastal erosion."
+    },
+    {
+      "code": "T4.01",
+      "name": "Air quality / pollution",
+      "domain": "Environmental and ecological",
+      "n": 30,
+      "boundary": "Ambient air quality or pollution burden."
+    },
+    {
+      "code": "T3.03",
+      "name": "Employment / jobs",
+      "domain": "Socioeconomic and demand",
+      "n": 27,
+      "boundary": "Distribution or concentration of employment opportunities and workplaces."
+    },
+    {
+      "code": "T4.07",
+      "name": "Flood risk",
+      "domain": "Environmental and ecological",
+      "n": 25,
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
+    },
+    {
+      "code": "T5.07",
+      "name": "Planning policy",
+      "domain": "Policy, risk, and regulatory",
+      "n": 25,
+      "boundary": "Policy direction or planning designation guiding preferred development."
+    },
+    {
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "domain": "Infrastructural and accessibility",
+      "n": 24,
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
+    },
+    {
+      "code": "T4.14",
+      "name": "Temperature / Thermal",
+      "domain": "Environmental and ecological",
+      "n": 21,
+      "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance."
+    },
+    {
+      "code": "T3.10",
+      "name": "Poverty index",
+      "domain": "Socioeconomic and demand",
+      "n": 18,
+      "boundary": "Spatial indicator of poverty or socioeconomic deprivation."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "domain": "Policy, risk, and regulatory",
+      "n": 17,
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
+    },
+    {
+      "code": "T4.10",
+      "name": "NDVI / Vegetation index",
+      "domain": "Environmental and ecological",
+      "n": 17,
+      "boundary": "Remote-sensing or related indicator of vegetation presence or condition."
+    },
+    {
+      "code": "T3.01",
+      "name": "Commercial density",
+      "domain": "Socioeconomic and demand",
+      "n": 16,
+      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
+    },
+    {
+      "code": "T2.11",
+      "name": "Travel time / distance",
+      "domain": "Infrastructural and accessibility",
+      "n": 14,
+      "boundary": "Operational separation measured along a network or through estimated travel time."
+    },
+    {
+      "code": "T2.06",
+      "name": "Distance to transit stops",
+      "domain": "Infrastructural and accessibility",
+      "n": 13,
+      "boundary": "Proximity to public-transport stops, stations, or entrances."
+    },
+    {
+      "code": "T1.06",
+      "name": "Floodplain",
+      "domain": "Physical and topographic",
+      "n": 13,
+      "boundary": "Land identified as part of a riverine or coastal floodplain."
+    },
+    {
+      "code": "T1.04",
+      "name": "Drainage density",
+      "domain": "Physical and topographic",
+      "n": 12,
+      "boundary": "Concentration of mapped drainage channels within a defined area."
+    },
+    {
+      "code": "T4.15",
+      "name": "Wind conditions",
+      "domain": "Environmental and ecological",
+      "n": 12,
+      "boundary": "Wind resource, exposure, or directional condition."
+    },
+    {
+      "code": "T5.09",
+      "name": "Zoning regulations",
+      "domain": "Policy, risk, and regulatory",
+      "n": 12,
+      "boundary": "Statutory zoning or land-use regulation defining permitted or prohibited uses."
+    },
+    {
+      "code": "T4.12",
+      "name": "Seismic hazard",
+      "domain": "Environmental and ecological",
+      "n": 11,
+      "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
+    },
+    {
+      "code": "T4.13",
+      "name": "Solar radiation",
+      "domain": "Environmental and ecological",
+      "n": 11,
+      "boundary": "Availability or intensity of solar energy."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
+      "n": 10,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+    },
+    {
+      "code": "T2.04",
+      "name": "Distance to railways",
+      "domain": "Infrastructural and accessibility",
+      "n": 10,
+      "boundary": "Proximity to railway infrastructure, including conventional rail or metro corridors where used."
+    },
+    {
+      "code": "T4.05",
+      "name": "Drought risk",
+      "domain": "Environmental and ecological",
+      "n": 10,
+      "boundary": "Exposure or susceptibility to drought or prolonged water shortage."
+    },
+    {
+      "code": "T3.05",
+      "name": "Income level",
+      "domain": "Socioeconomic and demand",
+      "n": 10,
+      "boundary": "Income-related measure representing purchasing power or socioeconomic condition."
+    },
+    {
+      "code": "T4.11",
+      "name": "Noise level",
+      "domain": "Environmental and ecological",
+      "n": 10,
+      "boundary": "Existing or anticipated environmental noise."
+    },
+    {
+      "code": "T4.03",
+      "name": "Carbon emissions",
+      "domain": "Environmental and ecological",
+      "n": 9,
+      "boundary": "Existing or anticipated greenhouse-gas emissions associated with locations or activities."
+    },
+    {
+      "code": "T5.06",
+      "name": "Land ownership",
+      "domain": "Policy, risk, and regulatory",
+      "n": 7,
+      "boundary": "Ownership or tenure condition affecting availability, acquisition, or implementation."
+    },
+    {
+      "code": "T1.02",
+      "name": "Coastline proximity",
+      "domain": "Physical and topographic",
+      "n": 6,
+      "boundary": "Geometric proximity to the coastline or marine edge."
+    },
+    {
+      "code": "T5.03",
+      "name": "Environmental regulation",
+      "domain": "Policy, risk, and regulatory",
+      "n": 6,
+      "boundary": "Regulatory requirement governing environmental protection or permissible development."
+    },
+    {
+      "code": "T3.04",
+      "name": "Hospital proximity",
+      "domain": "Socioeconomic and demand",
+      "n": 6,
+      "boundary": "Proximity to hospitals or other health-care facilities."
+    },
+    {
+      "code": "T2.09",
+      "name": "Road network density",
+      "domain": "Infrastructural and accessibility",
+      "n": 6,
+      "boundary": "Density or concentration of road links within a defined area."
+    },
+    {
+      "code": "T3.12",
+      "name": "Social vulnerability",
+      "domain": "Socioeconomic and demand",
+      "n": 6,
+      "boundary": "Population characteristics associated with reduced capacity to access, respond, or adapt."
+    },
+    {
+      "code": "T4.04",
+      "name": "Climate risk",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "boundary": "Composite or explicit risk associated with climate-related conditions."
+    },
+    {
+      "code": "T2.02",
+      "name": "Distance to airports",
+      "domain": "Infrastructural and accessibility",
+      "n": 4,
+      "boundary": "Proximity to airports or aviation facilities."
+    },
+    {
+      "code": "T3.11",
+      "name": "School proximity",
+      "domain": "Socioeconomic and demand",
+      "n": 4,
+      "boundary": "Proximity to schools or educational facilities."
+    },
+    {
+      "code": "T5.05",
+      "name": "Governance quality",
+      "domain": "Policy, risk, and regulatory",
+      "n": 3,
+      "boundary": "Institutional or governance condition affecting implementation or service delivery."
+    },
+    {
+      "code": "T1.12",
+      "name": "Topographic Wetness Index",
+      "domain": "Physical and topographic",
+      "n": 3,
+      "boundary": "Terrain-derived indicator of potential water accumulation."
+    },
+    {
+      "code": "T2.07",
+      "name": "Distance to utilities",
+      "domain": "Infrastructural and accessibility",
+      "n": 2,
+      "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor."
+    },
+    {
+      "code": "T3.02",
+      "name": "Demand density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "boundary": "Spatial concentration of expected users, trips, service needs, or facility demand."
+    },
+    {
+      "code": "T2.03",
+      "name": "Distance to power grid",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
+    },
+    {
+      "code": "T2.08",
+      "name": "Parking availability",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "boundary": "Availability, capacity, or prevalence of parking provision."
+    }
+  ],
+  "method_signals": [
+    {
+      "signal": "AHP",
+      "workflow_function": "Structured weight derivation",
+      "n": 113,
+      "rule": "Pairwise judgments were used to derive criterion weights."
+    },
+    {
+      "signal": "Overlay/WLC",
+      "workflow_function": "Comparative-criterion aggregation",
+      "n": 56,
+      "rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule."
+    },
+    {
+      "signal": "Fuzzy",
+      "workflow_function": "Preference or uncertainty representation",
+      "n": 35,
+      "rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented."
+    },
+    {
+      "signal": "Machine learning",
+      "workflow_function": "Predictive modeling",
+      "n": 10,
+      "rule": "A learned model estimated suitability, class membership, factor influence, or another spatial outcome."
+    },
+    {
+      "signal": "CA/Markov",
+      "workflow_function": "Spatial simulation",
+      "n": 9,
+      "rule": "Cellular automata, Markov transitions, or their combination simulated spatial change."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "n": 7,
+      "rule": "Pairwise weighting explicitly represented dependence or feedback among criteria."
+    },
+    {
+      "signal": "TOPSIS",
+      "workflow_function": "Alternative ranking",
+      "n": 5,
+      "rule": "A finite alternative set was ranked by distance from ideal and undesirable solutions."
+    },
+    {
+      "signal": "Entropy/MIF",
+      "workflow_function": "Data-derived or hybrid weight derivation",
+      "n": 4,
+      "rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights."
+    },
+    {
+      "signal": "VIKOR",
+      "workflow_function": "Compromise ranking",
+      "n": 3,
+      "rule": "Finite alternatives were ordered through a compromise-ranking procedure."
+    },
+    {
+      "signal": "Deep learning",
+      "workflow_function": "Predictive modeling",
+      "n": 3,
+      "rule": "A deep learned model estimated a spatial outcome or suitability relationship."
+    },
+    {
+      "signal": "PROMETHEE",
+      "workflow_function": "Outranking",
+      "n": 2,
+      "rule": "Finite alternatives were compared through preference flows."
+    },
+    {
+      "signal": "BWM",
+      "workflow_function": "Structured weight derivation",
+      "n": 2,
+      "rule": "Weights were derived from comparisons with best and worst criteria."
+    },
+    {
+      "signal": "SWARA",
+      "workflow_function": "Structured weight derivation",
+      "n": 2,
+      "rule": "Weights were derived through stepwise expert comparison."
+    },
+    {
+      "signal": "XAI",
+      "workflow_function": "Model explanation",
+      "n": 2,
+      "rule": "An explicit explainability procedure was used to interpret a learned model."
+    },
+    {
+      "signal": "ELECTRE",
+      "workflow_function": "Outranking",
+      "n": 1,
+      "rule": "Finite alternatives were screened or ordered using concordance and discordance."
+    },
+    {
+      "signal": "FUCOM",
+      "workflow_function": "Consistency-controlled weight derivation",
+      "n": 1,
+      "rule": "Weights were derived while explicitly controlling full consistency among comparisons."
+    }
+  ],
+  "observed_original_factor_labels": [
+    {
+      "label": "Slope",
+      "study_rows_with_signal": 87
+    },
+    {
+      "label": "Land-use type",
+      "study_rows_with_signal": 73
+    },
+    {
+      "label": "Road/Highway",
+      "study_rows_with_signal": 72
+    },
+    {
+      "label": "Elevation",
+      "study_rows_with_signal": 48
+    },
+    {
+      "label": "Residential Area/ built up/ URBAN/ SETTLEMENTS",
+      "study_rows_with_signal": 42
+    },
+    {
+      "label": "green spaces",
+      "study_rows_with_signal": 39
+    },
+    {
+      "label": "Population density",
+      "study_rows_with_signal": 37
+    },
+    {
+      "label": "Distance to river",
+      "study_rows_with_signal": 36
+    },
+    {
+      "label": "✓",
+      "study_rows_with_signal": 31
+    },
+    {
+      "label": "Aspect",
+      "study_rows_with_signal": 29
+    },
+    {
+      "label": "Industrial site",
+      "study_rows_with_signal": 26
+    },
+    {
+      "label": "Geology",
+      "study_rows_with_signal": 25
+    },
+    {
+      "label": "Health institutions",
+      "study_rows_with_signal": 24
+    },
+    {
+      "label": "natural hazard area",
+      "study_rows_with_signal": 22
+    },
+    {
+      "label": "Soil type",
+      "study_rows_with_signal": 21
+    },
+    {
+      "label": "Distance to railway",
+      "study_rows_with_signal": 19
+    },
+    {
+      "label": "Distances to schools/university/shopping centers/research",
+      "study_rows_with_signal": 19
+    },
+    {
+      "label": "Fault",
+      "study_rows_with_signal": 18
+    },
+    {
+      "label": "Agricultural Area",
+      "study_rows_with_signal": 17
+    },
+    {
+      "label": "protected areas",
+      "study_rows_with_signal": 16
+    },
+    {
+      "label": "Transportation",
+      "study_rows_with_signal": 14
+    },
+    {
+      "label": "Distance to bus terminus",
+      "study_rows_with_signal": 13
+    },
+    {
+      "label": "Precipitation/ rainfall",
+      "study_rows_with_signal": 13
+    },
+    {
+      "label": "Infrastructure and utility",
+      "study_rows_with_signal": 12
+    },
+    {
+      "label": "Surface Water",
+      "study_rows_with_signal": 11
+    },
+    {
+      "label": "Temperature",
+      "study_rows_with_signal": 11
+    },
+    {
+      "label": "Underground water corrosivity",
+      "study_rows_with_signal": 11
+    },
+    {
+      "label": "Land unit value",
+      "study_rows_with_signal": 10
+    },
+    {
+      "label": "City center",
+      "study_rows_with_signal": 9
+    },
+    {
+      "label": "Distance from power grid",
+      "study_rows_with_signal": 9
+    },
+    {
+      "label": "Distance to historic sites",
+      "study_rows_with_signal": 9
+    },
+    {
+      "label": "Soil erosion sensitivity index",
+      "study_rows_with_signal": 9
+    },
+    {
+      "label": "Airport",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "Coastline",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "lithology",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "Parking",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "Pollution",
+      "study_rows_with_signal": 8
+    },
+    {
+      "label": "drainage network",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Geomorphology",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Institutional and public facilities",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Landscape",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Open space and recreational",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Topography",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Tourism Area",
+      "study_rows_with_signal": 6
+    },
+    {
+      "label": "Drainage Density",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "NDVI",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Road density",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Soil",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "soil depth",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Train stations/ metro",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "Climate",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Housing",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Hydrogeology",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "SEAPORT",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "soil texture",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "topographic wetness index (TWI),",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Town center",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Urban Area",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "Vacant lands",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "wind speed",
+      "study_rows_with_signal": 4
+    },
+    {
+      "label": "abundance of surrounding businesses",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Accessibility",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Average relative humidity",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Commercial Area",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Cycle paths",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Development status",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Diverse commercial activities",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Domestic waste water treatment rate",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Economy",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "housing income group",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Lakes/dams",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Municipal Solid",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Noise level",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Sewerage systems",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Site Access",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Size",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Social services",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Soil fertility",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "SUBWAY STATION",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Water lines",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "Agriculture efficiency",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Air quality",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "City development boundary",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Commercial services",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Community participation",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Cost-effectiveness",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Distribution of competitors",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "earthquake",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Ecological construction indicators",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Employment density",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "employment in the agriculture sector",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Environmental features",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Existing Park",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Fuel stations",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Gas coverage rate",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Geological formation",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Government Buildings",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Green Vehicles",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Heat island",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Heating and fuel type",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Historical and cultural value",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Income level",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Land ownership",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "LAND VIEW",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Landform",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Material index",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Mosques/ Religious area",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Natural conservation",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "network reachability",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Organic carbon",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Per capita area of paved roads",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "poverty affected area",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Property average price/rent",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Public preference",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Quarries",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "shoreline",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "slum dwelling unit density",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Soil thickness",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "source of factory pollution",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Stress ratio",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Topographic position index (TPI),",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Tourist Sites",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Travel time",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Visibility",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "water PH",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "Accessibility",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Acid Sulfate soils",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Administration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Affordable housing areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Altimetry",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "ancient building",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Areas near places of work",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Areas with a suitable or acceptable cost of living",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Areas with appropriate or adequate planning",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Areas with good physical and environmental features",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Areas with good social and community living",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Aridity (SPI)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Availability of technical support information",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Average selling price of commercial houses",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Bearing Capacity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Bedrock depth",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Benchmark land price",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "brickfield",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Building age",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Building front",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Campsites",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Canal",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "catchment area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Cemeteries",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Compliance with regional development policies",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Concentration Index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Concentric development zones",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Conservation area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Construction rate",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Consultation with government and planners",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Consumption",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Convenience of goods delivery",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Danger zones",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "daylight",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Days of air quality equal to or above grade II",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Density gradient",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Development cost",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "development trend",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "DGN",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "disaster management stations (DDMS),",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from contamination sites",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance from landfill sites and incinerators",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance to CBD/BCCs",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance to MTR/freight stations",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Distance to trunk roads",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Domestic garbage harmless treatment rate",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ecological benefits indicators",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ecological construction and protection",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ecological pressure index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Edaphic condition",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Effect on local property",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Energy efficiency",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Environment",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Environmental geology",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Environmental impacts",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "evaporation",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Fees",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "FIRE STATION",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Floor area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Forested areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Fournier",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Fracture density",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Garden",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Geospatial analysis",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Geotechnical properties",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Green coverage rate of developed district",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Green infrastructure",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ground gradient",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ground gradient",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ground level",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "groundwater depth",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "herbal brush",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Homestead",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "hot spring",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Housing-estate status",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "HTL",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Hydro Wells",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Hypsometric",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Incinerators",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Inward system",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Jobs",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Key biodiversity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Key performance indicators",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "laboratories",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land capability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land damage indicators",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land subsidence index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land use zoning",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Land utilization degree composite index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Landscape evenness index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Landscape unit plaques density",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Legal properties",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Lineament",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Local built environment",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Local employment",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Location, accessibility, integration",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Market potential",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Material consumption and recycling",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Military areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Motor vehicles for public traffic per 10,000 persons",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "N-Value",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "National and public land",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Neighborhood/community changes",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Non-motorised transport",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "NO₂ concentrations",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of hospital's beds per 10,000 persons",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of primary schools per 10,000 persons",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Number of secondary schools per 10,000 persons",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Operation cost",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Output potential per land unit",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Outward system",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Pedological",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Per capita general budgetary revenue",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Per capita gross regional product",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Per capita residential area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Per capita surface area of developed district",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Per capita water resources",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Percentage of employed people engaged in tertiary industry",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "permeability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "phytoplankton",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Places of Interest",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Planned commercial",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "POLICE STATION",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Population older than 65 years",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "potential work force",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Presence of different services",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Presence of trees",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Production",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Program areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Property value",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Proximity to assistance centers",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Proximity to pedestrian areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Proximity to places of interest",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Public awareness and sense of place",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Public Defense",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rate of up to standard noise control",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rate of usable area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Ratio of industrial solid wastes treated and utilized",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Reaction Modulus",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Regional policy",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Relief",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rent",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Reuse rate of water for industrial purpose",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Revenue generation",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "river shifting zone",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Rooms/bathrooms",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "safe place",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Safety",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "salinity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Satellite access",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "scenic spots",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "sea level rise",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Security area",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Segregation index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Sensitive Ecosystem",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Sensory satisfaction",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Share of easement",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Site stability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "snowfall",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Society",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Sodicity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Soil desertification sensitivity index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Soil penetrability",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Soil property uniformity",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "solar orientation",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Solar radiation",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Spatial accessibility",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Spatial efficiency",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Stones and Pebbles",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Strategic Map Model (SMM)",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Stratum steadiness",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Stream",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Streambed",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Structural condition",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Structural density",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Student flow",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Subcenter",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "surface lithology",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Taxi areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "topographic roughness index",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Total collection of public libraries per 100 persons",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Traditional Food",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Transformation and expansion areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Tribal distribution",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Vestigial areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Wasteland",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Wastewater plants",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water coverage rate",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water depth",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water head depth",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water head level",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Water supply networks",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Watershed areas",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Wildlife",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Wind direction",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "work places",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Zonal aptitude index",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "observed_method_labels": [
+    {
+      "label": "GIS",
+      "study_rows_with_signal": 128
+    },
+    {
+      "label": "AHP",
+      "study_rows_with_signal": 111
+    },
+    {
+      "label": "WLC/WOA",
+      "study_rows_with_signal": 97
+    },
+    {
+      "label": "FAHP",
+      "study_rows_with_signal": 11
+    },
+    {
+      "label": "OWA",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "WSM",
+      "study_rows_with_signal": 5
+    },
+    {
+      "label": "ANP",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "TOPSIS",
+      "study_rows_with_signal": 3
+    },
+    {
+      "label": "MIF",
+      "study_rows_with_signal": 2
+    },
+    {
+      "label": "BWM",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "CRITIC",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Dematel",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "Entropy",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "fuzzy membership",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "PROMETHEE",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "SAW",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "SDSS",
+      "study_rows_with_signal": 1
+    },
+    {
+      "label": "SWARA",
+      "study_rows_with_signal": 1
+    }
+  ],
+  "study_locations": [
+    "Changsha, China",
+    "Shimian County (Ya’an), China",
+    "Yau Tsim Mong District, Hong Kong",
+    "Tongren / Changzhou / Qingdao (examples), China",
+    "Surabaya, Indonesia",
+    "Erzincan Province, Turkey",
+    "Jinzhou New District (Dalian), China",
+    "Kayseri, Turkey",
+    "Hervás (Extremadura), Spain",
+    "Dire Dawa, Ethiopia",
+    "Downtown Cairo, Egypt",
+    "Turin Metropolitan Area, Italy",
+    "Jiangsu Province (all cities), China",
+    "Iskandar Malaysia (Johor), Malaysia",
+    "Urban Renewal District (Hong Kong)",
+    "Siliguri Region, India",
+    "Chawaka District, Ethiopia",
+    "Pendang, Malaysia",
+    "Kuala Terengganu–Marang Coast, Malaysia",
+    "Kigali, Rwanda",
+    "Al Baha Region, Saudi Arabia",
+    "Estahban, Iran",
+    "Rajpur–Sonarpur, India",
+    "Coimbatore Peri-Urban Area, India",
+    "Yasuj, Iran",
+    "Klang Valley (Kuala Lumpur Metropolitan Region), Malaysia",
+    "35 Major Cities, China",
+    "Cheongju, South Korea",
+    "Northeast Gold Coast, Australia",
+    "City Not Specified, Country Not Specified",
+    "Mussoorie, India",
+    "Ambarnath, India",
+    "Niğde, Turkey",
+    "lucknow , India",
+    "Sikar, India",
+    "Taif, Saudi Arabia",
+    "Lucknow, India",
+    "Philippines (national-scale criteria framework)",
+    "Eastern Iran (regional-scale), Iran",
+    "Beykoz, Turkey",
+    "Dhaka, Bangladesh",
+    "Unspecified demonstration area, Saudi Arabia",
+    "Cairo (Batn Al-Baqara & Al Asmarat), Egypt",
+    "Piedmont Region, Italy",
+    "Lake Hazar, Elazığ, Turkey",
+    "Anatolian Region of Istanbul (Kadıköy, Üsküdar, Maltepe), Turkey",
+    "Shuanghe Lake District, Zhengzhou (Henan), China",
+    "Ipoh, Malaysia",
+    "Ismailia Governorate, Egypt",
+    "Southwestern NEOM Region, Saudi Arabia",
+    "Bordj Bou Arreridj, Algeria",
+    "Jhunjhunu District, Rajasthan, India",
+    "Rajshahi, Bangladesh",
+    "Srinagar & Jammu, India",
+    "Erbil, Iraq",
+    "Larkana, Pakistan",
+    "Abha–Khamis Region, Saudi Arabia",
+    "Lanzhou, China",
+    "Larkana, Pakistan",
+    "Tehran (Districts 21–22), Iran",
+    "Ede North, Nigeria",
+    "Kathmandu, Nepal",
+    "Poonch District, India",
+    "Siliguri Region, India",
+    "Nashik, India",
+    "İnegöl, Turkey",
+    "Beijing–Tianjin–Hebei Region, China",
+    "Northwestern Gulf of Suez, Egypt",
+    "Greater Cairo, Egypt",
+    "Gondar, Ethiopia",
+    "New York City, USA",
+    "Kermanshah, Iran",
+    "Pune, India",
+    "Nusantara, Indonesia",
+    "Eastern Gilan Region, Iran",
+    "Latakia, Syria",
+    "Hamadan Province, Iran",
+    "Ahvaz, Iran",
+    "Bhikiyasen (Almora District), India",
+    "Tangshan (Nanjing), China",
+    "Shimla, Nainital & Darjeeling, India",
+    "Kuala Terengganu, Malaysia",
+    "Kelowna, Canada",
+    "Konak District, İzmir, Türkiye",
+    "Riyadh–Al Kharj Corridor, Saudi Arabia",
+    "Sidoarjo Regency, Indonesia",
+    "Boussaâda, Algeria",
+    "Piana di Macchia (Monte Sant’Angelo), Italy",
+    "Shapingba District, Chongqing, China",
+    "Abha–Khamis Corridor, Saudi Arabia",
+    "Kharga Oasis, Egypt",
+    "Ptolemais Lignite Basin, Greece",
+    "Trikala Prefecture, Greece",
+    "Famagusta, Northern Cyprus",
+    "South Korea (national scale)",
+    "Adana, Türkiye",
+    "Mersin Metropolitan Area, Türkiye",
+    "Mersin, Türkiye",
+    "Lower Gangetic Floodplain, India",
+    "Wuhan (East Lake New Technology Zone), China",
+    "Nanjing, China",
+    "Pendik (Istanbul), Türkiye",
+    "Midnapore, India",
+    "Negeri Sembilan, Malaysia",
+    "Changsha, China",
+    "Qazvin, Iran",
+    "Guelma Province, Algeria",
+    "Aswan Governorate, Egypt",
+    "Riyadh–Al Kharj Corridor, Saudi Arabia",
+    "Unspecified Chinese city (China)",
+    "Konya, Türkiye",
+    "New Minia City, Egypt",
+    "Gutian County, China",
+    "Hangzhou, China",
+    "Pendik (Istanbul), Türkiye",
+    "Kunming, China",
+    "Cianjur, Indonesia",
+    "Kamalamai (Sindhuli), Nepal",
+    "10th of Ramadan City & Badr City, Egypt",
+    "Rajshahi, Bangladesh",
+    "Camp Tapico (Kalkaska County), USA",
+    "Hawalbagh (Almora District), India",
+    "Hefei, China",
+    "Beitun, China",
+    "Fuping County, China",
+    "Erbil, Iraq",
+    "Madurai, India",
+    "Kohima, India",
+    "Empoli (Tuscany), Italy",
+    "Wadi Al-Asla (Jeddah), Saudi Arabia"
+  ],
+  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+}

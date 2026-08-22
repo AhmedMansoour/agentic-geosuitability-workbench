@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "paper_count": 199,
+  "harmonized_factors": 59,
+  "study_factor_incidences": 2653,
+  "domains": [
+    "Physical and topographic",
+    "Infrastructural and accessibility",
+    "Socioeconomic and demand",
+    "Environmental and ecological",
+    "Policy, risk, and regulatory"
+  ],
+  "sectors": [
+    {
+      "slug": "urban_expansion",
+      "name": "Urban expansion and zoning"
+    },
+    {
+      "slug": "transport_hubs",
+      "name": "Transport hubs"
+    },
+    {
+      "slug": "disaster_shelters",
+      "name": "Disaster shelters and evacuations"
+    },
+    {
+      "slug": "ev_charging",
+      "name": "EV charging station placement"
+    },
+    {
+      "slug": "road_network",
+      "name": "Road network optimization"
+    },
+    {
+      "slug": "multi_urban",
+      "name": "Multi urban"
+    }
+  ],
+  "principles": [
+    "Review prevalence is a retrieval and completeness signal, not importance, necessity, superiority, or a decision weight.",
+    "Criterion and mandatory-constraint roles are case-specific decision semantics; contested roles require authorized human determination.",
+    "Study co-selection does not establish spatial correlation, multicollinearity, redundancy, or causal dependence.",
+    "Method selection follows analytical function and assumptions, not method popularity or tool availability.",
+    "Successful computation does not establish substantive reliability; outputs must be checked against the persistent planning specification.",
+    "Detected weaknesses should be traced to plausible earlier decisions; targeted revision should preserve unaffected analytical state.",
+    "Final environmental, regulatory, institutional, and implementation authority remains human."
+  ],
+  "legacy_alignment": {
+    "analysis_only_names_not_in_authoritative_glossary": [],
+    "authoritative_glossary_names_not_in_analysis_stats": []
+  }
+}
