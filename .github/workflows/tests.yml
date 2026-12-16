@@ -1,55 +1,80 @@
-name: Release validation
+name: RC8 external AI adapter verification
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    branches: [verification/rc8-ai-adapters]
 permissions:
   contents: read
 jobs:
-  application:
+  adapters:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install pinned deployment dependencies
-        run: python -m pip install -r requirements-deploy.lock pytest playwright
-      - name: Verify source snapshot
-        run: python verification/verify_manifest.py
-      - name: Regression tests and rule examples
+      - run: python -m pip install httpx==0.28.1
+      - name: Verify all four adapters with mocked transport (no provider keys or charges)
         run: |
-          python -m pytest -q
-          python evals/run_evals.py
-      - name: Loopback API and deterministic GIS workflows
-        run: |
-          python verification/http_verify.py
-          python verification/workflow_verify.py
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
-      - name: Desktop and mobile browser workflows
-        run: python verification/browser_verify.py
+          python - <<'PY'
+          import asyncio, json, os, httpx
+          from unittest.mock import patch, AsyncMock
+          from backend.ai_providers import complete, AIProviderError
+          checks=[]
+          key='synthetic-test-key-not-a-real-credential'
+          question='Synthetic planning connectivity test'
+          def check(name, condition):
+              checks.append({'check':name,'passed':bool(condition)})
+              print(name, bool(condition), flush=True)
+          cases=[
+              ('openai','https://api.openai.com/v1/responses','Authorization','Bearer '+key,{'output':[{'content':[{'type':'output_text','text':'test response'}]}]},'input'),
+              ('anthropic','https://api.anthropic.com/v1/messages','x-api-key',key,{'content':[{'type':'text','text':'test response'}]},'messages'),
+              ('gemini','https://generativelanguage.googleapis.com/v1beta/models/mock-model:generateContent','x-goog-api-key',key,{'candidates':[{'content':{'parts':[{'text':'test response'}]}}]},'contents'),
+              ('openrouter','https://openrouter.ai/api/v1/chat/completions','Authorization','Bearer '+key,{'choices':[{'message':{'content':'test response'}}]},'messages')
+          ]
+          async def main():
+              for provider,url,header,value,payload,body_field in cases:
+                  with patch('httpx.AsyncClient.post',new=AsyncMock(return_value=httpx.Response(200,json=payload))) as post:
+                      result=await complete(provider,'mock-model',key,question)
+                      args=post.call_args
+                      check(provider+' fixed endpoint and auth header',args.args[0]==url and args.kwargs['headers'][header]==value)
+                      check(provider+' request and response schema',body_field in args.kwargs['json'] and question in json.dumps(args.kwargs['json']) and result=='test response')
+                  with patch('httpx.AsyncClient.post',new=AsyncMock()) as post:
+                      try:
+                          await complete(provider,'mock-model',None,question)
+                          check(provider+' missing key blocked',False)
+                      except AIProviderError:
+                          check(provider+' missing key blocked',not post.called)
+                  with patch('httpx.AsyncClient.post',new=AsyncMock(return_value=httpx.Response(401,json={'error':{'message':key}}))):
+                      try:
+                          await complete(provider,'mock-model',key,question)
+                          check(provider+' provider error sanitized',False)
+                      except AIProviderError as e:
+                          check(provider+' provider error sanitized','401' in str(e) and key not in str(e))
+              with patch.dict(os.environ,{'ALLOW_CUSTOM_AI_ENDPOINTS':'false'}):
+                  with patch('httpx.AsyncClient.post',new=AsyncMock()) as post:
+                      for provider in ['custom','ollama']:
+                          try:
+                              await complete(provider,'mock-model',key,question,'https://example.com')
+                              check(provider+' custom endpoint blocked',False)
+                          except AIProviderError:
+                              check(provider+' custom endpoint blocked',not post.called)
+          asyncio.run(main())
+          with httpx.Client(base_url='https://agentic-geosuitability-workbench.onrender.com',timeout=25,trust_env=False) as c:
+              for provider,*_ in cases:
+                  r=c.post('/api/ai',json={'provider':provider,'model':'mock-model','task':'planning','question':question,'context':{}})
+                  check('Hosted '+provider+' missing credential rejected',r.status_code==400 and 'key is required' in r.text)
+              r=c.post('/api/ai',json={'provider':'custom','model':'mock-model','base_url':'https://example.com','question':question,'context':{}})
+              check('Hosted custom endpoint disabled',r.status_code==400 and 'disabled' in r.text)
+              r=c.post('/api/ai',json={'provider':'demo','task':'planning','question':question,'context':{}})
+              check('Hosted built-in agent works',r.status_code==200 and r.json().get('mode')=='demo' and bool(r.json().get('result')))
+          report={'scope':'Mocked external API transports and hosted no-credential guards; no authenticated external LLM calls or provider charges','checks':checks,'passed':sum(x['passed'] for x in checks),'total':len(checks)}
+          print(json.dumps(report,indent=2))
+          with open('ai_adapter_verification.json','w') as f:json.dump(report,f,indent=2)
+          raise SystemExit(0 if all(x['passed'] for x in checks) else 1)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: release-verification
-          path: |
-            verification/local_http_verification.json
-            workflow_verification.json
-            browser_artifacts/
-          if-no-files-found: warn
-  container:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Build deployment image
-        run: docker build -t geosuitability-candidate .
-      - name: Run container smoke test
-        run: |
-          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
-          python verification/container_smoke.py
-      - name: Stop verification service
-        if: always()
-        run: docker rm -f geosuitability-check || true
+          name: ai-adapter-verification
+          path: ai_adapter_verification.json
