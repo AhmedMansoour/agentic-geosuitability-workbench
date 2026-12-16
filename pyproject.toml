@@ -1,6 +1,6 @@
 [project]
 name = "agentic-geosuitability-workbench"
-version = "1.0.0"
+version = "1.1.0rc8"
 description = "Reliable, traceable, and revisable spatial suitability decision workbench"
 requires-python = ">=3.11"
 dependencies = [

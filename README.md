@@ -1,52 +1,62 @@
-# Agentic GeoSuitability Workbench v1.0.0 — Private Deployment Package
+# Agentic GeoSuitability Workbench
 
-A publicly accessible browser-based research application for **reliable, traceable, and revisable spatial suitability decisions** grounded in the curated synthesis of **199 GIS-based studies, 59 harmonized factors, and 2,653 study–factor incidences**.
+**Version 1.1.0rc8 · public-source release candidate**
 
-> **The agent may recommend; the accepted decision state controls what is executed.**
+A browser-based research environment for reliable, traceable and revisable spatial suitability decisions. The review-derived knowledge base comprises 199 publications, 59 harmonized factors, 1,447 documented study–factor incidences and 458 study–method incidences.
 
-## Public-use modes
+## Start here
 
-- **New Suitability Decision:** planners can formulate their own question, locate a study area, attach or retrieve spatial data, examine review-grounded factor recommendations, bind factors to data, specify criteria, constraints and weights, execute deterministic GIS workflows, check outputs, revise affected decisions, and export the decision record.
-- **Reproduce Merced Case:** opens the locked real-data EV charging demonstration used in the paper and exposes the controlled criterion–constraint failure, checking, failure-source diagnosis, targeted revision, selective re-execution, and retained human review. The case is directly addressable at `/paper-case` or `/?mode=merced`.
+| Mode | Purpose |
+| --- | --- |
+| New decision | Define a planning objective, select a study area, upload GIS data, accept factor bindings and weights, run deterministic GIS, check and revise the decision. |
+| Guided example | Learn the workflow using synthetic data, without geocoding, paid AI or an external GIS service. |
+| Reproduce Merced case | Inspect the real-data EV-charging reference and rerun the controlled initial and corrected decision states at `/paper-case`. |
 
-## AI connection
+### Run locally
 
-Users can use the built-in review-grounded mode without an external key or connect an approved OpenAI, Anthropic, Google Gemini, or OpenRouter model. A user-entered API key remains in page memory, is forwarded only for the requested inference, and is not written to project files. Reloading or closing the page clears the key. Local and arbitrary custom endpoints are disabled in the public deployment by default.
+Python 3.11 or newer is required. The exact dependency set used for a release should be tested on its target platform; the supplied deployment lock is retained from the earlier deployment.
 
-## Scientific guardrails
+```sh
+python -m venv .venv
+# Linux/macOS: source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements-gis.txt
+python -m uvicorn backend.app:app --host 127.0.0.1 --port 8765
+```
 
-1. Review prevalence supports retrieval and completeness, not local importance, necessity, superiority, or numerical weighting.
-2. Study co-selection is not spatial correlation, multicollinearity, redundancy, or causal dependence.
-3. Mandatory constraints must come from the current planning specification or an authoritative requirement.
-4. Proposed factor-to-data bindings require planner acceptance before execution.
-5. Method selection follows analytical function and assumptions.
-6. Successful computation does not establish substantive reliability.
-7. Failed checks are traced to plausible earlier decisions without unsupported causal claims.
-8. Targeted revision preserves unaffected analytical state.
-9. Consequential assumptions and final implementation decisions remain under human authority.
+Open `http://127.0.0.1:8765`. No API key is required for the built-in rule-based mode. External model inference is optional and requires your own provider credentials; the current planning context is sent to that provider.
 
-## Public UI with private source
+### Guided example
 
-This package is intended for deployment of the public browser-based application. Public access to the running UI does **not** imply public release of the underlying source code. Keep the deployment repository private and expose only the application URL.
+1. Select **Guided example**. A small synthetic study area and screening dataset are loaded through the regular upload workflow.
+2. In **Data bindings**, review the demand attribute and the eligibility threshold, and explicitly accept both bindings.
+3. Open **Decision state**, review the recorded illustrative weighting basis, and confirm the comparative weight.
+4. Open **Workflow**, compile and run GIS, then inspect the results and decision trace.
+5. Edit a binding or weight and observe that the earlier result is no longer treated as current. Validate and rerun, then export the decision record and GIS artifacts.
 
-The Dockerfile and docker-compose configuration support deployment behind a managed HTTPS service. Version 1.0.0 enforces session-specific project tokens, protected artifact downloads, upload type and size limits, ZIP expansion checks, bounded open-data retrieval, endpoint-specific rate limits, security headers, and automatic cleanup of inactive project workspaces. Production hosting must additionally provide HTTPS, monitoring, service-level resource limits, and deployment logs that do not record request bodies or credentials.
+The data are fabricated solely for learning and are not suitable for real facility planning.
 
-`requirements-deploy.lock` records the exact Linux/Python 3.12 dependency set used for the v1.0.0 release tests. The readable `requirements.txt` and `requirements-gis.txt` files retain minimum dependency declarations for development.
+### Your own assessment
 
-Leaflet 1.9.4 and Font Awesome Free 6.7.2 are vendored under `frontend/vendor` with their license files. The public page does not execute JavaScript from a third-party CDN; only the explicitly attributed OpenStreetMap tile service remains an external browser dependency.
+Use a geocoded polygon boundary, or upload a WGS84 GeoJSON FeatureCollection containing one Polygon or MultiPolygon feature and select **Use as study area**. Upload compatible vector or raster inputs; CSV and evidence documents can be retained as contextual records but are not automatically executable spatial layers. Review the factor definitions and bind each comparative criterion or mandatory constraint to a suitable dataset and operation. Accept bindings explicitly, document the weighting basis, and confirm normalized weights. The local general engine supports weighted suitability surfaces and spaced site selection; routing, suitability classification, remote GIS connectors and arbitrary analytical methods are not exposed as completed execution capabilities. The Merced case includes its specific allocation calculation.
 
-Anonymous project files are temporary. The default inactivity retention period is 24 hours and can be configured with `PROJECT_TTL_HOURS`. The UI instructs users not to upload confidential, personally identifiable, or legally restricted material.
+## Scientific boundaries
 
-## Reproducibility
+- Review prevalence supports retrieval and completeness, not weights, local importance or method superiority.
+- Study co-selection is not spatial correlation, multicollinearity, redundancy or causation.
+- Mandatory constraints require a planning or authoritative basis. Successful computation does not establish substantive validity.
+- The agent recommends; accepted decision state and deterministic computation govern execution. Final planning decisions remain human decisions.
+- The Merced reference is distinct from a new live run; equal-score alternatives may occur. Screening is not grid approval.
+- The result map is a preview; use the downloadable full GIS output for complete coverage.
 
-The user-facing application exposes and exports the decision specification, factor definitions, accepted data bindings, weights, constraints, thresholds, analytical operations, checks, diagnoses, revisions, outputs, and provenance. The locked Merced paper mode displays the archived publication reference separately from the live deterministic execution so that the two are not conflated. The underlying source remains private.
+## Verification and release
 
-## Deployment sequence
+```sh
+python -m pip install pytest
+python -m pytest -q
+python evals/run_evals.py
+python verification/http_verify.py
+python verification/workflow_verify.py
+```
 
-1. Store this package in a private deployment repository.
-2. Configure the environment variables in `.env.example`.
-3. Deploy the Docker service on an HTTPS-capable host.
-4. Set `ALLOWED_HOSTS` to the final application hostname or hostnames.
-5. Verify `/api/health`, `/`, and `/paper-case`.
-6. Run the full release validation described in `PUBLIC_DEPLOYMENT.md`.
-7. Insert the verified public application URL into the accompanying manuscript only after the service passes validation.
+See `PUBLIC_DEPLOYMENT.md`, `DEPLOYMENT_HANDOFF.md`, `docs/SECURITY.md`, `docs/DATA_BINDING.md`, `docs/KNOWLEDGE_MODEL.md`, and `docs/REPRODUCIBILITY.md`. See `DATA_SOURCES.md` for dataset provenance and redistribution checks. The repository candidate excludes project runtime files, credentials, private evidence, and manuscript/reviewer materials. The existing software license is retained pending owner selection of a public distribution license. No claim of open-source licensing or external deployment is made until those release decisions are verified.

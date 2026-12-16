@@ -8,3 +8,8 @@ runtime
 project_exports
 private_evidence
 *.zip
+.env.*
+!.env.example
+.pytest_cache
+browser_artifacts
+verification/*.log

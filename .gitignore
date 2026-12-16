@@ -6,3 +6,14 @@ __pycache__/
 private_evidence/
 project_exports/
 runtime/
+.env.*
+!.env.example
+.pytest_cache/
+*.log
+*.pem
+*.key
+*.zip
+browser_artifacts/
+
+verification/local_http_verification.json
+workflow_verification.json

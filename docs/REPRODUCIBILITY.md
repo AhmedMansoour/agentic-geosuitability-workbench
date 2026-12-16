@@ -26,4 +26,4 @@ The browser decision-state export remains separate and includes the current plan
 
 ## Publication comparison boundary
 
-The bundled archived Merced metrics are the publication reference. The v1.0.0 live engine is a transparent reproduction-oriented implementation from the bundled public inputs. It intentionally reports live and archived values separately rather than presenting a reimplementation as the exact archived run. The public paper mode is locked and addressable through `/paper-case` or `/?mode=merced`.
+The Independently verified local Merced outputs are the revised publication reference. Historical metrics and prototype sites remain unmodified as separate assets. The numerical engine remains the original v1.0.0 implementation; fresh executions are reported separately from the verified reference. Ties and environment can affect exact locations. The public paper mode is locked and addressable through `/paper-case` or `/?mode=merced`.

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from collections import defaultdict, deque
+from collections import deque
 from dataclasses import dataclass
 from threading import Lock
 import ipaddress
@@ -29,9 +29,23 @@ POLICIES = {
 class InMemoryRateLimiter:
     """A bounded single-instance limiter for the anonymous research service."""
 
-    def __init__(self) -> None:
-        self._events: dict[tuple[str, str], deque[float]] = defaultdict(deque)
+    def __init__(self, max_keys: int = 20_000, sweep_interval: float = 60.0) -> None:
+        if max_keys < 1 or sweep_interval < 0:
+            raise ValueError("Invalid rate-limiter capacity.")
+        self._events: dict[tuple[str, str], deque[float]] = {}
         self._lock = Lock()
+        self._max_keys = max_keys
+        self._sweep_interval = sweep_interval
+        self._last_sweep = float('-inf')
+
+    def _sweep(self, now: float) -> None:
+        for lookup, events in list(self._events.items()):
+            cutoff = now - POLICIES[lookup[0]].window_seconds
+            while events and events[0] <= cutoff:
+                events.popleft()
+            if not events:
+                del self._events[lookup]
+        self._last_sweep = now
 
     def enforce(self, key: str, bucket: str) -> None:
         policy = POLICIES[bucket]
@@ -39,6 +53,14 @@ class InMemoryRateLimiter:
         cutoff = now - policy.window_seconds
         lookup = (bucket, key)
         with self._lock:
+            if now - self._last_sweep >= self._sweep_interval:
+                self._sweep(now)
+            if lookup not in self._events:
+                if len(self._events) >= self._max_keys:
+                    self._sweep(now)
+                if len(self._events) >= self._max_keys:
+                    raise HTTPException(503, 'Service request capacity reached. Try again later.', headers={'Retry-After': '60'})
+                self._events[lookup] = deque()
             events = self._events[lookup]
             while events and events[0] <= cutoff:
                 events.popleft()

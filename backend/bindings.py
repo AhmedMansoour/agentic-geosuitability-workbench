@@ -2,6 +2,8 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 import re
+import math
+from collections import Counter
 
 
 def _norm(s: str) -> str:
@@ -105,28 +107,54 @@ def propose_bindings(factors:list[dict[str,Any]],constraints:list[dict[str,Any]]
 
 
 def validate_bindings(factors:list[dict[str,Any]],constraints:list[dict[str,Any]],bindings:list[dict[str,Any]]) -> dict[str,Any]:
-    accepted=[b for b in bindings if b.get('accepted')]
+    accepted=[b for b in bindings if b.get('accepted') is True]
     unresolved=[]; warnings=[]
+    criteria=[f for f in factors if f.get('role')=='criterion']
+    fops={'vector_field','distance_to_vector','categorical_mapping','raster_value','derived_slope'}
+    cops={'field_threshold','raster_threshold','vector_exclusion','vector_inclusion'}
+    def duplicates(items,label):
+        for key,n in Counter(items).items():
+            if not key or n>1: unresolved.append(f'Missing or duplicate {label}: {key!r}')
+    duplicates([f.get('code') for f in criteria],'criterion identifier')
+    duplicates([str(f.get('code') or '').replace('-','_') for f in criteria],'criterion output identifier')
+    for f in factors:
+        if f.get('role') not in {'criterion','descriptor','constraint','exclusion'}: unresolved.append(f'Unresolved decision role: {f.get("name")}')
+        if f.get('role')=='constraint' and _norm(f.get('name','')) not in {_norm(c.get('name','')) for c in constraints}: unresolved.append(f'Constraint role not operationalized: {f.get("name")}')
+    duplicates([_norm(c.get('name','')) for c in constraints],'constraint identifier')
+    duplicates([(b.get('target_type'), b.get('target_code') if b.get('target_type')=='factor' else _norm(b.get('target_name',''))) for b in accepted],'accepted binding target')
     by_code={b.get('target_code'):b for b in accepted if b.get('target_type')=='factor'}
     by_cname={_norm(b.get('target_name','')):b for b in accepted if b.get('target_type')=='constraint'}
-    for f in factors:
-        if f.get('role')!='criterion': continue
-        b=by_code.get(f.get('code'))
+    for f in criteria:
+        name=f.get('name','unnamed'); b=by_code.get(f.get('code'))
         if not b:
-            unresolved.append(f'No accepted data binding for criterion: {f.get("name","unnamed")}')
-            continue
+            unresolved.append(f'No accepted data binding for criterion: {name}'); continue
         op=b.get('operation')
-        if op=='vector_field' and not b.get('field'): unresolved.append(f'Missing field for criterion binding: {f.get("name")}')
-        if op in {'raster_value','derived_slope','distance_to_vector','vector_field'} and not b.get('stored_path'): unresolved.append(f'Missing dataset for criterion binding: {f.get("name")}')
-        if op=='categorical_mapping' and not b.get('category_scores'): unresolved.append(f'Missing accepted category scores for: {f.get("name")}')
-        if not b.get('direction'): warnings.append(f'No preference direction recorded for {f.get("name")}; defaulting is not permitted.')
+        if op not in fops: unresolved.append(f'Unsupported criterion operation: {name}')
+        if op in {'vector_field','categorical_mapping'} and not b.get('field'): unresolved.append(f'Missing field for criterion binding: {name}')
+        if not b.get('stored_path'): unresolved.append(f'Missing dataset for criterion binding: {name}')
+        if op=='categorical_mapping':
+            mapping=b.get('category_scores')
+            try: valid=isinstance(mapping,dict) and bool(mapping) and all(math.isfinite(float(v)) for v in mapping.values())
+            except (TypeError,ValueError): valid=False
+            if not valid: unresolved.append(f'Missing or invalid accepted category scores for: {name}')
+        if b.get('direction') not in {'benefit','cost'}: unresolved.append(f'Missing or invalid preference direction: {name}')
     for c in constraints:
-        key=_norm(c.get('name','')); b=by_cname.get(key)
+        name=c.get('name','unnamed'); b=by_cname.get(_norm(name))
+        if not str(c.get('rule') or '').strip(): unresolved.append(f'Missing eligibility rule for mandatory constraint: {name}')
         if not b:
-            unresolved.append(f'No accepted data binding for mandatory constraint: {c.get("name","unnamed")}')
-            continue
-        if b.get('operation') in {'field_threshold','raster_threshold'}:
-            if not b.get('field') and b.get('operation')=='field_threshold': unresolved.append(f'Missing field for constraint: {c.get("name")}')
-            if b.get('value') is None: unresolved.append(f'Missing threshold for constraint: {c.get("name")}')
-        if not b.get('stored_path'): unresolved.append(f'Missing dataset for constraint: {c.get("name")}')
+            unresolved.append(f'No accepted data binding for mandatory constraint: {name}'); continue
+        op=b.get('operation')
+        if op not in cops: unresolved.append(f'Unsupported constraint operation: {name}')
+        if op in {'field_threshold','raster_threshold'}:
+            if not b.get('field') and op=='field_threshold': unresolved.append(f'Missing field for constraint: {name}')
+            try: valid=math.isfinite(float(b.get('value')))
+            except (TypeError,ValueError): valid=False
+            if not valid: unresolved.append(f'Missing or invalid threshold for constraint: {name}')
+            allowed={'>=','>','<=','<','==','!='} if op=='field_threshold' else {'>=','>','<=','<'}
+            if b.get('operator') not in allowed: unresolved.append(f'Missing or invalid constraint operator: {name}')
+        if op in {'vector_exclusion','vector_inclusion'}:
+            try: valid=math.isfinite(float(b.get('buffer_m') or 0)) and float(b.get('buffer_m') or 0)>=0
+            except (TypeError,ValueError): valid=False
+            if not valid: unresolved.append(f'Invalid constraint buffer: {name}')
+        if not b.get('stored_path'): unresolved.append(f'Missing dataset for constraint: {name}')
     return {'ready':not unresolved,'unresolved':unresolved,'warnings':warnings,'accepted_count':len(accepted)}

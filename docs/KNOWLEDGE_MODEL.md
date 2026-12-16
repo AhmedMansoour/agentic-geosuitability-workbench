@@ -1,19 +1,5 @@
-# Knowledge model
+# Knowledge model — R1 candidate
 
-Version 1.0.0 retains two explicit curated knowledge layers.
+The 59-factor glossary and analytical functions are retained. The documented matrix records 1,447 factor and 458 method incidences in 199 publications. Conditional upper counts (1,824 and 484) retain reporting uncertainty; not documented does not establish non-use. Checking counts refer to four broad practice categories, not subtype counts. Sector counts, supporting publications, pairwise joint incidence, phi, lift and the circular graph are computed from the documented matrices. The graph includes qualifying joint incidences subject to its existing phi filter.
 
-## Layer 1 — curated review knowledge
-Primary executable reference knowledge:
-- authoritative 59-factor glossary and operational boundaries;
-- 199-study factor matrix and 2,653 incidences;
-- sector distributions;
-- study co-selection diagnostics;
-- method functions and qualifying rules;
-- workflow operation boundaries;
-- checking and revision rules.
-
-## Layer 2 — private deeper evidence
-The private deployment repository does not redistribute copyrighted full texts. Authorized deployments can connect a private evidence store containing owned papers, summaries, extracted passages, regulations, and project documents. This layer explains and enriches recommendations but does not silently overwrite curated Layer 1.
-
-## Interpretation boundaries
-Frequency is not importance. Co-selection is not correlation or causation. Named methods are not complete workflows. A criterion and constraint role is case-specific. Checking has scope-specific meaning. Human authority is retained.
+Current eligibility and publication integrity remain qualified. Review-derived prevalence is a retrieval signal only; mandatory constraints and decision weights require local evidence and authorization. The distributed evidence consists of bibliographic identifiers and classification flags; private full texts and adjudication notes are excluded. Unmatched legacy extraction IDs are not used as canonical study evidence.

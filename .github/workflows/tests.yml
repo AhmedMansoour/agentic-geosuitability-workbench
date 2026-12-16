@@ -1,15 +1,55 @@
-name: tests
+name: Release validation
 on:
   push:
   pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
-  test:
+  application:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements-deploy.lock pytest
-      - run: pytest -q
-      - run: python evals/run_evals.py
+      - name: Install pinned deployment dependencies
+        run: python -m pip install -r requirements-deploy.lock pytest playwright
+      - name: Verify source snapshot
+        run: python verification/verify_manifest.py
+      - name: Regression tests and rule examples
+        run: |
+          python -m pytest -q
+          python evals/run_evals.py
+      - name: Loopback API and deterministic GIS workflows
+        run: |
+          python verification/http_verify.py
+          python verification/workflow_verify.py
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Desktop and mobile browser workflows
+        run: python verification/browser_verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-verification
+          path: |
+            verification/local_http_verification.json
+            workflow_verification.json
+            browser_artifacts/
+          if-no-files-found: warn
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build deployment image
+        run: docker build -t geosuitability-candidate .
+      - name: Run container smoke test
+        run: |
+          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
+          python verification/container_smoke.py
+      - name: Stop verification service
+        if: always()
+        run: docker rm -f geosuitability-check || true

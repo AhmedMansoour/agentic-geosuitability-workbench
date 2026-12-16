@@ -1,0 +1,15 @@
+Metric,Value
+Analysis cells,1524.0
+Selected sites in faulted case,5.0
+Selected sites in corrected case,5.0
+Faulted selected sites in CNIM2 < 0 TAZ,1.0
+Corrected selected sites in CNIM2 < 0 TAZ,0.0
+Faulted selected sites with unknown CNIM2,0.0
+Corrected selected sites with unknown CNIM2,0.0
+Demand assigned to infeasible faulted site(s),1641.78
+"Share of total demand assigned to infeasible faulted site(s), %",23.28
+"Faulted demand-weighted mean distance, m",1547.7
+"Corrected demand-weighted mean distance, m",1737.8
+"Faulted demand-weighted P90 distance, m",2896.8
+"Corrected demand-weighted P90 distance, m",3372.6
+Selected-set Jaccard similarity,0.429

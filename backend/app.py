@@ -2,6 +2,9 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 import asyncio
+from contextlib import asynccontextmanager, suppress
+import logging
+import math
 import csv
 import io
 import json
@@ -12,7 +15,8 @@ import zipfile
 
 import httpx
 from fastapi import FastAPI, UploadFile, File, Form, HTTPException, Query, Request
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.exceptions import RequestValidationError
 from fastapi.staticfiles import StaticFiles
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from pydantic import BaseModel, Field
@@ -27,6 +31,7 @@ from .project_store import (
     PROJECT_TTL_HOURS,
     add_run,
     create_project,
+    cleanup_expired_projects,
     delete_project,
     project_path,
     require_project,
@@ -38,7 +43,7 @@ from .raster_engine import RASTER_AVAILABLE, RasterExecutionError, inspect_raste
 
 ROOT=Path(__file__).resolve().parents[1]
 K=ROOT/'knowledge'/'core'
-APP_VERSION='1.0.0'
+APP_VERSION='1.1.0rc8'
 MAX_UPLOAD_BYTES=max(1,int(os.getenv('MAX_UPLOAD_MB','25')))*1024*1024
 MAX_ARCHIVE_BYTES=max(MAX_UPLOAD_BYTES,int(os.getenv('MAX_ARCHIVE_UNCOMPRESSED_MB','200'))*1024*1024)
 MAX_OPEN_DATA_BYTES=max(1,int(os.getenv('MAX_OPEN_DATA_MB','20')))*1024*1024
@@ -59,7 +64,29 @@ STUDIES=loadj('study_index.json')
 FACTOR_SUPPORT=loadj('factor_support.json')['factors']
 EVIDENCE_SIGNALS=loadj('study_evidence_signals.json')
 
+async def _retention_sweep():
+    while True:
+        await asyncio.sleep(60)
+        try:
+            await asyncio.to_thread(cleanup_expired_projects)
+        except OSError:
+            logging.getLogger(__name__).exception('Periodic project cleanup failed')
+
+
+@asynccontextmanager
+async def lifespan(_app):
+    await asyncio.to_thread(cleanup_expired_projects)
+    task = asyncio.create_task(_retention_sweep())
+    try:
+        yield
+    finally:
+        task.cancel()
+        with suppress(asyncio.CancelledError):
+            await task
+
+
 app=FastAPI(
+    lifespan=lifespan,
     title='Agentic GeoSuitability Workbench',
     version=APP_VERSION,
     description='Public research application for reliable, traceable, and revisable spatial suitability decisions with explicit data binding and deterministic GIS execution.',
@@ -68,6 +95,11 @@ app=FastAPI(
     openapi_url=None,
 )
 app.add_middleware(TrustedHostMiddleware,allowed_hosts=allowed_hosts())
+
+@app.exception_handler(RequestValidationError)
+async def sanitized_validation_error(request: Request, exc: RequestValidationError):
+    return JSONResponse(status_code=422, content={'detail': [{'loc': list(e['loc']), 'msg': e['msg'], 'type': e['type']} for e in exc.errors()]})
+
 
 class AIRequest(BaseModel):
     provider:str='demo'; model:str=''; api_key:str|None=None; base_url:str|None=None; task:str='planning'; question:str=''; context:dict[str,Any]=Field(default_factory=dict)
@@ -156,7 +188,7 @@ async def add_public_service_headers(request:Request,call_next):
 
 
 @app.get('/api/health')
-def health(): return {'ok':True,'version':APP_VERSION,'release_mode':'public-ui-private-source','paper_count':199,'harmonized_factors':59,'study_factor_incidences':2653,'knowledge_mode':'curated-review','gis_available':GIS_AVAILABLE,'raster_available':RASTER_AVAILABLE,'execution_mode':'typed-deterministic-with-explicit-bindings','anonymous_project_retention_hours':PROJECT_TTL_HOURS,'max_upload_mb':MAX_UPLOAD_BYTES//(1024*1024)}
+def health(): return {'ok':True,'version':APP_VERSION,'release_mode':'public-source-candidate','paper_count':199,'harmonized_factors':59,'study_factor_incidences':MANIFEST['study_factor_incidences'],'study_method_incidences':MANIFEST['study_method_incidences'],'knowledge_version':MANIFEST['version'],'insufficient_factor_method_cells':MANIFEST['insufficient_factor_method_cells'],'knowledge_mode':'curated-review','gis_available':GIS_AVAILABLE,'raster_available':RASTER_AVAILABLE,'execution_mode':'typed-deterministic-with-explicit-bindings','anonymous_project_retention_hours':PROJECT_TTL_HOURS,'max_upload_mb':MAX_UPLOAD_BYTES//(1024*1024)}
 
 @app.post('/api/projects')
 def new_project(req:ProjectCreateRequest,request:Request):
@@ -258,6 +290,7 @@ def sectors():
 
 @app.get('/api/knowledge/sector/{slug}')
 def sector(slug:str):
+    if slug not in {s['slug'] for s in MANIFEST['sectors']}: raise HTTPException(404,'Sector not found')
     p=ROOT/'knowledge'/'sectors'/f'{slug}.json'
     if not p.exists(): raise HTTPException(404,'Sector not found')
     return json.loads(p.read_text(encoding='utf-8'))
@@ -266,7 +299,7 @@ def sector(slug:str):
 def rec_factors(req:ContextRequest):
     sector=req.sector or infer_sector(req.question)
     fields=[x for u in req.uploads for x in (u.get('fields') or [])]
-    return {'sector':sector,'factors':recommend_factors(REGISTRY,req.question,sector,12,fields),'basis':['authoritative 59-factor glossary','199-study incidence matrix','selected sector profile','current planner question'],'boundary':'Suggestions support retrieval and completeness. They do not establish local necessity, weights, thresholds, or criterion and constraint roles.'}
+    return {'sector':sector,'factors':recommend_factors(REGISTRY,req.question,sector,12,fields),'basis':['authoritative 59-factor glossary','199-study documented incidence matrix','selected sector profile','current planner question'],'boundary':'Suggestions support retrieval and completeness. They do not establish local necessity, weights, thresholds, or criterion and constraint roles.'}
 
 @app.post('/api/recommend/workflow')
 def rec_workflow(req:ContextRequest):
@@ -291,6 +324,8 @@ async def fetch_osm(req:OpenDataRequest,request:Request):
         south,north,west,east=map(float,bb)
     except Exception:
         raise HTTPException(422,'Invalid study-area bounding box.')
+    if not all(math.isfinite(v) for v in (south,north,west,east)) or not (-90<=south<north<=90 and -180<=west<east<=180):
+        raise HTTPException(422,'The bounding box must contain finite ordered WGS84 coordinates.')
     span=abs(north-south)*abs(east-west)
     if span>12:
         raise HTTPException(422,'The selected administrative area is too large for responsible direct Overpass acquisition. Use a more specific study area or attach a prepared regional dataset.')
@@ -325,6 +360,7 @@ async def fetch_osm(req:OpenDataRequest,request:Request):
     pid=req.project_id
     saved=save_upload(pid,fname,raw,{'extension':'.geojson','planner_supplied':False,'open_data_source':source_note})
     path=ROOT/saved['relative_path']; gis=inspect_vector(path) if GIS_AVAILABLE else None
+    if gis: gis.pop('path',None)
     fields=sorted({k for f in feats[:200] for k in (f.get('properties') or {})})
     return {'project_id':pid,'name':fname,'type':'OpenStreetMap vector data','feature_count':len(feats),'fields':fields,'geojson':fc,'gis':gis,'stored_path':saved['relative_path'],'sha256':saved['sha256'],'provenance':'OpenStreetMap via Overpass','note':source_note+'. Coverage and completeness must be evaluated for the current planning use.'}
 
@@ -354,9 +390,9 @@ def revise(req:RevisionRequest): return revision_plan(req.diagnosis)
 def merced():
     def load(name): return json.loads((ROOT/'data'/'merced'/name).read_text(encoding='utf-8'))
     metrics=[]
-    with (ROOT/'data'/'merced'/'published_metrics.csv').open(encoding='utf-8-sig') as f:
+    with (ROOT/'data'/'merced'/'verified_reference_metrics.csv').open(encoding='utf-8-sig') as f:
         metrics=list(csv.DictReader(f))
-    return {'sb1000':load('sb1000.geojson'),'edge':load('edge.geojson'),'sites':load('prototype_sites.geojson'),'published_metrics':metrics,'publication_figure':'/assets/merced/publication_figure.png','decision_logic':{'initial':{'D1':0.55,'D2':0.25,'G1':0.20,'G1_role':'criterion'},'revised':{'D1':0.70,'D2':0.30,'G1_role':'mandatory constraint','G1_rule':'CNIM2 >= 0'},'note':'0.70 and 0.30 are fixed rounded weights in the archived controlled corrected run, not exact normalization of 0.55 and 0.25.'}}
+    return {'sb1000':load('sb1000.geojson'),'edge':load('edge.geojson'),'sites':load('verified_reference_sites.geojson'),'reference_provenance':load('verified_reference_manifest.json'),'published_metrics':metrics,'publication_figure':'/assets/merced/verified_reference_figure.png','decision_logic':{'initial':{'D1':0.55,'D2':0.25,'G1':0.20,'G1_role':'criterion'},'revised':{'D1':0.70,'D2':0.30,'G1_role':'mandatory constraint','G1_rule':'CNIM2 >= 0'},'note':'0.70 and 0.30 are fixed rounded weights in the verified local controlled corrected run, not exact normalization of 0.55 and 0.25.'}}
 
 @app.get('/api/geocode')
 async def geocode(request:Request,q:str=Query(...,min_length=2,max_length=160)):
@@ -423,20 +459,28 @@ async def upload(request:Request,file:UploadFile=File(...),project_id:str=Form(.
         elif ext in {'.pdf','.docx','.txt','.md'}:
             result.update({'type':'Planning evidence document','note':'Retain as evidence. Interpret its planning requirements before converting any statement into an executable criterion or constraint.'})
     except Exception as e: result['warning']=str(e)
+    if result.get('gis'): result['gis'].pop('path',None)
     result['stored_path']=saved['relative_path']; result['sha256']=saved['sha256']
     return result
 
 @app.post('/api/execution/run')
 async def run_execution(req:ExecutionRunRequest,request:Request):
     enforce_rate_limit(request,'execution')
-    _require_project(request,req.project_id)
+    manifest=_require_project(request,req.project_id)
     pid=req.project_id
     if req.engine=='local':
         profile=req.profile or ('merced_ev' if (req.context.get('extra') or {}).get('demo')=='merced' else 'generic_bound')
         try:
+            if profile not in {'merced_ev','generic_bound'}: raise HTTPException(400,'Unknown execution profile.')
+            if profile=='generic_bound' and req.context.get('decision_output') not in {None,'','sites','surface'}: raise HTTPException(422,'This execution engine supports suitability surfaces and site selection only.')
             if profile=='merced_ev':
                 result=merced_pipeline(req.mode, output_dir=project_path(pid)/'outputs')
+                result['interpretation_boundary']='Live execution from bundled inputs, compared with the verified local reference. Historical GIS Cloud results are separate; equal-score ties and environment differences can alter selected sites. Screening is not grid approval.'
             else:
+                allowed={u.get('relative_path') for u in manifest.get('uploads',[])}
+                for b in req.context.get('bindings',[]):
+                    if b.get('accepted') is True and b.get('stored_path') not in allowed:
+                        raise GISExecutionError('Accepted binding must reference a registered input in this project.')
                 result=generic_pipeline(req.context, output_dir=project_path(pid)/'outputs')
         except (GISExecutionError,RasterExecutionError) as e: raise HTTPException(422,str(e))
     elif req.engine=='postgis':
@@ -474,11 +518,12 @@ async def ai(req:AIRequest,request:Request):
     fields=[x for u in req.context.get('uploads',[]) for x in (u.get('fields') or [])]
     factors=recommend_factors(REGISTRY,req.question,sector,8,fields)
     method_subset=METHODS['methods'][:16]
-    prompt=f'''You are a specialist component inside the Agentic GeoSuitability Workbench.\n\nFOLLOW THIS SKILL:\n{skill_text}\n\nCURATED REVIEW FACTS:\n- 199 GIS-based studies across six planning groups.\n- 59 authoritative harmonized factors across five domains.\n- 2,653 study-factor incidences.\n- Review frequency is NEVER importance, necessity, superiority, or a numerical weight.\n- Study co-selection is NOT spatial correlation, multicollinearity, redundancy, or causation.\n- Mandatory constraints are non-compensatory when the current planning specification or authoritative requirement makes them mandatory.\n- Method selection follows analytical function.\n- Successful computation does not establish substantive reliability.\n- Final consequential and contested decisions remain under human authority.\n\nSECTOR: {sector or 'not resolved'}\nTOP CONTEXTUAL FACTOR CANDIDATES: {json.dumps(factors,ensure_ascii=False)}\nMETHOD FUNCTION REGISTRY: {json.dumps(method_subset,ensure_ascii=False)}\nCURRENT PLANNER QUESTION: {req.question}\nCURRENT DECISION STATE: {json.dumps(req.context,ensure_ascii=False)}\n\nReturn concise professional text and, where useful, a short structured list. Explain WHY. Clearly distinguish current planner requirements, current data, review-derived knowledge, and your inference. Do not invent GIS execution results, legal requirements, stakeholder preferences, thresholds, weights, or local data.'''
+    prompt=f'''You are a specialist component inside the Agentic GeoSuitability Workbench.\n\nFOLLOW THIS SKILL:\n{skill_text}\n\nCURATED REVIEW FACTS:\n- 199 GIS-based studies across six planning groups.\n- 59 authoritative harmonized factors across five domains.\n- {MANIFEST['study_factor_incidences']:,} documented study-factor incidences; {MANIFEST['study_method_incidences']:,} documented method incidences. {MANIFEST['insufficient_factor_method_cells']} factor/method mappings remain insufficiently evidenced. A zero flag is not proof of absence.\n- Review frequency is NEVER importance, necessity, superiority, or a numerical weight.\n- Study co-selection is NOT spatial correlation, multicollinearity, redundancy, or causation.\n- Mandatory constraints are non-compensatory when the current planning specification or authoritative requirement makes them mandatory.\n- Method selection follows analytical function.\n- Successful computation does not establish substantive reliability.\n- Final consequential and contested decisions remain under human authority.\n\nSECTOR: {sector or 'not resolved'}\nTOP CONTEXTUAL FACTOR CANDIDATES: {json.dumps(factors,ensure_ascii=False)}\nMETHOD FUNCTION REGISTRY: {json.dumps(method_subset,ensure_ascii=False)}\nCURRENT PLANNER QUESTION: {req.question}\nCURRENT DECISION STATE: {json.dumps(req.context,ensure_ascii=False)}\n\nReturn concise professional text and, where useful, a short structured list. Explain WHY. Clearly distinguish current planner requirements, current data, review-derived knowledge, and your inference. Do not invent GIS execution results, legal requirements, stakeholder preferences, thresholds, weights, or local data.'''
     try:
         text=await complete(req.provider,req.model,req.api_key,prompt,req.base_url)
         return {'mode':'external','result':{'title':f'{req.provider} · {skill}','text':text,'sector':sector}}
     except AIProviderError as e: raise HTTPException(400,str(e))
+    except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError): raise HTTPException(502,'The external model did not return a usable response. Check the provider, model, credentials, and connectivity.')
 
 app.mount('/assets',StaticFiles(directory=ROOT/'data'),name='assets')
 app.mount('/static',StaticFiles(directory=ROOT/'frontend'),name='static')

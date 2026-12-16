@@ -4,49 +4,18 @@
   "study_count": 21,
   "review_studies": [
     {
-      "key": "aghataher2023mapping",
+      "key": "chaudhary2016analytic",
       "sector": "Disaster_shelters",
       "sector_short": "DS",
-      "year": 2023,
-      "first_author": "Aghataher",
-      "title": "The suitability mapping of an urban spatial structure for earthquake disaster response using a gradient rain optimization algorithm (GROA)",
-      "n_factors": 12
-    },
-    {
-      "key": "alihosseini2025deploying",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2025,
-      "first_author": "Alihosseini",
-      "title": "Deploying a GIS-based decision model for disaster management support bases (DMSBs) siting in urban environments based on ordered weighted average (OWA) procedure",
-      "n_factors": 11
-    },
-    {
-      "key": "ambarwulan2022delineatin",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2022,
-      "first_author": "Ambarwulan",
-      "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, Indonesia",
-      "n_factors": 14
-    },
-    {
-      "key": "azmi2024identifyin",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Azmi",
-      "title": "IDENTIFYING EVACUATION CENTRE FOR FLOOD DISASTER IN HULU TERENGGANU BY USING AHP AND GIS",
-      "n_factors": 17
-    },
-    {
-      "key": "bashir2021selecting",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2021,
-      "first_author": "Bashir",
-      "title": "New Approach to Selecting Civil Defense Centers in Al-Riyadh City (KSA) Based on Multi-Criteria Decision Analysis and GIS",
-      "n_factors": 13
+      "year": 2016,
+      "first_author": "Chaudhary",
+      "title": "Application of an Analytic Hierarchy Process (AHP) in the GiS interface for suitable fire site selection: A case study from Kathmandu Metropolitan City, Nepal",
+      "doi": "10.1016/j.seps.2015.10.001",
+      "n_factors": 4,
+      "n_methods": 2,
+      "location": "Kathmandu, Nepal",
+      "geographic_group": "Nepal",
+      "source_identity_status": "verified"
     },
     {
       "key": "bathrellos2017estimation",
@@ -55,25 +24,68 @@
       "year": 2017,
       "first_author": "Bathrellos",
       "title": "Suitability estimation for urban development using multi-hazard assessment map",
-      "n_factors": 18
+      "doi": "10.1016/j.scitotenv.2016.10.025",
+      "n_factors": 9,
+      "n_methods": 2,
+      "location": "Xerias Basin, Greece",
+      "geographic_group": "Greece",
+      "source_identity_status": "verified"
     },
     {
-      "key": "cetinkaya2022ahp",
+      "key": "skilodimou2019hazard",
       "sector": "Disaster_shelters",
       "sector_short": "DS",
-      "year": 2022,
-      "first_author": "Çetinkaya",
-      "title": "A GIS-based AHP approach for emergency warehouse site selection: A case close to Turkey-Syria border",
-      "n_factors": 9
+      "year": 2019,
+      "first_author": "Skilodimou",
+      "title": "Multi-hazard assessment modeling via multi-criteria analysis and GiS: a case study",
+      "doi": "10.1007/s12665-018-8003-4",
+      "n_factors": 9,
+      "n_methods": 2,
+      "location": "Peneus River Basin, Greece",
+      "geographic_group": "Greece",
+      "source_identity_status": "verified"
     },
     {
-      "key": "chaudhary2016analytic",
+      "key": "nyimbili2020comparativ",
       "sector": "Disaster_shelters",
       "sector_short": "DS",
-      "year": 2016,
-      "first_author": "Chaudhary",
-      "title": "Application of an Analytic Hierarchy Process (AHP) in the GIS interface for suitable fire site selection: A case study from Kathmandu Metropolitan City, Nepal",
-      "n_factors": 12
+      "year": 2021,
+      "first_author": "Nyimbili",
+      "title": "Comparative evaluation of GiS-based best--worst method (BWM) for emergency facility planning: perspectives from two decision-maker groups",
+      "doi": "10.1007/s11069-020-04348-3",
+      "n_factors": 5,
+      "n_methods": 3,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "nyimbili2020hybrid",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2020,
+      "first_author": "Nyimbili",
+      "title": "A Hybrid Approach integrating Entropy-AHP and GiS for Suitability Assessment of Urban Emergency Facilities",
+      "doi": "10.3390/ijgi9070419",
+      "n_factors": 5,
+      "n_methods": 3,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "bashir2021selecting",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2021,
+      "first_author": "Bashir",
+      "title": "New Approach to Selecting Civil Defense Centers in Al-Riyadh City (KSA) Based on Multi-Criteria Decision Analysis and GiS",
+      "doi": "10.3390/land10111108",
+      "n_factors": 3,
+      "n_methods": 2,
+      "location": "Riyadh, Saudi Arabia",
+      "geographic_group": "Saudi Arabia",
+      "source_identity_status": "verified"
     },
     {
       "key": "denekos2021siting",
@@ -82,43 +94,40 @@
       "year": 2021,
       "first_author": "Denekos",
       "title": "Siting refugee camps in mainland Greece using geographic information systems-based multi-criteria decision-making",
-      "n_factors": 15
+      "doi": "10.1108/jhlscm-02-2020-0009",
+      "n_factors": 8,
+      "n_methods": 2,
+      "location": "Peloponnese, Greece",
+      "geographic_group": "Greece",
+      "source_identity_status": "verified"
     },
     {
-      "key": "ersayin2024post",
+      "key": "ambarwulan2022delineatin",
       "sector": "Disaster_shelters",
       "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Ersayin",
-      "title": "Post-disaster temporary shelter site location determination with BWM and GIS: a case study of Tokat, Turkey",
-      "n_factors": 16
+      "year": 2022,
+      "first_author": "Ambarwulan",
+      "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
+      "doi": "10.24425/jwld.2022.140775",
+      "n_factors": 10,
+      "n_methods": 2,
+      "location": "Sukabumi Regency, Indonesia",
+      "geographic_group": "Indonesia",
+      "source_identity_status": "verified"
     },
     {
-      "key": "hasan2024geo",
+      "key": "cetinkaya2022ahp",
       "sector": "Disaster_shelters",
       "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Hasan",
-      "title": "Geo-spatial based cyclone shelter suitability assessment using analytical hierarchy process (AHP) in the coastal region of Bangladesh",
-      "n_factors": 26
-    },
-    {
-      "key": "izere2024resettleme",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Izere",
-      "title": "Suitability Analysis for Resettlement Potential Sites of Flood Vulnerable Community in Kigali city, Rwanda",
-      "n_factors": 26
-    },
-    {
-      "key": "lam2024topologica",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Lam",
-      "title": "Topological network and fuzzy AHP modeling framework for the suitability analysis of evacuation shelters: A case study in Japan",
-      "n_factors": 7
+      "year": 2022,
+      "first_author": "\\c{C}}etinkaya",
+      "title": "A GiS-based AHP approach for emergency warehouse site selection: A case close to Turkey-Syria border",
+      "doi": "10.36909/jer.10635",
+      "n_factors": 8,
+      "n_methods": 2,
+      "location": "Gaziantep, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
     },
     {
       "key": "liu2022mcdm",
@@ -126,8 +135,13 @@
       "sector_short": "DS",
       "year": 2022,
       "first_author": "Liu",
-      "title": "GIS-based MCDM framework combined with coupled multi-hazard assessment for site selection of post-earthquake emergency medical service facilities in Wenchuan, China",
-      "n_factors": 12
+      "title": "GiS-based MCDM framework combined with coupled multi-hazard assessment for site selection of post-earthquake emergency medical service facilities in Wenchuan, China",
+      "doi": "10.1016/j.ijdrr.2022.102873",
+      "n_factors": 9,
+      "n_methods": 3,
+      "location": "Wenchuan, China",
+      "geographic_group": "China",
+      "source_identity_status": "verified"
     },
     {
       "key": "moustafa2022seismic",
@@ -136,52 +150,12 @@
       "year": 2022,
       "first_author": "Moustafa",
       "title": "Seismic Hazard and Site Suitability Evaluation Based on Multicriteria Decision Analysis",
-      "n_factors": 15
-    },
-    {
-      "key": "nyimbili2020comparativ",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2020,
-      "first_author": "Nyimbili",
-      "title": "Comparative evaluation of GIS-based best–worst method (BWM) for emergency facility planning: perspectives from two decision-maker groups",
-      "n_factors": 11
-    },
-    {
-      "key": "nyimbili2020hybrid",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2020,
-      "first_author": "Nyimbili",
-      "title": "A Hybrid Approach Integrating Entropy-AHP and GIS for Suitability Assessment of Urban Emergency Facilities",
-      "n_factors": 14
-    },
-    {
-      "key": "rendana2023flood",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2023,
-      "first_author": "Rendana",
-      "title": "Flood risk and shelter suitability mapping using geospatial technique for sustainable urban flood management: a case study in Palembang city, South Sumatera, Indonesia",
-      "n_factors": 18
-    },
-    {
-      "key": "skilodimou2019hazard",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2019,
-      "first_author": "Skilodimou",
-      "title": "Multi-hazard assessment modeling via multi-criteria analysis and GIS: a case study",
-      "n_factors": 15
-    },
-    {
-      "key": "turker2024reimaginin",
-      "sector": "Disaster_shelters",
-      "sector_short": "DS",
-      "year": 2024,
-      "first_author": "Türker",
-      "title": "Reimagining resilience: The transformative role of urban green areas in Türkiye's disaster preparedness",
-      "n_factors": 14
+      "doi": "10.1109/access.2022.3186937",
+      "n_factors": 2,
+      "n_methods": 2,
+      "location": "Yanbu al-Bahr, Saudi Arabia",
+      "geographic_group": "Saudi Arabia",
+      "source_identity_status": "verified"
     },
     {
       "key": "younes2022refugee",
@@ -189,818 +163,498 @@
       "sector_short": "DS",
       "year": 2022,
       "first_author": "Younes",
-      "title": "Spatial suitability analysis for site selection of refugee camps using hybrid GIS and fuzzy AHP approach: The case of Kenya",
-      "n_factors": 22
+      "title": "Spatial suitability analysis for site selection of refugee camps using hybrid GiS and fuzzy AHP approach: The case of Kenya",
+      "doi": "10.1016/j.ijdrr.2022.103062",
+      "n_factors": 12,
+      "n_methods": 3,
+      "location": "Kenya (national)",
+      "geographic_group": "Kenya",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "aghataher2023mapping",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2023,
+      "first_author": "Aghataher",
+      "title": "The suitability mapping of an urban spatial structure for earthquake disaster response using a gradient rain optimization algorithm (GROA)",
+      "doi": "10.1016/j.heliyon.2023.e20525",
+      "n_factors": 5,
+      "n_methods": 3,
+      "location": "Tehran, Iran",
+      "geographic_group": "Iran",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "rendana2023flood",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2025,
+      "first_author": "Rendana",
+      "title": "Flood risk and shelter suitability mapping using geospatial technique for sustainable urban flood management: a case study in Palembang city, South Sumatera, indonesia",
+      "doi": "10.1080/24749508.2023.2205717",
+      "n_factors": 8,
+      "n_methods": 1,
+      "location": "Palembang, Indonesia",
+      "geographic_group": "Indonesia",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "azmi2024identifyin",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Azmi",
+      "title": "iDENTiFYiNG EVACUATiON CENTRE FOR FLOOD DiSASTER iN HULU TERENGGANU BY USiNG AHP AND GiS",
+      "doi": "10.47836/ac.17.2.article11",
+      "n_factors": 6,
+      "n_methods": 2,
+      "location": "Hulu Terengganu, Malaysia",
+      "geographic_group": "Malaysia",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "ersayin2024post",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2025,
+      "first_author": "Ersayin",
+      "title": "Post-disaster temporary shelter site location determination with BWM and GiS: a case study of Tokat, Turkey",
+      "doi": "10.1080/23789689.2024.2404797",
+      "n_factors": 6,
+      "n_methods": 2,
+      "location": "Tokat, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "hasan2024geo",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Hasan",
+      "title": "Geo-spatial based cyclone shelter suitability assessment using analytical hierarchy process (AHP) in the coastal region of Bangladesh",
+      "doi": "10.1016/j.heliyon.2024.e39831",
+      "n_factors": 7,
+      "n_methods": 2,
+      "location": "Barguna District, Bangladesh",
+      "geographic_group": "Bangladesh",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "izere2024resettleme",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "izere",
+      "title": "Suitability Analysis for Resettlement Potential Sites of Flood Vulnerable Community in Kigali city, Rwanda",
+      "doi": "10.1007/s41748-024-00387-z",
+      "n_factors": 9,
+      "n_methods": 2,
+      "location": "Nyarugenge District, Kigali, Rwanda",
+      "geographic_group": "Rwanda",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "lam2024topologica",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "Lam",
+      "title": "Topological network and fuzzy AHP modeling framework for the suitability analysis of evacuation shelters: A case study in Japan",
+      "doi": "10.1016/j.ijdrr.2024.104696",
+      "n_factors": 3,
+      "n_methods": 2,
+      "location": "Saijo, Higashihiroshima, Japan",
+      "geographic_group": "Japan",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "turker2024reimaginin",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2024,
+      "first_author": "T{\\\"U}rker",
+      "title": "Reimagining resilience: The transformative role of urban green areas in T{\\\"U}rkiye's disaster preparedness",
+      "doi": "10.1016/j.ijdrr.2024.104397",
+      "n_factors": 5,
+      "n_methods": 2,
+      "location": "Usak, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "alihosseini2025deploying",
+      "sector": "Disaster_shelters",
+      "sector_short": "DS",
+      "year": 2025,
+      "first_author": "Alihosseini",
+      "title": "Deploying a GiS-based decision model for disaster management support bases (DMSBs) siting in urban environments based on ordered weighted average (OWA) procedure",
+      "doi": "10.1016/j.pdisas.2025.100434",
+      "n_factors": 11,
+      "n_methods": 3,
+      "location": "Tehran Region 1, Iran",
+      "geographic_group": "Iran",
+      "source_identity_status": "verified"
     }
   ],
   "top_harmonized_factors": [
     {
-      "code": "T3.08",
-      "name": "Population count",
-      "domain": "Socioeconomic and demand",
-      "n": 19,
-      "boundary": "Absolute count of residents or people within the spatial unit."
-    },
-    {
-      "code": "T2.01",
-      "name": "Accessibility index",
+      "code": "T2.05",
+      "name": "Distance to roads",
       "domain": "Infrastructural and accessibility",
-      "n": 16,
-      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
-    },
-    {
-      "code": "T1.05",
-      "name": "Elevation / DEM",
-      "domain": "Physical and topographic",
-      "n": 16,
-      "boundary": "Ground height represented directly or through a digital elevation model."
-    },
-    {
-      "code": "T1.08",
-      "name": "Land use / Land cover",
-      "domain": "Physical and topographic",
-      "n": 16,
-      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
-    },
-    {
-      "code": "T4.12",
-      "name": "Seismic hazard",
-      "domain": "Environmental and ecological",
-      "n": 16,
-      "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
+      "n": 18,
+      "conditional_upper_n": 18,
+      "boundary": "Geometric proximity to roads, streets, or highways."
     },
     {
       "code": "T1.10",
       "name": "Slope",
       "domain": "Physical and topographic",
-      "n": 16,
+      "n": 14,
+      "conditional_upper_n": 14,
       "boundary": "Terrain steepness represented in degrees, percentage, or classes."
     },
     {
-      "code": "T1.11",
-      "name": "Soil type",
+      "code": "T1.09",
+      "name": "Proximity to water bodies",
       "domain": "Physical and topographic",
-      "n": 16,
-      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
-    },
-    {
-      "code": "T4.07",
-      "name": "Flood risk",
-      "domain": "Environmental and ecological",
-      "n": 14,
-      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
-    },
-    {
-      "code": "T4.09",
-      "name": "Landslide risk",
-      "domain": "Environmental and ecological",
       "n": 13,
-      "boundary": "Potential for slope failure or landslide occurrence."
+      "conditional_upper_n": 13,
+      "boundary": "Geometric proximity to inland surface-water features."
     },
     {
-      "code": "T5.02",
-      "name": "Disaster risk zone",
-      "domain": "Policy, risk, and regulatory",
-      "n": 12,
-      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+      "code": "T1.05",
+      "name": "Elevation / DEM",
+      "domain": "Physical and topographic",
+      "n": 11,
+      "conditional_upper_n": 11,
+      "boundary": "Ground height represented directly or through a digital elevation model."
     },
     {
-      "code": "T3.07",
-      "name": "Migration / growth rate",
+      "code": "T4.12",
+      "name": "Seismic hazard",
+      "domain": "Environmental and ecological",
+      "n": 11,
+      "conditional_upper_n": 12,
+      "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
+    },
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 9,
+      "conditional_upper_n": 9,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T3.04",
+      "name": "Hospital proximity",
       "domain": "Socioeconomic and demand",
-      "n": 12,
-      "boundary": "Rate of demographic or urban growth used to represent changing demand or development pressure."
+      "n": 8,
+      "conditional_upper_n": 8,
+      "boundary": "Proximity to hospitals or other health-care facilities."
     },
     {
       "code": "T3.09",
       "name": "Population density",
       "domain": "Socioeconomic and demand",
-      "n": 12,
+      "n": 7,
+      "conditional_upper_n": 8,
       "boundary": "Population concentration per unit area."
     },
     {
-      "code": "T2.05",
-      "name": "Distance to roads",
-      "domain": "Infrastructural and accessibility",
-      "n": 10,
-      "boundary": "Geometric proximity to roads, streets, or highways."
+      "code": "T4.07",
+      "name": "Flood risk",
+      "domain": "Environmental and ecological",
+      "n": 6,
+      "conditional_upper_n": 7,
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
     },
     {
       "code": "T5.04",
       "name": "Exclusion / buffer zones",
       "domain": "Policy, risk, and regulatory",
-      "n": 9,
+      "n": 5,
+      "conditional_upper_n": 10,
       "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
     },
     {
       "code": "T1.07",
       "name": "Geology / Lithology",
       "domain": "Physical and topographic",
-      "n": 8,
+      "n": 5,
+      "conditional_upper_n": 6,
       "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
     },
     {
-      "code": "T1.09",
-      "name": "Proximity to water bodies",
-      "domain": "Physical and topographic",
-      "n": 8,
-      "boundary": "Geometric proximity to inland surface-water features."
-    },
-    {
-      "code": "T4.02",
-      "name": "Biodiversity / Habitat",
-      "domain": "Environmental and ecological",
-      "n": 7,
-      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
-    },
-    {
-      "code": "T1.04",
-      "name": "Drainage density",
-      "domain": "Physical and topographic",
-      "n": 7,
-      "boundary": "Concentration of mapped drainage channels within a defined area."
-    },
-    {
-      "code": "T1.06",
-      "name": "Floodplain",
-      "domain": "Physical and topographic",
-      "n": 7,
-      "boundary": "Land identified as part of a riverine or coastal floodplain."
-    },
-    {
-      "code": "T2.10",
-      "name": "Service coverage area",
-      "domain": "Infrastructural and accessibility",
-      "n": 7,
-      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
-    },
-    {
-      "code": "T1.01",
-      "name": "Aspect",
-      "domain": "Physical and topographic",
-      "n": 6,
-      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
-    },
-    {
-      "code": "T4.05",
-      "name": "Drought risk",
+      "code": "T4.09",
+      "name": "Landslide risk",
       "domain": "Environmental and ecological",
       "n": 5,
-      "boundary": "Exposure or susceptibility to drought or prolonged water shortage."
+      "conditional_upper_n": 6,
+      "boundary": "Potential for slope failure or landslide occurrence."
     },
     {
-      "code": "T3.10",
-      "name": "Poverty index",
-      "domain": "Socioeconomic and demand",
-      "n": 5,
-      "boundary": "Spatial indicator of poverty or socioeconomic deprivation."
-    },
-    {
-      "code": "T4.04",
-      "name": "Climate risk",
-      "domain": "Environmental and ecological",
-      "n": 4,
-      "boundary": "Composite or explicit risk associated with climate-related conditions."
-    },
-    {
-      "code": "T5.01",
-      "name": "Cultural heritage",
-      "domain": "Policy, risk, and regulatory",
-      "n": 4,
-      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
-    },
-    {
-      "code": "T2.06",
-      "name": "Distance to transit stops",
-      "domain": "Infrastructural and accessibility",
-      "n": 4,
-      "boundary": "Proximity to public-transport stops, stations, or entrances."
-    },
-    {
-      "code": "T3.03",
-      "name": "Employment / jobs",
-      "domain": "Socioeconomic and demand",
-      "n": 4,
-      "boundary": "Distribution or concentration of employment opportunities and workplaces."
-    },
-    {
-      "code": "T4.06",
-      "name": "Erosion risk",
-      "domain": "Environmental and ecological",
-      "n": 4,
-      "boundary": "Potential for soil or coastal erosion."
-    },
-    {
-      "code": "T4.08",
-      "name": "Green space proximity",
-      "domain": "Environmental and ecological",
-      "n": 4,
-      "boundary": "Proximity to parks, green areas, or open spaces."
-    },
-    {
-      "code": "T5.08",
-      "name": "Protected areas",
-      "domain": "Policy, risk, and regulatory",
-      "n": 4,
-      "boundary": "Legally or administratively protected environmental area."
-    },
-    {
-      "code": "T2.11",
-      "name": "Travel time / distance",
-      "domain": "Infrastructural and accessibility",
-      "n": 4,
-      "boundary": "Operational separation measured along a network or through estimated travel time."
-    },
-    {
-      "code": "T1.02",
-      "name": "Coastline proximity",
+      "code": "T1.11",
+      "name": "Soil type",
       "domain": "Physical and topographic",
-      "n": 3,
-      "boundary": "Geometric proximity to the coastline or marine edge."
+      "n": 4,
+      "conditional_upper_n": 4,
+      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
     },
     {
-      "code": "T3.04",
-      "name": "Hospital proximity",
-      "domain": "Socioeconomic and demand",
+      "code": "T2.02",
+      "name": "Distance to airports",
+      "domain": "Infrastructural and accessibility",
       "n": 3,
-      "boundary": "Proximity to hospitals or other health-care facilities."
-    },
-    {
-      "code": "T3.01",
-      "name": "Commercial density",
-      "domain": "Socioeconomic and demand",
-      "n": 2,
-      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
+      "conditional_upper_n": 3,
+      "boundary": "Proximity to airports or aviation facilities."
     },
     {
       "code": "T2.04",
       "name": "Distance to railways",
       "domain": "Infrastructural and accessibility",
-      "n": 2,
+      "n": 3,
+      "conditional_upper_n": 3,
       "boundary": "Proximity to railway infrastructure, including conventional rail or metro corridors where used."
     },
     {
-      "code": "T3.05",
-      "name": "Income level",
-      "domain": "Socioeconomic and demand",
-      "n": 2,
-      "boundary": "Income-related measure representing purchasing power or socioeconomic condition."
-    },
-    {
-      "code": "T5.07",
-      "name": "Planning policy",
-      "domain": "Policy, risk, and regulatory",
-      "n": 2,
-      "boundary": "Policy direction or planning designation guiding preferred development."
+      "code": "T2.07",
+      "name": "Distance to utilities",
+      "domain": "Infrastructural and accessibility",
+      "n": 3,
+      "conditional_upper_n": 3,
+      "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor."
     },
     {
       "code": "T3.11",
       "name": "School proximity",
       "domain": "Socioeconomic and demand",
-      "n": 2,
+      "n": 3,
+      "conditional_upper_n": 3,
       "boundary": "Proximity to schools or educational facilities."
     },
     {
-      "code": "T3.12",
-      "name": "Social vulnerability",
-      "domain": "Socioeconomic and demand",
+      "code": "T2.01",
+      "name": "Accessibility index",
+      "domain": "Infrastructural and accessibility",
       "n": 2,
-      "boundary": "Population characteristics associated with reduced capacity to access, respond, or adapt."
+      "conditional_upper_n": 2,
+      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
     },
     {
-      "code": "T4.15",
-      "name": "Wind conditions",
-      "domain": "Environmental and ecological",
+      "code": "T5.08",
+      "name": "Protected areas",
+      "domain": "Policy, risk, and regulatory",
       "n": 2,
-      "boundary": "Wind resource, exposure, or directional condition."
+      "conditional_upper_n": 2,
+      "boundary": "Legally or administratively protected environmental area."
     },
     {
-      "code": "T4.01",
-      "name": "Air quality / pollution",
-      "domain": "Environmental and ecological",
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "domain": "Infrastructural and accessibility",
+      "n": 2,
+      "conditional_upper_n": 2,
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
+    },
+    {
+      "code": "T2.11",
+      "name": "Travel time / distance",
+      "domain": "Infrastructural and accessibility",
+      "n": 2,
+      "conditional_upper_n": 2,
+      "boundary": "Operational separation measured along a network or through estimated travel time."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
       "n": 1,
-      "boundary": "Ambient air quality or pollution burden."
+      "conditional_upper_n": 6,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
     },
     {
       "code": "T2.03",
       "name": "Distance to power grid",
       "domain": "Infrastructural and accessibility",
       "n": 1,
+      "conditional_upper_n": 3,
       "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
     },
     {
-      "code": "T2.07",
-      "name": "Distance to utilities",
-      "domain": "Infrastructural and accessibility",
+      "code": "T1.04",
+      "name": "Drainage density",
+      "domain": "Physical and topographic",
       "n": 1,
-      "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor."
+      "conditional_upper_n": 1,
+      "boundary": "Concentration of mapped drainage channels within a defined area."
     },
     {
-      "code": "T5.03",
-      "name": "Environmental regulation",
+      "code": "T4.05",
+      "name": "Drought risk",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "conditional_upper_n": 1,
+      "boundary": "Exposure or susceptibility to drought or prolonged water shortage."
+    },
+    {
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "conditional_upper_n": 3,
+      "boundary": "Proximity to parks, green areas, or open spaces."
+    },
+    {
+      "code": "T5.07",
+      "name": "Planning policy",
       "domain": "Policy, risk, and regulatory",
       "n": 1,
-      "boundary": "Regulatory requirement governing environmental protection or permissible development."
+      "conditional_upper_n": 1,
+      "boundary": "Policy direction or planning designation guiding preferred development."
     },
     {
-      "code": "T3.06",
-      "name": "Land value / price",
+      "code": "T3.10",
+      "name": "Poverty index",
       "domain": "Socioeconomic and demand",
       "n": 1,
-      "boundary": "Monetary value or acquisition cost of land or property."
+      "conditional_upper_n": 1,
+      "boundary": "Spatial indicator of poverty or socioeconomic deprivation."
     },
     {
-      "code": "T4.13",
-      "name": "Solar radiation",
+      "code": "T4.15",
+      "name": "Wind conditions",
       "domain": "Environmental and ecological",
       "n": 1,
-      "boundary": "Availability or intensity of solar energy."
-    },
-    {
-      "code": "T4.14",
-      "name": "Temperature / Thermal",
-      "domain": "Environmental and ecological",
-      "n": 1,
-      "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance."
-    },
-    {
-      "code": "T5.09",
-      "name": "Zoning regulations",
-      "domain": "Policy, risk, and regulatory",
-      "n": 1,
-      "boundary": "Statutory zoning or land-use regulation defining permitted or prohibited uses."
+      "conditional_upper_n": 1,
+      "boundary": "Wind resource, exposure, or directional condition."
     }
   ],
   "method_signals": [
     {
       "signal": "AHP",
       "workflow_function": "Structured weight derivation",
-      "n": 18,
-      "rule": "Pairwise judgments were used to derive criterion weights."
+      "n": 20,
+      "rule": "Applied pairwise comparison weighting or decision calculation; naming AHP, generic expert scores or upstream reuse alone is insufficient."
     },
     {
       "signal": "Overlay/WLC",
       "workflow_function": "Comparative-criterion aggregation",
-      "n": 9,
-      "rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule."
+      "n": 19,
+      "rule": "Executed additive weighted overlay or weighted summation of suitability criteria; fuzzy gamma, TOPSIS, multiplicative WPM and Bayesian inference are distinct. Explicit implemented weighted overlay may be supported without a printed equation; vague layer combination alone is insufficient."
     },
     {
       "signal": "Fuzzy",
       "workflow_function": "Preference or uncertainty representation",
-      "n": 7,
-      "rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented."
-    },
-    {
-      "signal": "TOPSIS",
-      "workflow_function": "Alternative ranking",
       "n": 4,
-      "rule": "A finite alternative set was ranked by distance from ideal and undesirable solutions."
-    },
-    {
-      "signal": "Machine learning",
-      "workflow_function": "Predictive modeling",
-      "n": 2,
-      "rule": "A learned model estimated suitability, class membership, factor influence, or another spatial outcome."
+      "rule": "Executed fuzzy membership, fuzzy numbers, fuzzy inference or aggregation; describing AHP as fuzzy without an operation is insufficient."
     },
     {
       "signal": "BWM",
       "workflow_function": "Structured weight derivation",
       "n": 2,
-      "rule": "Weights were derived from comparisons with best and worst criteria."
+      "rule": "Applied best-worst criterion comparisons for weighting."
     },
     {
       "signal": "Entropy/MIF",
       "workflow_function": "Data-derived or hybrid weight derivation",
       "n": 1,
-      "rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights."
+      "rule": "Executed entropy or MIF weighting; other objective or expert weighting is not interchangeable."
+    },
+    {
+      "signal": "TOPSIS",
+      "workflow_function": "Alternative ranking",
+      "n": 1,
+      "rule": "Executed ideal-distance ranking or suitability scoring."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "n": 0,
+      "rule": "Applied network-based pairwise dependency weighting."
+    },
+    {
+      "signal": "CA/Markov",
+      "workflow_function": "Spatial simulation",
+      "n": 0,
+      "rule": "Executed cellular-automata or Markov change simulation; background citation alone excluded."
+    },
+    {
+      "signal": "Deep learning",
+      "workflow_function": "Predictive modeling",
+      "n": 0,
+      "rule": "Implemented deep model in decision construction or diagnostic surrogate; pretrained input-only product or unspecified ANN depth does not establish this family."
+    },
+    {
+      "signal": "ELECTRE",
+      "workflow_function": "Outranking",
+      "n": 0,
+      "rule": "Executed ELECTRE outranking or screening."
+    },
+    {
+      "signal": "FUCOM",
+      "workflow_function": "Consistency-controlled weight derivation",
+      "n": 0,
+      "rule": "Executed FUCOM weighting."
+    },
+    {
+      "signal": "Machine learning",
+      "workflow_function": "Predictive modeling",
+      "n": 0,
+      "rule": "Implemented learning in suitability, weighting, diagnostic surrogate, transition prediction or decision-relevant candidate allocation; input-only classification, conventional statistical fitting alone and cosmetic class bins not sufficient."
+    },
+    {
+      "signal": "PROMETHEE",
+      "workflow_function": "Outranking",
+      "n": 0,
+      "rule": "Executed PROMETHEE preference-flow outranking."
+    },
+    {
+      "signal": "SWARA",
+      "workflow_function": "Structured weight derivation",
+      "n": 0,
+      "rule": "Executed SWARA stepwise weighting."
+    },
+    {
+      "signal": "VIKOR",
+      "workflow_function": "Compromise ranking",
+      "n": 0,
+      "rule": "Executed compromise ranking."
+    },
+    {
+      "signal": "XAI",
+      "workflow_function": "Model explanation",
+      "n": 0,
+      "rule": "Implemented model-explanation procedure; ordinary feature importance for weighting alone is not standalone XAI."
     }
   ],
-  "observed_original_factor_labels": [
-    {
-      "label": "Proximity to main roads (PMR)",
-      "study_rows_with_signal": 17
-    },
-    {
-      "label": "slope",
-      "study_rows_with_signal": 13
-    },
-    {
-      "label": "river/stream",
-      "study_rows_with_signal": 10
-    },
-    {
-      "label": "elevation",
-      "study_rows_with_signal": 9
-    },
-    {
-      "label": "faultline",
-      "study_rows_with_signal": 8
-    },
-    {
-      "label": "LULC",
-      "study_rows_with_signal": 8
-    },
-    {
-      "label": "health and treatment center",
-      "study_rows_with_signal": 7
-    },
-    {
-      "label": "High population density (HPD)",
-      "study_rows_with_signal": 6
-    },
-    {
-      "label": "Distance from existing fire stations (DEF)",
-      "study_rows_with_signal": 5
-    },
-    {
-      "label": "lithology (rock type)",
-      "study_rows_with_signal": 5
-    },
-    {
-      "label": "Distance to earthquake risk (DER)",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "precipitation",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "settlements area",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "airport",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "educational services / school",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "landslide",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "police center",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": ": Arias intensity",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "commercial centers",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Density of hazardous material facilities (DHM)",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Distance to water sources",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "gas sation",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "hospital",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Hydrolithological formations",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "industrial area",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Moment magnitude",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "multi storey building",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "railway",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "soil drainage",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "soil texture",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "soil type",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Wooden building density (WBD)",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Accessibility to shelter",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "accident density",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "aftershocks",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "aqueducts",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "border",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "building age",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "building collapse",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "building height",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Camp living area",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "CDC",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "city center",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "clean water",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "construction status",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "destructive potentiality",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "diplomatic area",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "disaster affected population",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Distance to forest",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Distance to tourism attractiveness sites",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Distance to war and conflict zones",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Distance to windy areas",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Drought danger",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "electricity",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "exposure to cyclones & storm surges",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Flood risk",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "flora",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Fundamental Frequency (FF)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "gasline",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "green and open spaces",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "growth center",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "hotels",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "infrastructure utilities (( water, sewage, electric(",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "junction degree",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Location of shelter relative to flood-prone areas",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "medical resources",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "metro lines",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Occupancy",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Peak Ground Acceleration (PGA)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "potential landing pads",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "powerline",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "protected areas",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Proximity to poverty density regions",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Proximity to seaports",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "residential area capacity",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "road direction",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "road width",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Sand beaches",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Sediment Strength (SS)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Sediment Thickness (ST)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Seismic Vulnerability Index (Kg)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Site Amplification (SA)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "soil depth",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "sport places",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "springs",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "temporary housing",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "transportation hubs",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "vacant land",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "worn texture",
-      "study_rows_with_signal": 1
-    }
-  ],
-  "observed_method_labels": [
-    {
-      "label": "GIS",
-      "study_rows_with_signal": 21
-    },
-    {
-      "label": "WLC",
-      "study_rows_with_signal": 20
-    },
-    {
-      "label": "AHP",
-      "study_rows_with_signal": 15
-    },
-    {
-      "label": "FAHP",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "BWM",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Entropy",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "IAHP",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "OWA",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "SAW",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "TOPSIS",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "WSM",
-      "study_rows_with_signal": 1
-    }
-  ],
+  "observed_original_factor_labels": [],
+  "observed_method_labels": [],
   "study_locations": [
-    "Gaziantep, Turkey",
-    "Istanbul, Turkey",
     "Kathmandu, Nepal",
+    "Xerias Basin, Greece",
+    "Peneus River Basin, Greece",
     "Istanbul, Turkey",
-    "Sukabumi, Indonesia",
-    "Tehran (Region 1), Iran",
-    "Palembang, Indonesia",
-    "Barguna, Bangladesh",
-    "Wenchuan, China",
-    "Hulu Terengganu, Malaysia",
-    "Peneus River Basin (nearest city: Pyrgos), Greece",
+    "Istanbul, Turkey",
     "Riyadh, Saudi Arabia",
-    "Tokat, Turkey",
-    "Uşak, Turkey",
-    "Yanbu’ al-Bahr, Saudi Arabia",
-    "Peloponnese Region, Greece",
-    "National scale, Kenya",
-    "Kigali (Nyarugenge District), Rwanda",
-    "Xerias Basin (near Corinth), Greece",
+    "Peloponnese, Greece",
+    "Sukabumi Regency, Indonesia",
+    "Gaziantep, Turkey",
+    "Wenchuan, China",
+    "Yanbu al-Bahr, Saudi Arabia",
+    "Kenya (national)",
     "Tehran, Iran",
-    "Higashihiroshima (Saijō District), Japan"
+    "Palembang, Indonesia",
+    "Hulu Terengganu, Malaysia",
+    "Tokat, Turkey",
+    "Barguna District, Bangladesh",
+    "Nyarugenge District, Kigali, Rwanda",
+    "Saijo, Higashihiroshima, Japan",
+    "Usak, Turkey",
+    "Tehran Region 1, Iran"
   ],
-  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+  "boundary": "Documented prevalence is conditional on this corpus and sector, not importance, necessity, or a weight. Uncertain mappings are not established absences.",
+  "legacy_label_note": "Raw lexical labels omitted from current profiles; not audited implementation evidence."
 }

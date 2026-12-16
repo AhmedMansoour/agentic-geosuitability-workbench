@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.47322934760668,
+          37.32613801520928
+        ]
+      },
+      "properties": {
+        "id": "F1",
+        "state": "initial",
+        "TAZ": "2337",
+        "CNIM2": 2.23543435265804,
+        "ev_no_2mi": 32.791863853963,
+        "ev_no_walk": 1.042373276549853,
+        "score": 0.6950896120652834,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.45913068621145,
+          37.33069119912588
+        ]
+      },
+      "properties": {
+        "id": "F2",
+        "state": "initial",
+        "TAZ": "2336",
+        "CNIM2": 0.358571164699621,
+        "ev_no_2mi": 35.143342192676926,
+        "ev_no_walk": 1.01767712024688,
+        "score": 0.6834531026457801,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.47053033750964,
+          37.34638969201561
+        ]
+      },
+      "properties": {
+        "id": "F3",
+        "state": "initial",
+        "TAZ": "2342",
+        "CNIM2": -0.27953510812773,
+        "ev_no_2mi": 26.77602188536401,
+        "ev_no_walk": 1.690966764170335,
+        "score": 0.6450385995860469,
+        "screening_eligible": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.45073515070315,
+          37.3442172382935
+        ]
+      },
+      "properties": {
+        "id": "F4",
+        "state": "initial",
+        "TAZ": "2335",
+        "CNIM2": 0.120471685756856,
+        "ev_no_2mi": 37.279425484958026,
+        "ev_no_walk": 0.448493146019647,
+        "score": 0.6254029075142777,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.44768242222928,
+          37.30599575415566
+        ]
+      },
+      "properties": {
+        "id": "F5",
+        "state": "initial",
+        "TAZ": "2331",
+        "CNIM2": 4.76151948364912,
+        "ev_no_2mi": 20.63723255908623,
+        "ev_no_walk": 1.178677086361772,
+        "score": 0.5933589671184455,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.45913068621145,
+          37.33069119912588
+        ]
+      },
+      "properties": {
+        "id": "C1",
+        "state": "revised",
+        "TAZ": "2336",
+        "CNIM2": 0.358571164699621,
+        "ev_no_2mi": 35.143342192676926,
+        "ev_no_walk": 1.01767712024688,
+        "score": 0.8404399817343013,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.47322934760668,
+          37.32613801520928
+        ]
+      },
+      "properties": {
+        "id": "C2",
+        "state": "revised",
+        "TAZ": "2337",
+        "CNIM2": 2.23543435265804,
+        "ev_no_2mi": 32.791863853963,
+        "ev_no_walk": 1.042373276549853,
+        "score": 0.8006674329763982,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.45073515070315,
+          37.3442172382935
+        ]
+      },
+      "properties": {
+        "id": "C3",
+        "state": "revised",
+        "TAZ": "2335",
+        "CNIM2": 0.120471685756856,
+        "ev_no_2mi": 37.279425484958026,
+        "ev_no_walk": 0.448493146019647,
+        "score": 0.7795686507013693,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.43652765707644,
+          37.330776183188675
+        ]
+      },
+      "properties": {
+        "id": "C4",
+        "state": "revised",
+        "TAZ": "2336",
+        "CNIM2": 0.358571164699621,
+        "ev_no_2mi": 24.334515258665846,
+        "ev_no_walk": 1.330489480545745,
+        "score": 0.6929784868849258,
+        "screening_eligible": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.45906228342902,
+          37.31944645783848
+        ]
+      },
+      "properties": {
+        "id": "C5",
+        "state": "revised",
+        "TAZ": "2336",
+        "CNIM2": 0.358571164699621,
+        "ev_no_2mi": 26.93848021199673,
+        "ev_no_walk": 0.875791753569463,
+        "score": 0.6612040062092922,
+        "screening_eligible": true
+      }
+    }
+  ]
+}

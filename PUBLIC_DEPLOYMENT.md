@@ -1,18 +1,19 @@
-# Public UI/private source deployment checklist — v1.0.0
+# Public release checklist — v1.1.0rc8
 
-- Keep this code repository private.
-- Deploy behind HTTPS.
-- Confirm `MAX_UPLOAD_MB`, accepted file types, ZIP expansion limits, and host-level request-body limits.
-- Confirm that project reads, writes, execution, deletion, and artifact downloads require the session-specific project token.
-- Never log request bodies or persist AI API keys; verify that page reload clears any entered key.
-- Confirm endpoint limits for project creation, uploads, AI inference, geocoding, open-data retrieval, and deterministic execution.
-- Confirm automatic deletion after `PROJECT_TTL_HOURS` and test the user-triggered session deletion control.
-- Display the application version and research-use notice.
-- Provide the Merced demonstration as a locked reproducibility case through `/paper-case` and `/?mode=merced`.
-- Preserve human confirmation gates for factor roles, constraints, weights, categorical mappings, and final decisions.
-- Disable arbitrary custom and local AI endpoints unless explicit host allowlisting is configured.
-- Verify Nominatim throttling, caching, application identification, and visible OpenStreetMap attribution.
-- Set `ALLOWED_HOSTS` to the final application hostname.
-- Set `FORWARDED_ALLOW_IPS` to the actual reverse-proxy addresses. Use `*` only when the container is network-isolated behind a proxy that strips untrusted forwarding headers.
-- Verify the health endpoint, security headers, private-repository connection, HTTPS certificate, monitoring, memory limits, and restart behavior.
-- Keep the final public URL out of the manuscript until both the general user workflow and Merced workflow pass release testing.
+## Before publishing source
+- Confirm copyright ownership and author approval of the repository contents and choose the software license; retain third-party notices.
+- Confirm redistribution terms for bundled California Energy Commission inputs and figure assets. If terms do not allow redistribution, replace the relevant assets with documented download/reconstruction instructions and retest.
+- Publish only a reviewed source candidate. Exclude credentials, environment files, project storage, source PDFs, reviewer correspondence, private evidence and internal logs. Keep the production deployment configuration separate.
+- Verify scientific assets against the approved knowledge and Merced reference checksums. Run the tests on the target environment.
+
+## Before enabling hosted use
+- Use HTTPS and a single app worker behind a trusted reverse proxy. Configure `ALLOWED_HOSTS` and `FORWARDED_ALLOW_IPS` explicitly. Set memory, CPU, disk, request-size, concurrency, and outbound-network limits at the host. Do not log request bodies or secrets.
+- Use approved provider endpoints only; custom endpoints remain disabled. Confirm project isolation, expiration and deletion, protected output downloads, and key handling.
+- Confirm the exact software version, map attribution, knowledge endpoints and the general and Merced workflows. Verify browser operation at desktop and mobile widths, including loading, invalid-input feedback, binding acceptance and stale-result invalidation. Test with an anonymous browser and, separately, a clean installation from the public repository.
+- Validate actual Nominatim and Overpass access, optional provider inference (with authorized test credentials), HTTP headers, rate limits, HTTPS certificate and restart behavior.
+- Use `hosted_readonly_probe.py` for the public HTTP probe, then perform full browser tasks. A health check alone does not establish operational usability.
+- Cite only the verified permanent repository and application URLs in the manuscript and responses. Do not claim formal practitioner usability validation from software checks.
+
+## Repository import
+
+Import the reviewed snapshot into a new private staging repository with a single initial commit. Do not force-push or expose the old deployment repository history. Run the `Release validation` workflow and review the resulting desktop/mobile screenshots before authorizing a public release. The existing private license must be replaced with a copyright-holder-approved public distribution license if public reuse is intended.

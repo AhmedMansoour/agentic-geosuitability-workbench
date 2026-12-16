@@ -1,0 +1,30 @@
+{
+  "source": "Pass12 independently checked local reconstruction",
+  "run_hash": "30d89fc26f1b3071",
+  "input_sha256": {
+    "sb1000.geojson": "d5ce4746b386f96e4c2a405d65f5b9e2060183378e512a8f14e3e04f2209295e",
+    "edge.geojson": "9cc9bc75c747530d0cfe1fcf10049fdd93d989f064b4e8fc4709edb3f4df52cb",
+    "prototype_sites.geojson": "08f32eeb3697293db824693a560fa1a3514bf160001868214c94eef176390a54",
+    "published_metrics.csv": "31a55261776e221d655fb46f36bd3c496a8f3c694215825fa4e373070866b1f6"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "shapely": "2.1.2",
+    "pyproj": "3.7.2",
+    "scipy": "1.17.0",
+    "geopandas": "1.1.2"
+  },
+  "grid": {
+    "size": 250,
+    "offset_x": 0,
+    "offset_y": 0,
+    "joined_rows": 1566,
+    "missing": 42,
+    "ambiguous_centers": 0,
+    "complete": 1524,
+    "negative": 77
+  },
+  "interpretation": "Scripted controlled decision states. Historic assets retained separately. Euclidean centroid allocation; screening is not grid approval; ties and environment may affect exact site selection."
+}

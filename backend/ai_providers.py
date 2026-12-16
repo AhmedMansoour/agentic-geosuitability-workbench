@@ -37,20 +37,20 @@ async def complete(provider:str, model:str, api_key:str|None, prompt:str, base_u
             if not api_key: raise AIProviderError('OpenAI API key is required.')
             if not model: raise AIProviderError('Enter an OpenAI model name in AI Settings.')
             r=await client.post('https://api.openai.com/v1/responses',headers={'Authorization':f'Bearer {api_key}','Content-Type':'application/json'},json={'model':model,'input':prompt,'max_output_tokens':max_tokens})
-            if r.status_code>=400: raise AIProviderError(f'OpenAI error {r.status_code}: {r.text[:700]}')
+            if r.status_code>=400: raise AIProviderError(f'OpenAI error {r.status_code}: check the model, credentials, or provider limits.')
             return _extract_openai_responses(r.json())
         if provider=='anthropic':
             if not api_key: raise AIProviderError('Anthropic API key is required.')
             if not model: raise AIProviderError('Enter an Anthropic model name in AI Settings.')
             r=await client.post('https://api.anthropic.com/v1/messages',headers={'x-api-key':api_key,'anthropic-version':'2023-06-01','content-type':'application/json'},json={'model':model,'max_tokens':max_tokens,'messages':[{'role':'user','content':prompt}]})
-            if r.status_code>=400: raise AIProviderError(f'Anthropic error {r.status_code}: {r.text[:700]}')
+            if r.status_code>=400: raise AIProviderError(f'Anthropic error {r.status_code}: check the model, credentials, or provider limits.')
             return '\n'.join(x.get('text','') for x in r.json().get('content',[]) if x.get('type')=='text').strip()
         if provider=='gemini':
             if not api_key: raise AIProviderError('Google Gemini API key is required.')
             if not model: raise AIProviderError('Enter a Gemini model name in AI Settings.')
-            url=f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}'
-            r=await client.post(url,json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'maxOutputTokens':max_tokens}})
-            if r.status_code>=400: raise AIProviderError(f'Gemini error {r.status_code}: {r.text[:700]}')
+            url=f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
+            r=await client.post(url,headers={'x-goog-api-key':api_key},json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'maxOutputTokens':max_tokens}})
+            if r.status_code>=400: raise AIProviderError(f'Gemini error {r.status_code}: check the model, credentials, or provider limits.')
             parts=[]
             for c in r.json().get('candidates',[]):
                 for p in c.get('content',{}).get('parts',[]):
@@ -60,13 +60,13 @@ async def complete(provider:str, model:str, api_key:str|None, prompt:str, base_u
             if not api_key: raise AIProviderError('OpenRouter API key is required.')
             if not model: raise AIProviderError('Enter an OpenRouter model name in AI Settings.')
             r=await client.post('https://openrouter.ai/api/v1/chat/completions',headers={'Authorization':f'Bearer {api_key}','Content-Type':'application/json'},json={'model':model,'messages':[{'role':'user','content':prompt}],'max_tokens':max_tokens})
-            if r.status_code>=400: raise AIProviderError(f'OpenRouter error {r.status_code}: {r.text[:700]}')
+            if r.status_code>=400: raise AIProviderError(f'OpenRouter error {r.status_code}: check the model, credentials, or provider limits.')
             return r.json()['choices'][0]['message']['content'].strip()
         if provider=='ollama':
             url=_approved_custom_url(base_url)+'/api/generate'
             if not model: raise AIProviderError('Enter the installed Ollama model name.')
             r=await client.post(url,json={'model':model,'prompt':prompt,'stream':False})
-            if r.status_code>=400: raise AIProviderError(f'Ollama error {r.status_code}: {r.text[:700]}')
+            if r.status_code>=400: raise AIProviderError(f'Ollama error {r.status_code}: check the model, credentials, or provider limits.')
             return r.json().get('response','').strip()
         if provider=='custom':
             base_url=_approved_custom_url(base_url)
@@ -76,6 +76,6 @@ async def complete(provider:str, model:str, api_key:str|None, prompt:str, base_u
             url=base_url
             if not url.endswith('/chat/completions'): url+='/chat/completions'
             r=await client.post(url,headers=headers,json={'model':model,'messages':[{'role':'user','content':prompt}],'max_tokens':max_tokens})
-            if r.status_code>=400: raise AIProviderError(f'Custom provider error {r.status_code}: {r.text[:700]}')
+            if r.status_code>=400: raise AIProviderError(f'Custom provider error {r.status_code}: check the model, credentials, or provider limits.')
             return r.json()['choices'][0]['message']['content'].strip()
         raise AIProviderError(f'Unsupported provider: {provider}')

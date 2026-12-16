@@ -4,22 +4,18 @@
   "study_count": 17,
   "review_studies": [
     {
-      "key": "departmentof2024factors",
+      "key": "guler2020suitable",
       "sector": "EV_charging",
       "sector_short": "EV",
-      "year": 2024,
-      "first_author": "Department of Mechanical Engineering, Faculty of Engineering, Thammasat School of Engineering, Thammasat University, 12120, Thailand.",
-      "title": "Suitability Factors for Electric Vehicle Charging Stations using Analytic Hierarchy Process: A Case Study in Chonburi Thailand",
-      "n_factors": 10
-    },
-    {
-      "key": "elomiya2024hybrid",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2024,
-      "first_author": "Elomiya",
-      "title": "A hybrid suitability mapping model integrating GIS, machine learning, and multi-criteria decision analytics for optimizing service quality of electric vehicle charging stations",
-      "n_factors": 30
+      "year": 2020,
+      "first_author": "Guler",
+      "title": "Suitable location selection for the electric vehicle fast charging station with AHP and fuzzy AHP methods using GiS",
+      "doi": "10.1080/19475683.2020.1737226",
+      "n_factors": 8,
+      "n_methods": 4,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
     },
     {
       "key": "ghosh2021hexagonal",
@@ -28,25 +24,12 @@
       "year": 2021,
       "first_author": "Ghosh",
       "title": "Application of Hexagonal Fuzzy MCDM Methodology for Site Selection of Electric Vehicle Charging Station",
-      "n_factors": 15
-    },
-    {
-      "key": "guler2020suitable",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2020,
-      "first_author": "Guler",
-      "title": "Suitable location selection for the electric vehicle fast charging station with AHP and fuzzy AHP methods using GIS",
-      "n_factors": 8
-    },
-    {
-      "key": "haticegokler2024electric",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2024,
-      "first_author": "Hatice Gökler",
-      "title": "Optimal site selection for electric vehicle charging stations: Analysis with hybrid FUCOM and geographic information systems",
-      "n_factors": 19
+      "doi": "10.3390/math9040393",
+      "n_factors": 6,
+      "n_methods": 3,
+      "location": "Howrah, India",
+      "geographic_group": "India",
+      "source_identity_status": "verified"
     },
     {
       "key": "kaya2021developmen",
@@ -54,89 +37,13 @@
       "sector_short": "EV",
       "year": 2021,
       "first_author": "Kaya",
-      "title": "The Development of Decarbonisation Strategies: A Three-Step Methodology for the Suitable Analysis of Current EVCS Locations Applied to Istanbul, Turkey",
-      "n_factors": 15
-    },
-    {
-      "key": "kaya2022electric",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2022,
-      "first_author": "Kaya",
-      "title": "Electric car sharing stations site selection from the perspective of sustainability: A GIS-based multi-criteria decision making approach",
-      "n_factors": 12
-    },
-    {
-      "key": "kazempour2025geospatial",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2025,
-      "first_author": "Kazempour",
-      "title": "GIS-based geospatial analysis for identifying optimal locations of residential on-street electric vehicle charging points in Birmingham, UK",
-      "n_factors": 20
-    },
-    {
-      "key": "khalife2022public",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2022,
-      "first_author": "Khalife",
-      "title": "Optimizing Public Charging: An Integrated Approach Based on GIS and Multi-Criteria Decision Analysis",
-      "n_factors": 12
-    },
-    {
-      "key": "mahdy2022optimise",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2022,
-      "first_author": "Mahdy",
-      "title": "Multi Criteria Decision Analysis to Optimise Siting of Electric Vehicle Charging Points—Case Study Winchester District, UK",
-      "n_factors": 14
-    },
-    {
-      "key": "momin2025siting",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2025,
-      "first_author": "Momin",
-      "title": "Application of multi-criteria decision analysis for optimal siting of electric vehicle charging stations in Oklahoma",
-      "n_factors": 23
-    },
-    {
-      "key": "rane2023mif",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2023,
-      "first_author": "Rane",
-      "title": "An integrated GIS, MIF, and TOPSIS approach for appraising electric vehicle charging station suitability zones in Mumbai, India",
-      "n_factors": 27
-    },
-    {
-      "key": "rashmitha2024novel",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2024,
-      "first_author": "Rashmitha",
-      "title": "A novel multi-criteria framework for selecting optimal sites for electric vehicle charging stations from a sustainable perspective: evidence from India",
-      "n_factors": 14
-    },
-    {
-      "key": "razeghi2024strategic",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2024,
-      "first_author": "Razeghi",
-      "title": "Strategic deployment of GIS-optimized solar charging stations for electric vehicles: A multi-criteria decision-making approach",
-      "n_factors": 3
-    },
-    {
-      "key": "szterlikgrzy2023assessing",
-      "sector": "EV_charging",
-      "sector_short": "EV",
-      "year": 2023,
-      "first_author": "Szterlik-Grzybek",
-      "title": "Assessing of the possibility of locating electric car charging stations using Fuzzy AHP and GIS - the case of Łódź, Poland",
-      "n_factors": 5
+      "title": "The Development of Decarbonisation Strategies: A Three-Step Methodology for the Suitable Analysis of Current EVCS Locations Applied to istanbul, Turkey",
+      "doi": "10.3390/en14102756",
+      "n_factors": 8,
+      "n_methods": 3,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
     },
     {
       "key": "zhou2021geographic",
@@ -145,7 +52,54 @@
       "year": 2021,
       "first_author": "Zhou",
       "title": "Geographic information big data-driven two-stage optimization model for location decision of hydrogen refueling stations: An empirical study in China",
-      "n_factors": 7
+      "doi": "10.1016/j.energy.2021.120330",
+      "n_factors": 8,
+      "n_methods": 4,
+      "location": "Weifang, China",
+      "geographic_group": "China",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "kaya2022electric",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Kaya",
+      "title": "Electric car sharing stations site selection from the perspective of sustainability: A GiS-based multi-criteria decision making approach",
+      "doi": "10.1016/j.seta.2022.102026",
+      "n_factors": 6,
+      "n_methods": 4,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "khalife2022public",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Khalife",
+      "title": "Optimizing Public Charging: An integrated Approach Based on GiS and Multi-Criteria Decision Analysis",
+      "doi": "10.3390/wevj13080131",
+      "n_factors": 11,
+      "n_methods": 3,
+      "location": "Bottrop, Germany",
+      "geographic_group": "Germany",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "mahdy2022optimise",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2022,
+      "first_author": "Mahdy",
+      "title": "Multi Criteria Decision Analysis to Optimise Siting of Electric Vehicle Charging Points---Case Study Winchester District, UK",
+      "doi": "10.3390/en15072497",
+      "n_factors": 5,
+      "n_methods": 1,
+      "location": "Winchester District, UK",
+      "geographic_group": "UK",
+      "source_identity_status": "verified"
     },
     {
       "key": "zhou2022three",
@@ -154,239 +108,283 @@
       "year": 2022,
       "first_author": "Zhou",
       "title": "A three-stage geospatial multi-criteria optimization model for location identification of integrated energy service stations from macro market to micro site",
-      "n_factors": 8
+      "doi": "10.1016/j.enconman.2022.115773",
+      "n_factors": 10,
+      "n_methods": 4,
+      "location": "Beijing, China",
+      "geographic_group": "China",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "rane2023mif",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2023,
+      "first_author": "Rane",
+      "title": "An integrated GiS, MiF, and TOPSiS approach for appraising electric vehicle charging station suitability zones in Mumbai, india",
+      "doi": "10.1016/j.scs.2023.104717",
+      "n_factors": 7,
+      "n_methods": 3,
+      "location": "Mumbai, India",
+      "geographic_group": "India",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "szterlikgrzy2023assessing",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2023,
+      "first_author": "Szterlik-Grzybek",
+      "title": "Assessing of the possibility of locating electric car charging stations using Fuzzy AHP and GiS - the case of Ł{\\'O}dź, Poland",
+      "doi": "10.34659/eis.2023.84.1.540",
+      "n_factors": 4,
+      "n_methods": 2,
+      "location": "Łódź, Poland",
+      "geographic_group": "Poland",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "departmentof2024factors",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Janchomphu",
+      "title": "Suitability Factors for Electric Vehicle Charging Stations using Analytic Hierarchy Process: A Case Study in Chonburi Thailand",
+      "doi": "10.30919/es1110",
+      "n_factors": 7,
+      "n_methods": 1,
+      "location": "Chonburi, Thailand",
+      "geographic_group": "Thailand",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "elomiya2024hybrid",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Elomiya",
+      "title": "A hybrid suitability mapping model integrating GiS, machine learning, and multi-criteria decision analytics for optimizing service quality of electric vehicle charging stations",
+      "doi": "10.1016/j.scs.2024.105397",
+      "n_factors": 11,
+      "n_methods": 5,
+      "location": "Prague, Czech Republic",
+      "geographic_group": "Czech Republic",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "haticegokler2024electric",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "G{\\\"o}kler",
+      "title": "Optimal site selection for electric vehicle charging stations: Analysis with hybrid FUCOM and geographic information systems",
+      "doi": "10.1016/j.energy.2024.132659",
+      "n_factors": 8,
+      "n_methods": 4,
+      "location": "Istanbul, Turkey",
+      "geographic_group": "Turkey",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "rashmitha2024novel",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Rashmitha",
+      "title": "A novel multi-criteria framework for selecting optimal sites for electric vehicle charging stations from a sustainable perspective: evidence from india",
+      "doi": "10.1007/s10668-024-05746-4",
+      "n_factors": 9,
+      "n_methods": 3,
+      "location": "Hanamkonda, Telangana, India",
+      "geographic_group": "India",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "razeghi2024strategic",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2024,
+      "first_author": "Razeghi",
+      "title": "Strategic deployment of GiS-optimized solar charging stations for electric vehicles: A multi-criteria decision-making approach",
+      "doi": "10.1016/j.ecmx.2024.100712",
+      "n_factors": 12,
+      "n_methods": 2,
+      "location": "Khuzestan Province, Iran",
+      "geographic_group": "Iran",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "kazempour2025geospatial",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2025,
+      "first_author": "Kazempour",
+      "title": "GiS-based geospatial analysis for identifying optimal locations of residential on-street electric vehicle charging points in Birmingham, UK",
+      "doi": "10.1016/j.scs.2024.105988",
+      "n_factors": 6,
+      "n_methods": 2,
+      "location": "Birmingham, UK",
+      "geographic_group": "UK",
+      "source_identity_status": "verified"
+    },
+    {
+      "key": "momin2025siting",
+      "sector": "EV_charging",
+      "sector_short": "EV",
+      "year": 2025,
+      "first_author": "Momin",
+      "title": "Application of multi-criteria decision analysis for optimal siting of electric vehicle charging stations in Oklahoma",
+      "doi": "10.1016/j.treng.2025.100325",
+      "n_factors": 7,
+      "n_methods": 3,
+      "location": "Oklahoma, USA",
+      "geographic_group": "USA",
+      "source_identity_status": "verified"
     }
   ],
   "top_harmonized_factors": [
     {
-      "code": "T3.08",
-      "name": "Population count",
-      "domain": "Socioeconomic and demand",
-      "n": 16,
-      "boundary": "Absolute count of residents or people within the spatial unit."
+      "code": "T2.05",
+      "name": "Distance to roads",
+      "domain": "Infrastructural and accessibility",
+      "n": 14,
+      "conditional_upper_n": 14,
+      "boundary": "Geometric proximity to roads, streets, or highways."
     },
     {
-      "code": "T4.03",
-      "name": "Carbon emissions",
-      "domain": "Environmental and ecological",
-      "n": 13,
-      "boundary": "Existing or anticipated greenhouse-gas emissions associated with locations or activities."
+      "code": "T2.08",
+      "name": "Parking availability",
+      "domain": "Infrastructural and accessibility",
+      "n": 14,
+      "conditional_upper_n": 16,
+      "boundary": "Availability, capacity, or prevalence of parking provision."
     },
     {
       "code": "T3.09",
       "name": "Population density",
       "domain": "Socioeconomic and demand",
-      "n": 13,
+      "n": 10,
+      "conditional_upper_n": 12,
       "boundary": "Population concentration per unit area."
-    },
-    {
-      "code": "T4.01",
-      "name": "Air quality / pollution",
-      "domain": "Environmental and ecological",
-      "n": 11,
-      "boundary": "Ambient air quality or pollution burden."
-    },
-    {
-      "code": "T2.10",
-      "name": "Service coverage area",
-      "domain": "Infrastructural and accessibility",
-      "n": 11,
-      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
     },
     {
       "code": "T1.10",
       "name": "Slope",
       "domain": "Physical and topographic",
-      "n": 11,
+      "n": 9,
+      "conditional_upper_n": 9,
       "boundary": "Terrain steepness represented in degrees, percentage, or classes."
-    },
-    {
-      "code": "T2.01",
-      "name": "Accessibility index",
-      "domain": "Infrastructural and accessibility",
-      "n": 10,
-      "boundary": "Composite or indexed representation of access to destinations, networks, or services."
     },
     {
       "code": "T2.03",
       "name": "Distance to power grid",
       "domain": "Infrastructural and accessibility",
-      "n": 10,
+      "n": 7,
+      "conditional_upper_n": 7,
       "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
-    },
-    {
-      "code": "T3.02",
-      "name": "Demand density",
-      "domain": "Socioeconomic and demand",
-      "n": 9,
-      "boundary": "Spatial concentration of expected users, trips, service needs, or facility demand."
-    },
-    {
-      "code": "T4.08",
-      "name": "Green space proximity",
-      "domain": "Environmental and ecological",
-      "n": 9,
-      "boundary": "Proximity to parks, green areas, or open spaces."
-    },
-    {
-      "code": "T1.08",
-      "name": "Land use / Land cover",
-      "domain": "Physical and topographic",
-      "n": 9,
-      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
-    },
-    {
-      "code": "T1.01",
-      "name": "Aspect",
-      "domain": "Physical and topographic",
-      "n": 8,
-      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
-    },
-    {
-      "code": "T2.06",
-      "name": "Distance to transit stops",
-      "domain": "Infrastructural and accessibility",
-      "n": 8,
-      "boundary": "Proximity to public-transport stops, stations, or entrances."
     },
     {
       "code": "T1.09",
       "name": "Proximity to water bodies",
       "domain": "Physical and topographic",
       "n": 7,
+      "conditional_upper_n": 7,
       "boundary": "Geometric proximity to inland surface-water features."
     },
     {
-      "code": "T2.05",
-      "name": "Distance to roads",
+      "code": "T2.06",
+      "name": "Distance to transit stops",
       "domain": "Infrastructural and accessibility",
       "n": 6,
-      "boundary": "Geometric proximity to roads, streets, or highways."
+      "conditional_upper_n": 7,
+      "boundary": "Proximity to public-transport stops, stations, or entrances."
     },
     {
-      "code": "T4.11",
-      "name": "Noise level",
-      "domain": "Environmental and ecological",
+      "code": "T3.05",
+      "name": "Income level",
+      "domain": "Socioeconomic and demand",
       "n": 6,
-      "boundary": "Existing or anticipated environmental noise."
+      "conditional_upper_n": 7,
+      "boundary": "Income-related measure representing purchasing power or socioeconomic condition."
     },
     {
-      "code": "T2.08",
-      "name": "Parking availability",
-      "domain": "Infrastructural and accessibility",
+      "code": "T3.08",
+      "name": "Population count",
+      "domain": "Socioeconomic and demand",
       "n": 6,
-      "boundary": "Availability, capacity, or prevalence of parking provision."
-    },
-    {
-      "code": "T3.01",
-      "name": "Commercial density",
-      "domain": "Socioeconomic and demand",
-      "n": 5,
-      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
-    },
-    {
-      "code": "T3.03",
-      "name": "Employment / jobs",
-      "domain": "Socioeconomic and demand",
-      "n": 5,
-      "boundary": "Distribution or concentration of employment opportunities and workplaces."
-    },
-    {
-      "code": "T3.06",
-      "name": "Land value / price",
-      "domain": "Socioeconomic and demand",
-      "n": 5,
-      "boundary": "Monetary value or acquisition cost of land or property."
-    },
-    {
-      "code": "T4.09",
-      "name": "Landslide risk",
-      "domain": "Environmental and ecological",
-      "n": 5,
-      "boundary": "Potential for slope failure or landslide occurrence."
-    },
-    {
-      "code": "T4.13",
-      "name": "Solar radiation",
-      "domain": "Environmental and ecological",
-      "n": 5,
-      "boundary": "Availability or intensity of solar energy."
-    },
-    {
-      "code": "T2.11",
-      "name": "Travel time / distance",
-      "domain": "Infrastructural and accessibility",
-      "n": 5,
-      "boundary": "Operational separation measured along a network or through estimated travel time."
-    },
-    {
-      "code": "T1.05",
-      "name": "Elevation / DEM",
-      "domain": "Physical and topographic",
-      "n": 4,
-      "boundary": "Ground height represented directly or through a digital elevation model."
-    },
-    {
-      "code": "T4.07",
-      "name": "Flood risk",
-      "domain": "Environmental and ecological",
-      "n": 4,
-      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
+      "conditional_upper_n": 6,
+      "boundary": "Absolute count of residents or people within the spatial unit."
     },
     {
       "code": "T5.04",
       "name": "Exclusion / buffer zones",
       "domain": "Policy, risk, and regulatory",
-      "n": 3,
+      "n": 5,
+      "conditional_upper_n": 6,
       "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
     },
     {
-      "code": "T3.07",
-      "name": "Migration / growth rate",
+      "code": "T4.08",
+      "name": "Green space proximity",
+      "domain": "Environmental and ecological",
+      "n": 5,
+      "conditional_upper_n": 6,
+      "boundary": "Proximity to parks, green areas, or open spaces."
+    },
+    {
+      "code": "T4.01",
+      "name": "Air quality / pollution",
+      "domain": "Environmental and ecological",
+      "n": 4,
+      "conditional_upper_n": 5,
+      "boundary": "Ambient air quality or pollution burden."
+    },
+    {
+      "code": "T1.08",
+      "name": "Land use / Land cover",
+      "domain": "Physical and topographic",
+      "n": 4,
+      "conditional_upper_n": 4,
+      "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
+    },
+    {
+      "code": "T3.06",
+      "name": "Land value / price",
       "domain": "Socioeconomic and demand",
-      "n": 3,
-      "boundary": "Rate of demographic or urban growth used to represent changing demand or development pressure."
-    },
-    {
-      "code": "T5.07",
-      "name": "Planning policy",
-      "domain": "Policy, risk, and regulatory",
-      "n": 3,
-      "boundary": "Policy direction or planning designation guiding preferred development."
-    },
-    {
-      "code": "T4.15",
-      "name": "Wind conditions",
-      "domain": "Environmental and ecological",
-      "n": 3,
-      "boundary": "Wind resource, exposure, or directional condition."
-    },
-    {
-      "code": "T4.04",
-      "name": "Climate risk",
-      "domain": "Environmental and ecological",
-      "n": 2,
-      "boundary": "Composite or explicit risk associated with climate-related conditions."
-    },
-    {
-      "code": "T5.02",
-      "name": "Disaster risk zone",
-      "domain": "Policy, risk, and regulatory",
-      "n": 2,
-      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+      "n": 4,
+      "conditional_upper_n": 5,
+      "boundary": "Monetary value or acquisition cost of land or property."
     },
     {
       "code": "T2.04",
       "name": "Distance to railways",
       "domain": "Infrastructural and accessibility",
-      "n": 2,
+      "n": 3,
+      "conditional_upper_n": 4,
       "boundary": "Proximity to railway infrastructure, including conventional rail or metro corridors where used."
+    },
+    {
+      "code": "T2.10",
+      "name": "Service coverage area",
+      "domain": "Infrastructural and accessibility",
+      "n": 3,
+      "conditional_upper_n": 3,
+      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
+    },
+    {
+      "code": "T3.02",
+      "name": "Demand density",
+      "domain": "Socioeconomic and demand",
+      "n": 2,
+      "conditional_upper_n": 8,
+      "boundary": "Spatial concentration of expected users, trips, service needs, or facility demand."
     },
     {
       "code": "T2.07",
       "name": "Distance to utilities",
       "domain": "Infrastructural and accessibility",
       "n": 2,
+      "conditional_upper_n": 3,
       "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor."
     },
     {
@@ -394,607 +392,241 @@
       "name": "Floodplain",
       "domain": "Physical and topographic",
       "n": 2,
+      "conditional_upper_n": 2,
       "boundary": "Land identified as part of a riverine or coastal floodplain."
     },
     {
-      "code": "T3.05",
-      "name": "Income level",
+      "code": "T3.04",
+      "name": "Hospital proximity",
       "domain": "Socioeconomic and demand",
       "n": 2,
-      "boundary": "Income-related measure representing purchasing power or socioeconomic condition."
+      "conditional_upper_n": 2,
+      "boundary": "Proximity to hospitals or other health-care facilities."
     },
     {
       "code": "T4.10",
       "name": "NDVI / Vegetation index",
       "domain": "Environmental and ecological",
       "n": 2,
+      "conditional_upper_n": 2,
       "boundary": "Remote-sensing or related indicator of vegetation presence or condition."
+    },
+    {
+      "code": "T4.11",
+      "name": "Noise level",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "conditional_upper_n": 2,
+      "boundary": "Existing or anticipated environmental noise."
     },
     {
       "code": "T5.08",
       "name": "Protected areas",
       "domain": "Policy, risk, and regulatory",
       "n": 2,
+      "conditional_upper_n": 2,
       "boundary": "Legally or administratively protected environmental area."
+    },
+    {
+      "code": "T3.11",
+      "name": "School proximity",
+      "domain": "Socioeconomic and demand",
+      "n": 2,
+      "conditional_upper_n": 2,
+      "boundary": "Proximity to schools or educational facilities."
+    },
+    {
+      "code": "T4.13",
+      "name": "Solar radiation",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "conditional_upper_n": 2,
+      "boundary": "Availability or intensity of solar energy."
+    },
+    {
+      "code": "T3.01",
+      "name": "Commercial density",
+      "domain": "Socioeconomic and demand",
+      "n": 1,
+      "conditional_upper_n": 3,
+      "boundary": "Concentration of commercial activities, establishments, or commercial land uses."
+    },
+    {
+      "code": "T5.01",
+      "name": "Cultural heritage",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "conditional_upper_n": 1,
+      "boundary": "Presence or protection of cultural, historic, or archaeological assets."
+    },
+    {
+      "code": "T5.02",
+      "name": "Disaster risk zone",
+      "domain": "Policy, risk, and regulatory",
+      "n": 1,
+      "conditional_upper_n": 2,
+      "boundary": "Formally or analytically delineated area subject to disaster-related restriction or elevated risk."
+    },
+    {
+      "code": "T2.02",
+      "name": "Distance to airports",
+      "domain": "Infrastructural and accessibility",
+      "n": 1,
+      "conditional_upper_n": 2,
+      "boundary": "Proximity to airports or aviation facilities."
+    },
+    {
+      "code": "T4.07",
+      "name": "Flood risk",
+      "domain": "Environmental and ecological",
+      "n": 1,
+      "conditional_upper_n": 2,
+      "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
     },
     {
       "code": "T4.12",
       "name": "Seismic hazard",
       "domain": "Environmental and ecological",
-      "n": 2,
+      "n": 1,
+      "conditional_upper_n": 1,
       "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
     },
     {
-      "code": "T5.09",
-      "name": "Zoning regulations",
-      "domain": "Policy, risk, and regulatory",
-      "n": 2,
-      "boundary": "Statutory zoning or land-use regulation defining permitted or prohibited uses."
-    },
-    {
-      "code": "T4.02",
-      "name": "Biodiversity / Habitat",
-      "domain": "Environmental and ecological",
+      "code": "T3.12",
+      "name": "Social vulnerability",
+      "domain": "Socioeconomic and demand",
       "n": 1,
-      "boundary": "Ecological value, habitat condition, or biodiversity sensitivity."
-    },
-    {
-      "code": "T4.05",
-      "name": "Drought risk",
-      "domain": "Environmental and ecological",
-      "n": 1,
-      "boundary": "Exposure or susceptibility to drought or prolonged water shortage."
-    },
-    {
-      "code": "T1.07",
-      "name": "Geology / Lithology",
-      "domain": "Physical and topographic",
-      "n": 1,
-      "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
-    },
-    {
-      "code": "T2.09",
-      "name": "Road network density",
-      "domain": "Infrastructural and accessibility",
-      "n": 1,
-      "boundary": "Density or concentration of road links within a defined area."
-    },
-    {
-      "code": "T1.11",
-      "name": "Soil type",
-      "domain": "Physical and topographic",
-      "n": 1,
-      "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
+      "conditional_upper_n": 1,
+      "boundary": "Population characteristics associated with reduced capacity to access, respond, or adapt."
     },
     {
       "code": "T4.14",
       "name": "Temperature / Thermal",
       "domain": "Environmental and ecological",
       "n": 1,
+      "conditional_upper_n": 1,
       "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance."
-    },
-    {
-      "code": "T1.12",
-      "name": "Topographic Wetness Index",
-      "domain": "Physical and topographic",
-      "n": 1,
-      "boundary": "Terrain-derived indicator of potential water accumulation."
     }
   ],
   "method_signals": [
     {
+      "signal": "Overlay/WLC",
+      "workflow_function": "Comparative-criterion aggregation",
+      "n": 14,
+      "rule": "Executed additive weighted overlay or weighted summation of suitability criteria; fuzzy gamma, TOPSIS, multiplicative WPM and Bayesian inference are distinct. Explicit implemented weighted overlay may be supported without a printed equation; vague layer combination alone is insufficient."
+    },
+    {
       "signal": "AHP",
       "workflow_function": "Structured weight derivation",
-      "n": 14,
-      "rule": "Pairwise judgments were used to derive criterion weights."
+      "n": 13,
+      "rule": "Applied pairwise comparison weighting or decision calculation; naming AHP, generic expert scores or upstream reuse alone is insufficient."
     },
     {
       "signal": "Fuzzy",
       "workflow_function": "Preference or uncertainty representation",
-      "n": 10,
-      "rule": "Fuzzy membership, fuzzy weighting, fuzzy overlay, or another explicitly fuzzy operation was implemented."
+      "n": 8,
+      "rule": "Executed fuzzy membership, fuzzy numbers, fuzzy inference or aggregation; describing AHP as fuzzy without an operation is insufficient."
     },
     {
       "signal": "TOPSIS",
       "workflow_function": "Alternative ranking",
-      "n": 10,
-      "rule": "A finite alternative set was ranked by distance from ideal and undesirable solutions."
-    },
-    {
-      "signal": "Overlay/WLC",
-      "workflow_function": "Comparative-criterion aggregation",
       "n": 7,
-      "rule": "Standardized spatial layers were combined through weighted addition or an equivalent overlay rule."
-    },
-    {
-      "signal": "PROMETHEE",
-      "workflow_function": "Outranking",
-      "n": 6,
-      "rule": "Finite alternatives were compared through preference flows."
-    },
-    {
-      "signal": "VIKOR",
-      "workflow_function": "Compromise ranking",
-      "n": 5,
-      "rule": "Finite alternatives were ordered through a compromise-ranking procedure."
+      "rule": "Executed ideal-distance ranking or suitability scoring."
     },
     {
       "signal": "Entropy/MIF",
       "workflow_function": "Data-derived or hybrid weight derivation",
-      "n": 4,
-      "rule": "Variation, contrast, or interrelationship in the input data was used to derive or adjust weights."
-    },
-    {
-      "signal": "ANP",
-      "workflow_function": "Dependence-aware weight derivation",
-      "n": 3,
-      "rule": "Pairwise weighting explicitly represented dependence or feedback among criteria."
-    },
-    {
-      "signal": "BWM",
-      "workflow_function": "Structured weight derivation",
-      "n": 3,
-      "rule": "Weights were derived from comparisons with best and worst criteria."
-    },
-    {
-      "signal": "ELECTRE",
-      "workflow_function": "Outranking",
-      "n": 3,
-      "rule": "Finite alternatives were screened or ordered using concordance and discordance."
-    },
-    {
-      "signal": "SWARA",
-      "workflow_function": "Structured weight derivation",
-      "n": 3,
-      "rule": "Weights were derived through stepwise expert comparison."
-    },
-    {
-      "signal": "Deep learning",
-      "workflow_function": "Predictive modeling",
       "n": 2,
-      "rule": "A deep learned model estimated a spatial outcome or suitability relationship."
+      "rule": "Executed entropy or MIF weighting; other objective or expert weighting is not interchangeable."
     },
     {
       "signal": "Machine learning",
       "workflow_function": "Predictive modeling",
+      "n": 2,
+      "rule": "Implemented learning in suitability, weighting, diagnostic surrogate, transition prediction or decision-relevant candidate allocation; input-only classification, conventional statistical fitting alone and cosmetic class bins not sufficient."
+    },
+    {
+      "signal": "SWARA",
+      "workflow_function": "Structured weight derivation",
+      "n": 2,
+      "rule": "Executed SWARA stepwise weighting."
+    },
+    {
+      "signal": "BWM",
+      "workflow_function": "Structured weight derivation",
       "n": 1,
-      "rule": "A learned model estimated suitability, class membership, factor influence, or another spatial outcome."
+      "rule": "Applied best-worst criterion comparisons for weighting."
+    },
+    {
+      "signal": "ELECTRE",
+      "workflow_function": "Outranking",
+      "n": 1,
+      "rule": "Executed ELECTRE outranking or screening."
     },
     {
       "signal": "FUCOM",
       "workflow_function": "Consistency-controlled weight derivation",
       "n": 1,
-      "rule": "Weights were derived while explicitly controlling full consistency among comparisons."
+      "rule": "Executed FUCOM weighting."
+    },
+    {
+      "signal": "ANP",
+      "workflow_function": "Dependence-aware weight derivation",
+      "n": 0,
+      "rule": "Applied network-based pairwise dependency weighting."
+    },
+    {
+      "signal": "CA/Markov",
+      "workflow_function": "Spatial simulation",
+      "n": 0,
+      "rule": "Executed cellular-automata or Markov change simulation; background citation alone excluded."
+    },
+    {
+      "signal": "Deep learning",
+      "workflow_function": "Predictive modeling",
+      "n": 0,
+      "rule": "Implemented deep model in decision construction or diagnostic surrogate; pretrained input-only product or unspecified ANN depth does not establish this family."
+    },
+    {
+      "signal": "PROMETHEE",
+      "workflow_function": "Outranking",
+      "n": 0,
+      "rule": "Executed PROMETHEE preference-flow outranking."
+    },
+    {
+      "signal": "VIKOR",
+      "workflow_function": "Compromise ranking",
+      "n": 0,
+      "rule": "Executed compromise ranking."
+    },
+    {
+      "signal": "XAI",
+      "workflow_function": "Model explanation",
+      "n": 0,
+      "rule": "Implemented model-explanation procedure; ordinary feature importance for weighting alone is not standalone XAI."
     }
   ],
-  "observed_original_factor_labels": [
-    {
-      "label": "Population Density",
-      "study_rows_with_signal": 14
-    },
-    {
-      "label": "Roads",
-      "study_rows_with_signal": 13
-    },
-    {
-      "label": "Fuel Stations",
-      "study_rows_with_signal": 11
-    },
-    {
-      "label": "Parking Areas",
-      "study_rows_with_signal": 11
-    },
-    {
-      "label": "Slope",
-      "study_rows_with_signal": 8
-    },
-    {
-      "label": "EVCS",
-      "study_rows_with_signal": 6
-    },
-    {
-      "label": "Bus stops",
-      "study_rows_with_signal": 5
-    },
-    {
-      "label": "Tourism Areas",
-      "study_rows_with_signal": 5
-    },
-    {
-      "label": "Civic Amenities",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "income rate",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "Land cost",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "Railway",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "Residential Areas",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "shopping malls",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "Vegetation density",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "Flood Plains",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "Land use",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "ports",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "Road junctions",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "Transport Stops",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "Water bodies",
-      "study_rows_with_signal": 3
-    },
-    {
-      "label": "airport",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Civilian car ownership",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Construction cost",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "EV ownership",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Future scalability",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "GDP",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Lake",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Point of intrests",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "River",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Road type",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Schools",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Traffic density",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "transmission lines",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Transport Lines",
-      "study_rows_with_signal": 2
-    },
-    {
-      "label": "Adverse impact of noise and electromagnetic fields",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Annual average temperature",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Aquatic resources",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "bike share stations",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Buildings",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Charge power",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "commercial offices",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "community/city",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Companies",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "construction projects",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Consumption level",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Cycling Routes",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "DNI",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Electrical substation proximity",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Electricity Supply Grid",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Electricity Supply Grid",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Environmental pollution",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "EV-prone age groups (ages 18–34)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "EVCP distribution for disabilities",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "gas filling statio",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Gas Supply Grid",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "GNAP",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Hospitals",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Households",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Hydrogen transportation cost",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Impact on power grid",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Interchange stations",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "intermodal facilities",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Long-term unemployment",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Low-voltage grid resilience",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "LRT stations",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Medical institution distribution",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Metro Entrances",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "military bases",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Motor vehicles",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "New residential developments",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Normalized Difference Vegetation Index (NDVI)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Normalized Difference Water Index (NDWI)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Number of legal entities",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Off-road parking prevalence",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "On-road parking",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Operating and management cost",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "park & ride",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Public acceptance",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Public support",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Recreation Areas",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Renewable energy availability",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Restaurants",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Restricted-access roads",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Risk Zones",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Road network",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Road potency",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Service capacity",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Service center access",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Social areas",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Subway line",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Taxi stands",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Theatres",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Traffic network",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Transformation difficulty",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Type of buildings (floors)",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Vehicle density",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Vehicle registrations",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Wildfire risk",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "Woodland",
-      "study_rows_with_signal": 1
-    }
+  "observed_original_factor_labels": [],
+  "observed_method_labels": [],
+  "study_locations": [
+    "Istanbul, Turkey",
+    "Howrah, India",
+    "Istanbul, Turkey",
+    "Weifang, China",
+    "Istanbul, Turkey",
+    "Bottrop, Germany",
+    "Winchester District, UK",
+    "Beijing, China",
+    "Mumbai, India",
+    "Łódź, Poland",
+    "Chonburi, Thailand",
+    "Prague, Czech Republic",
+    "Istanbul, Turkey",
+    "Hanamkonda, Telangana, India",
+    "Khuzestan Province, Iran",
+    "Birmingham, UK",
+    "Oklahoma, USA"
   ],
-  "observed_method_labels": [
-    {
-      "label": "WLC",
-      "study_rows_with_signal": 12
-    },
-    {
-      "label": "AHP",
-      "study_rows_with_signal": 9
-    },
-    {
-      "label": "FAHP",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "TOPSIS",
-      "study_rows_with_signal": 4
-    },
-    {
-      "label": "COPRAS",
-      "study_rows_with_signal": 1
-    },
-    {
-      "label": "FTOPSIS",
-      "study_rows_with_signal": 1
-    }
-  ],
-  "study_locations": [],
-  "boundary": "Sector profiles support retrieval and completeness checking within the defined review scope. Counts do not determine local importance, final inclusion, weights, or mandatory roles."
+  "boundary": "Documented prevalence is conditional on this corpus and sector, not importance, necessity, or a weight. Uncertain mappings are not established absences.",
+  "legacy_label_note": "Raw lexical labels omitted from current profiles; not audited implementation evidence."
 }

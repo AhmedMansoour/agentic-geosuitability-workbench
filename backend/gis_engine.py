@@ -108,8 +108,8 @@ def inspect_vector(path: str | Path) -> dict[str, Any]:
 def merced_pipeline(mode: str = 'both', grid_size: float = 250.0, min_separation_m: float = 1200.0, output_dir: str|Path|None=None) -> dict[str, Any]:
     """Execute a transparent deterministic reproduction-oriented Merced pipeline.
 
-    This is intentionally distinguished from the archived publication run. It executes
-    directly from the bundled public spatial inputs and reports both live and archived metrics.
+    This executes directly from bundled public spatial inputs. It is distinct from the
+    Pass 12 verified local reference and the separately retained historical outputs.
     """
     _require_gis()
     t0 = dt.datetime.now(dt.timezone.utc)
@@ -220,7 +220,7 @@ def merced_pipeline(mode: str = 'both', grid_size: float = 250.0, min_separation
             'live_revised_sites':_to_geojson(revised[cols_r]),
         },
         'artifacts':output_artifacts,
-        'interpretation_boundary':'This is a live deterministic reproduction-oriented execution from the bundled public inputs. The archived publication metrics remain the authoritative record for the paper demonstration; small differences can arise from grid construction and spatial-association implementation choices.',
+        'interpretation_boundary':'Live execution from bundled inputs, compared with the Pass 12 verified local reference. Historical GIS Cloud results are separate; equal-score ties and environment differences can alter selected sites. Screening is not grid approval.',
     }
     result['run_hash']=_stable_hash({'engine':result['engine'],'profile':result['profile'],'lineage':result['lineage'],'metrics':result['metrics']})
     if output_dir is not None:

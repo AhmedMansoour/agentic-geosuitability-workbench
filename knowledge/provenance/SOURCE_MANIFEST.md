@@ -1,20 +1,7 @@
-# Knowledge provenance — curated review layer used by v1.0.0
+# Knowledge provenance
 
-The public knowledge layer is built from the user-supplied curated review outputs, not from generic model memory.
+Primary membership: 199 publications. Current inputs: documented and conditional-upper factor/method matrices, source-level classification and checking registers, geographic crosswalk, and verified local Merced reconstruction.
 
-## Primary curated sources
-- **SM2 Table S6:** authoritative 59-factor glossary, domains, labels, and operational boundaries.
-- **Tables/mft_factor_stats.csv:** study frequencies and sector distributions.
-- **Tables/mft_paper_factor_long.csv:** 2,653 study-factor incidences.
-- **Tables/mft_paper_factor_matrix.csv:** 199-study factor matrix and bibliographic metadata.
-- **Tables/mft_factor_pairs.csv:** study co-selection statistics.
-- **SM3 method summary:** normalized named-method signals and functional interpretation.
-- **SM3 processing rules:** function-level workflow operations.
-- **SM3 checking summary:** checking subtypes, stages, revision implications, and interpretive boundaries.
-- **analysis(2).zip:** sector-specific source workbooks used to preserve observed terminology, method labels, and locations.
+Counts: 1,447 documented factor incidences, 458 documented method incidences, 403 insufficient factor/method mappings (377 factor and 26 method); 269 performed, 470 not established and 57 insufficient checking cells. Public study-level outputs contain bibliographic identifiers and canonical flags only, not private source passages or Drive links. No exhaustive integrity clearance or independent human coding is claimed.
 
-## Interpretation rules
-The application never treats review frequency as importance, a numerical weight, or proof of superiority. Study co-selection is not represented as spatial correlation or causality. Criteria and mandatory constraints are resolved from the current planning specification and authoritative requirements; genuinely contested roles are escalated to human determination.
-
-## Copyright boundary
-The private deployment repository contains derived structured review knowledge and bibliographic metadata. It intentionally does not redistribute copyrighted full-text papers. An authorized private evidence store can be connected for deeper retrieval.
+Prevalence and co-selection are retrieval signals, not suitability weights, causal claims or spatial correlations. Historical automatic extraction signals and legacy unverified subtype/generation labels are excluded from active retrieval.

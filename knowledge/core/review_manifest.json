@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
+  "version": "R1-Pass15Q-Dong-Ambarwulan",
   "paper_count": 199,
   "harmonized_factors": 59,
-  "study_factor_incidences": 2653,
+  "study_factor_incidences": 1447,
   "domains": [
     "Physical and topographic",
     "Infrastructural and accessibility",
@@ -43,10 +43,23 @@
     "Method selection follows analytical function and assumptions, not method popularity or tool availability.",
     "Successful computation does not establish substantive reliability; outputs must be checked against the persistent planning specification.",
     "Detected weaknesses should be traced to plausible earlier decisions; targeted revision should preserve unaffected analytical state.",
-    "Final environmental, regulatory, institutional, and implementation authority remains human."
+    "Final environmental, regulatory, institutional, and implementation authority remains human.",
+    "A zero documented flag does not establish non-use; conditional upper counts include insufficient-evidence mappings and are not observed incidences."
   ],
   "legacy_alignment": {
     "analysis_only_names_not_in_authoritative_glossary": [],
     "authoritative_glossary_names_not_in_analysis_stats": []
-  }
+  },
+  "study_method_incidences": 458,
+  "conditional_upper_factor_incidences": 1824,
+  "conditional_upper_method_incidences": 484,
+  "insufficient_factor_method_cells": 403,
+  "checking_performed": 269,
+  "checking_not_established": 470,
+  "checking_insufficient_evidence": 57,
+  "release_status": "local deployment candidate; not live",
+  "independent_human_coding": "not established",
+  "publication_integrity": "partial; not exhaustively cleared",
+  "factor_graph_rule": "joint documented incidence >=2",
+  "factor_graph_edges": 640
 }

@@ -1,68 +1,50 @@
 {
-  "source": "SM3 checking summary",
+  "source": "R1-Pass11B-Pass12 796-cell checking register",
   "checks": [
     {
       "broad_practice": "Consistency assessment",
-      "subtype": "Pairwise-judgment consistency",
-      "n": 78,
-      "workflow_stage_checked": "Weight derivation",
-      "comparison_or_reference": "Consistency ratio, consistency index, or equivalent coherence test.",
-      "potential_revision": "Revise judgments and recalculate weights when coherence is unacceptable.",
-      "interpretive_boundary": "Establishes internal coherence of the judgments, not validity of the final spatial output."
+      "subtype": "Broad category (subtype counts not re-estimated)",
+      "n": 128,
+      "not_established": 48,
+      "insufficient_evidence": 23,
+      "workflow_stage_checked": "Judgments, weights or analytical coherence",
+      "comparison_or_reference": "Reported consistency or coherence assessment",
+      "potential_revision": "Review inconsistent judgments or analytical state.",
+      "interpretive_boundary": "A documented check supports only its stated scope; not established is not proof of absence."
     },
     {
-      "broad_practice": "Sensitivity or scenario analysis",
-      "subtype": "Weight or preference scenario",
-      "n": 29,
-      "workflow_stage_checked": "Weighting and preference representation",
-      "comparison_or_reference": "Alternative weights, stakeholder structures, or preference settings.",
-      "potential_revision": "Revise weights or report conditional rankings and spatial patterns.",
-      "interpretive_boundary": "Addresses only the tested weight or preference alternatives."
-    },
-    {
-      "broad_practice": "Sensitivity or scenario analysis",
-      "subtype": "Aggregation or method comparison",
-      "n": 8,
-      "workflow_stage_checked": "Aggregation, ranking, or model structure",
-      "comparison_or_reference": "Alternative aggregation rules, ranking procedures, or model families.",
-      "potential_revision": "Revise the workflow or report method-dependent results.",
-      "interpretive_boundary": "Does not examine unvaried data, constraints, or class rules."
-    },
-    {
-      "broad_practice": "Sensitivity or scenario analysis",
-      "subtype": "Threshold, class, constraint, or candidate scenario",
-      "n": 6,
-      "workflow_stage_checked": "Eligibility and output formation",
-      "comparison_or_reference": "Alternative thresholds, exclusions, classes, parcel rules, or candidate screens.",
-      "potential_revision": "Revise feasible space, class boundaries, or candidate-generation rules.",
-      "interpretive_boundary": "May change retained area without testing the underlying score surface."
+      "broad_practice": "Sensitivity/scenario analysis",
+      "subtype": "Broad category (subtype counts not re-estimated)",
+      "n": 82,
+      "not_established": 111,
+      "insufficient_evidence": 6,
+      "workflow_stage_checked": "Parameters, assumptions or workflow",
+      "comparison_or_reference": "Explicit alternative scenario or method comparison",
+      "potential_revision": "Report conditional outcomes and revise only authorized state.",
+      "interpretive_boundary": "A documented check supports only its stated scope; not established is not proof of absence."
     },
     {
       "broad_practice": "Predictive checking",
-      "subtype": "Observed or historical spatial comparison",
-      "n": 18,
-      "workflow_stage_checked": "Factors, transformations, and spatial output",
-      "comparison_or_reference": "Recorded hazards, existing facilities, historical development, or another observed spatial reference.",
-      "potential_revision": "Reconsider factors, proxies, transformations, thresholds, classes, or model structure.",
-      "interpretive_boundary": "Supports correspondence only with the chosen reference outcome."
+      "subtype": "Broad category (subtype counts not re-estimated)",
+      "n": 14,
+      "not_established": 174,
+      "insufficient_evidence": 11,
+      "workflow_stage_checked": "Decision-relevant model or spatial output",
+      "comparison_or_reference": "Documented predictive or observed-reference evaluation satisfying the coding rule",
+      "potential_revision": "Reassess model, predictors or evaluation design.",
+      "interpretive_boundary": "A documented check supports only its stated scope; not established is not proof of absence."
     },
     {
-      "broad_practice": "Predictive checking",
-      "subtype": "Held-out or test-data evaluation",
-      "n": 10,
-      "workflow_stage_checked": "Learned model",
-      "comparison_or_reference": "Train/test separation, cross-validation, ROC/AUC, accuracy, error, or related metrics.",
-      "potential_revision": "Revise predictors, sampling, parameters, class balance, or model family.",
-      "interpretive_boundary": "Predictive performance does not establish implementation feasibility."
-    },
-    {
-      "broad_practice": "External or field corroboration",
-      "subtype": "Field, professional, institutional, or operational examination",
-      "n": 7,
-      "workflow_stage_checked": "Candidate or route feasibility",
-      "comparison_or_reference": "Field inspection, independent professional review, institutional assessment, user evaluation, or operational-site comparison.",
-      "potential_revision": "Remove impractical alternatives, add constraints, or repeat candidate generation and ranking.",
-      "interpretive_boundary": "Strength depends on independence, added information, and the stage at which review occurred."
+      "broad_practice": "External/field corroboration",
+      "subtype": "Broad category (subtype counts not re-estimated)",
+      "n": 45,
+      "not_established": 137,
+      "insufficient_evidence": 17,
+      "workflow_stage_checked": "Data, candidate or decision output",
+      "comparison_or_reference": "Documented external or field corroboration within its reported scope",
+      "potential_revision": "Resolve evidence conflicts; do not equate input corroboration with final-site approval.",
+      "interpretive_boundary": "A documented check supports only its stated scope; not established is not proof of absence."
     }
-  ]
+  ],
+  "note": "Broad study-level practice counts. Previous seven subtype counts are historical and not carried into current retrieval."
 }

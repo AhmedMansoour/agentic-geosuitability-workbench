@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -120.5,
+              37.3
+            ],
+            [
+              -120.47,
+              37.3
+            ],
+            [
+              -120.47,
+              37.33
+            ],
+            [
+              -120.5,
+              37.33
+            ],
+            [
+              -120.5,
+              37.3
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "label": "Synthetic study area"
+      }
+    }
+  ]
+}

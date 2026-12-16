@@ -10,6 +10,7 @@ import os
 import re
 import secrets
 import shutil
+from threading import RLock
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +19,7 @@ RUNTIME.mkdir(parents=True, exist_ok=True)
 
 PROJECT_TTL_HOURS = max(1, int(os.getenv("PROJECT_TTL_HOURS", "24")))
 _PROJECT_ID_RE = re.compile(r"^[a-f0-9]{32}$")
+_RETENTION_LOCK = RLock()
 
 
 class ProjectAccessError(PermissionError):
@@ -57,6 +59,11 @@ def public_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
 
 def cleanup_expired_projects() -> int:
     """Remove anonymous project workspaces after the configured retention period."""
+    with _RETENTION_LOCK:
+        return _cleanup_expired_projects()
+
+
+def _cleanup_expired_projects() -> int:
     removed = 0
     now = _utcnow()
     for path in RUNTIME.iterdir():
@@ -121,6 +128,11 @@ def save_manifest(project_id: str, manifest: dict[str, Any]) -> None:
 
 
 def require_project(project_id: str | None, access_token: str | None, *, touch: bool = True) -> dict[str, Any]:
+    with _RETENTION_LOCK:
+        return _require_project(project_id, access_token, touch=touch)
+
+
+def _require_project(project_id: str | None, access_token: str | None, *, touch: bool) -> dict[str, Any]:
     if not project_id:
         raise ProjectAccessError("Project identifier is required")
     try:
@@ -131,8 +143,16 @@ def require_project(project_id: str | None, access_token: str | None, *, touch: 
     supplied = _token_hash(access_token or "")
     if not expected or not hmac.compare_digest(expected, supplied):
         raise ProjectAccessError("Invalid or missing project access token")
+    now = _utcnow()
+    try:
+        expiry = dt.datetime.fromisoformat(manifest["expires_at"])
+        if expiry.tzinfo is None:
+            expiry = expiry.replace(tzinfo=dt.timezone.utc)
+    except (KeyError, TypeError, ValueError) as exc:
+        raise ProjectAccessError("Project retention metadata is invalid") from exc
+    if expiry <= now:
+        raise ProjectAccessError("Project is unavailable or has expired")
     if touch:
-        now = _utcnow()
         manifest["last_accessed_at"] = _iso(now)
         manifest["expires_at"] = _iso(now + dt.timedelta(hours=PROJECT_TTL_HOURS))
         save_manifest(project_id, manifest)
@@ -140,8 +160,9 @@ def require_project(project_id: str | None, access_token: str | None, *, touch: 
 
 
 def delete_project(project_id: str, access_token: str | None) -> None:
-    require_project(project_id, access_token, touch=False)
-    shutil.rmtree(project_path(project_id))
+    with _RETENTION_LOCK:
+        require_project(project_id, access_token, touch=False)
+        shutil.rmtree(project_path(project_id))
 
 
 def save_upload(
