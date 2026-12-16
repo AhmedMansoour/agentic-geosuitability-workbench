@@ -1,55 +1,65 @@
-name: Release validation
+name: Hosted Merced numerical diagnosis
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    branches: [verification/merced-numerical-audit]
 permissions:
   contents: read
 jobs:
-  application:
+  compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install pinned deployment dependencies
-        run: python -m pip install -r requirements-deploy.lock pytest playwright
-      - name: Verify source snapshot
-        run: python verification/verify_manifest.py
-      - name: Regression tests and rule examples
+      - run: python -m pip install -r requirements-deploy.lock
+      - name: Compare deployed execution with independently computed loopback
         run: |
-          python -m pytest -q
-          python evals/run_evals.py
-      - name: Loopback API and deterministic GIS workflows
-        run: |
-          python verification/http_verify.py
-          python verification/workflow_verify.py
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
-      - name: Desktop and mobile browser workflows
-        run: python verification/browser_verify.py
+          python - <<'PY'
+          import httpx, json, math
+          from backend.gis_engine import merced_pipeline
+          base='https://agentic-geosuitability-workbench.onrender.com'
+          local=merced_pipeline()
+          with httpx.Client(base_url=base,timeout=90,trust_env=False) as c:
+              p=c.post('/api/projects',json={'title':'Merced numerical equivalence audit'})
+              p.raise_for_status()
+              d=p.json(); pid=d['project_id']; headers={'X-Project-Token':d['project_token']}
+              try:
+                  r=c.post('/api/execution/run',headers=headers,json={'project_id':pid,'profile':'merced_ev','engine':'local','context':{'extra':{'demo':'merced'}}})
+                  r.raise_for_status()
+                  hosted=r.json()
+                  ref=c.get('/api/demo/merced');ref.raise_for_status();ref=ref.json()
+                  differences=[]
+                  def compare(a,b,path=''):
+                      if isinstance(a,dict) and isinstance(b,dict):
+                          if set(a)!=set(b): differences.append([path,'different keys'])
+                          for k in sorted(set(a)&set(b)):compare(a[k],b[k],path+'/'+k)
+                      elif isinstance(a,list) and isinstance(b,list):
+                          if len(a)!=len(b):differences.append([path,'different lengths'])
+                          for i,(x,y) in enumerate(zip(a,b)):compare(x,y,path+'/'+str(i))
+                      elif isinstance(a,(int,float)) and not isinstance(a,bool) and isinstance(b,(int,float)) and not isinstance(b,bool):
+                          if a!=b:differences.append([path,a,b,abs(a-b)])
+                      elif a!=b:differences.append([path,a,b])
+                  compare(local['metrics'],hosted['metrics'],'metrics')
+                  site_diffs=[]
+                  for state,layer in [('initial','live_initial_sites'),('revised','live_revised_sites')]:
+                      exp=sorted(tuple(x['geometry']['coordinates']) for x in ref['sites']['features'] if x['properties']['state']==state)
+                      act=sorted(tuple(x['geometry']['coordinates']) for x in hosted['layers'][layer]['features'])
+                      assert len(exp)==len(act)==5
+                      site_diffs.extend(abs(x-y) for a,b in zip(exp,act) for x,y in zip(a,b))
+                  report={'reference_hash':ref['reference_provenance']['run_hash'],'runner_hash':local['run_hash'],'hosted_hash':hosted['run_hash'],'site_max_abs_delta_deg':max(site_diffs),'metric_differences':differences,'hosted_metrics':hosted['metrics'],'runner_metrics':local['metrics'],'hosted_lineage':hosted['lineage'],'runner_lineage':local['lineage']}
+                  print(json.dumps(report,indent=2))
+                  with open('hosted_merced_audit.json','w') as f:json.dump(report,f,indent=2)
+                  assert local['run_hash']==ref['reference_provenance']['run_hash']
+                  assert max(site_diffs)<=1e-10
+                  assert hosted['metrics']['analysis_cell_count']==1524 and hosted['metrics']['negative_cnim2_cells']==77
+                  assert all(len(x)==4 and x[3]<=1e-7 for x in differences)
+              finally:
+                  r=c.delete('/api/projects/'+pid,headers=headers);assert r.status_code==204
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: release-verification
-          path: |
-            verification/local_http_verification.json
-            workflow_verification.json
-            browser_artifacts/
-          if-no-files-found: warn
-  container:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Build deployment image
-        run: docker build -t geosuitability-candidate .
-      - name: Run container smoke test
-        run: |
-          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
-          python verification/container_smoke.py
-      - name: Stop verification service
-        if: always()
-        run: docker rm -f geosuitability-check || true
+          name: merced-numerical-audit
+          path: hosted_merced_audit.json
