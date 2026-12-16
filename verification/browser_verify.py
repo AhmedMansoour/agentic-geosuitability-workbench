@@ -23,7 +23,7 @@ with open(out/'server.log','w') as log:
    browser=pw.chromium.launch(executable_path=args.chromium_path,headless=True);
    def setup(page):
     page.set_default_timeout(12000)
-    page.on('pageerror',lambda e: errors.append(str(e)))
+    page.on('pageerror',lambda e: errors.append(str(e.stack or e)))
     page.on('dialog',lambda dialog:dialog.accept())
     # Local browser verification only: block external requests (including tile downloads).
     origin=urlsplit(url)
