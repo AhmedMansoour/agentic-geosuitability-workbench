@@ -67,8 +67,14 @@ def _lineage(id: str, function: str, outputs: dict[str,Any], parameters: dict[st
     rec['operation_hash']=_stable_hash({k:rec[k] for k in ['id','function','parameters','inputs','outputs']})
     return rec
 
-def _select_spaced(df, score_col: str, n: int, min_distance_m: float):
-    x = df.sort_values(score_col, ascending=False)
+def _select_spaced(df, score_col: str, n: int, min_distance_m: float, tie_col: str | None = None):
+    # Explicit Merced tie ordering; the general engine retains its existing policy.
+    if tie_col is not None:
+        if df[tie_col].isna().any() or not df[tie_col].is_unique:
+            raise GISExecutionError('Deterministic tie-break requires a unique non-null cell identifier.')
+        x = df.sort_values([score_col, tie_col], ascending=[False, True])
+    else:
+        x = df.sort_values(score_col, ascending=False)
     chosen = []
     for _, row in x.iterrows():
         if all(row.geometry.distance(prev.geometry) >= min_distance_m for prev in chosen):
@@ -138,19 +144,19 @@ def merced_pipeline(mode: str = 'both', grid_size: float = 250.0, min_separation
     lineage.append(_lineage('standardize','Min-max standardization',{'criteria':['ev_no_2mi','ev_no_walk','CNIM2']},parameters={'formula':'(x-min)/(max-min)'}))
 
     centers['score_initial'] = 0.55*centers['ev_no_2mi_std'] + 0.25*centers['ev_no_walk_std'] + 0.20*centers['CNIM2_std']
-    initial = _select_spaced(centers, 'score_initial', 5, min_separation_m)
+    initial = _select_spaced(centers, 'score_initial', 5, min_separation_m, tie_col='cell_id')
     initial['site_id'] = [f'L-F{i+1}' for i in range(len(initial))]
     initial['state'] = 'live_initial'
     initial['screening_eligible'] = initial['CNIM2'] >= 0
-    lineage.append(_lineage('initial_select','Faulted compensatory ranking and spaced selection',{'selected':5,'negative_cnim2_selected':int((initial.CNIM2<0).sum())},parameters={'weights':{'D1':0.55,'D2':0.25,'G1':0.20},'G1_role':'comparative criterion','min_separation_m':min_separation_m}))
+    lineage.append(_lineage('initial_select','Faulted compensatory ranking and spaced selection',{'selected':5,'negative_cnim2_selected':int((initial.CNIM2<0).sum())},parameters={'weights':{'D1':0.55,'D2':0.25,'G1':0.20},'G1_role':'comparative criterion','min_separation_m':min_separation_m,'tie_policy':'score-descending-cell-id-ascending-v1'}))
 
     feasible = centers[centers.CNIM2 >= 0].copy()
     feasible['score_revised'] = 0.70*feasible['ev_no_2mi_std'] + 0.30*feasible['ev_no_walk_std']
-    revised = _select_spaced(feasible, 'score_revised', 5, min_separation_m)
+    revised = _select_spaced(feasible, 'score_revised', 5, min_separation_m, tie_col='cell_id')
     revised['site_id'] = [f'L-C{i+1}' for i in range(len(revised))]
     revised['state'] = 'live_revised'
     revised['screening_eligible'] = True
-    lineage.append(_lineage('revision','Eligibility correction and selective re-execution',{'eligibility_rule':'CNIM2 >= 0','selected':5,'negative_cnim2_selected':0,'weights':{'D1':0.70,'D2':0.30}},parameters={'changed_state':'G1 role','from':'comparative criterion','to':'mandatory constraint'}))
+    lineage.append(_lineage('revision','Eligibility correction and selective re-execution',{'eligibility_rule':'CNIM2 >= 0','selected':5,'negative_cnim2_selected':0,'weights':{'D1':0.70,'D2':0.30}},parameters={'changed_state':'G1 role','from':'comparative criterion','to':'mandatory constraint','tie_policy':'score-descending-cell-id-ascending-v1'}))
 
     demand = sb.copy(); demand.geometry = demand.geometry.centroid
     weights = demand['ev_no_2mi'].astype(float).to_numpy()
@@ -182,21 +188,23 @@ def merced_pipeline(mode: str = 'both', grid_size: float = 250.0, min_separation
 
     # Lightweight corrected-weight sensitivity around the fixed 0.70/0.30 setting.
     sensitivity=[]
+    selection_sensitivity=[]
     base_coords={(round(p.x,3),round(p.y,3)) for p in revised.geometry}
     for w1 in [0.50,0.60,0.70,0.80,0.90]:
         w2=1.0-w1
         tmp=feasible.copy(); tmp['score_sens']=w1*tmp['ev_no_2mi_std']+w2*tmp['ev_no_walk_std']
-        ss=_select_spaced(tmp,'score_sens',5,min_separation_m)
+        ss=_select_spaced(tmp,'score_sens',5,min_separation_m, tie_col='cell_id')
         coords={(round(p.x,3),round(p.y,3)) for p in ss.geometry}
         jac=len(coords & base_coords)/len(coords | base_coords) if (coords|base_coords) else 1.0
         mm=allocation_metrics(ss)
+        selection_sensitivity.append({'D1_weight':w1,'cell_ids':[int(x) for x in ss.cell_id]})
         sensitivity.append({'D1_weight':w1,'D2_weight':w2,'jaccard_vs_0_70_0_30':float(jac),'mean_distance_m':mm['mean_distance_m'],'p90_distance_m':mm['p90_distance_m']})
     metrics['corrected_weight_sensitivity']=sensitivity
-    lineage.append(_lineage('sensitivity','Corrected-weight sensitivity scenarios',{'scenarios':sensitivity},parameters={'D1_weights':[0.50,0.60,0.70,0.80,0.90],'D2_weight':'1-D1','purpose':'illustrative robustness check, not stakeholder calibration'}))
+    lineage.append(_lineage('sensitivity','Corrected-weight sensitivity scenarios',{'scenarios':sensitivity},parameters={'D1_weights':[0.50,0.60,0.70,0.80,0.90],'D2_weight':'1-D1','purpose':'illustrative robustness check, not stakeholder calibration','tie_policy':'score-descending-cell-id-ascending-v1'}))
 
     # Keep only useful properties and turn live selected sites into WGS84 GeoJSON.
-    cols_i=['site_id','state','TAZ_Zone','CNIM2','ev_no_2mi','ev_no_walk','score_initial','screening_eligible','geometry']
-    cols_r=['site_id','state','TAZ_Zone','CNIM2','ev_no_2mi','ev_no_walk','score_revised','screening_eligible','geometry']
+    cols_i=['cell_id','site_id','state','TAZ_Zone','CNIM2','ev_no_2mi','ev_no_walk','score_initial','screening_eligible','geometry']
+    cols_r=['cell_id','site_id','state','TAZ_Zone','CNIM2','ev_no_2mi','ev_no_walk','score_revised','screening_eligible','geometry']
     elapsed=(dt.datetime.now(dt.timezone.utc)-t0).total_seconds()
     output_artifacts=[]
     if output_dir is not None:
@@ -220,9 +228,10 @@ def merced_pipeline(mode: str = 'both', grid_size: float = 250.0, min_separation
             'live_revised_sites':_to_geojson(revised[cols_r]),
         },
         'artifacts':output_artifacts,
-        'interpretation_boundary':'Live execution from bundled inputs, compared with the Pass 12 verified local reference. Historical GIS Cloud results are separate; equal-score ties and environment differences can alter selected sites. Screening is not grid approval.',
+        'selection_provenance':{'tie_policy':'score-descending-cell-id-ascending-v1','initial_cell_ids':[int(x) for x in initial.cell_id],'revised_cell_ids':[int(x) for x in revised.cell_id],'sensitivity':selection_sensitivity},
+        'interpretation_boundary':'Live execution from bundled inputs, compared with the Pass 12 verified local reference. Historical GIS Cloud results are separate. This live variant explicitly breaks equal-score ties by ascending grid cell ID; its sites and metrics may differ from the frozen reference. Screening is not grid approval.',
     }
-    result['run_hash']=_stable_hash({'engine':result['engine'],'profile':result['profile'],'lineage':result['lineage'],'metrics':result['metrics']})
+    result['run_hash']=_stable_hash({'engine':result['engine'],'profile':result['profile'],'lineage':result['lineage'],'metrics':result['metrics'],'selection_provenance':result['selection_provenance']})
     if output_dir is not None:
         record=Path(output_dir)/f"{result['run_id']}_record.json"
         record.write_text(json.dumps({k:v for k,v in result.items() if k!='layers'},indent=2,ensure_ascii=False),encoding='utf-8')

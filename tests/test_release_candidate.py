@@ -64,11 +64,16 @@ def test_invalid_bbox_rejected_before_external_request():
     finally:delete_project(p['project_id'],p['project_token'])
 
 
-def test_merced_live_matches_frozen_reference_via_api():
+def test_merced_live_tie_policy_and_frozen_reference_via_api():
     ref=client.get('/api/demo/merced').json(); p=client.post('/api/projects',json={'title':'Merced reference replay'}).json()
     try:
         d=client.post('/api/execution/run',headers={'X-Project-Token':p['project_token']},json={'project_id':p['project_id'],'profile':'merced_ev','engine':'local','context':{'extra':{'demo':'merced'}}})
         assert d.status_code==200,d.text[:1000]
-        assert d.json()['run_hash']==ref['reference_provenance']['run_hash']=='30d89fc26f1b3071'
-        assert d.json()['metrics']['analysis_cell_count']==1524
+        assert ref['reference_provenance']['run_hash']=='30d89fc26f1b3071'
+        run=d.json();assert run['run_hash']!=ref['reference_provenance']['run_hash']
+        assert run['selection_provenance']['tie_policy']=='score-descending-cell-id-ascending-v1'
+        assert run['selection_provenance']['initial_cell_ids']==[2119,2446,2128,2646,2694]
+        assert run['selection_provenance']['revised_cell_ids']==[2381,2646,2056,2706,2441]
+        assert run['metrics']['analysis_cell_count']==1524 and run['metrics']['negative_cnim2_cells']==77
+        assert run['metrics']['live_revised']['infeasible_assigned_share_pct']==0
     finally:delete_project(p['project_id'],p['project_token'])

@@ -46,7 +46,7 @@ Use a geocoded polygon boundary, or upload a WGS84 GeoJSON FeatureCollection con
 - Study co-selection is not spatial correlation, multicollinearity, redundancy or causation.
 - Mandatory constraints require a planning or authoritative basis. Successful computation does not establish substantive validity.
 - The agent recommends; accepted decision state and deterministic computation govern execution. Final planning decisions remain human decisions.
-- The Merced reference is distinct from a new live run; equal-score alternatives may occur. Screening is not grid approval.
+- The frozen Merced reference is distinct from the live variant, which breaks equal scores by ascending grid cell ID. The live outputs may differ from the reference; their run hash is not the reference hash. Screening is not grid approval.
 - The result map is a preview; use the downloadable full GIS output for complete coverage.
 
 ## Verification and release

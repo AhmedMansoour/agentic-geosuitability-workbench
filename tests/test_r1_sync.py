@@ -77,11 +77,31 @@ def test_merced_reference_and_live_engine():
  m={x['Metric']:float(x['Value']) for x in d['published_metrics']};assert m['Analysis cells']==1524 and m['Faulted demand-weighted mean distance, m']==1547.7 and m['Corrected demand-weighted mean distance, m']==1737.8
  assert client.get(d['publication_figure']).status_code==200
  if not GIS_AVAILABLE:pytest.skip('GIS unavailable')
- run=merced_pipeline();assert run['run_hash']==d['reference_provenance']['run_hash'];assert 'Historical GIS Cloud results are separate' in run['interpretation_boundary']
- # Compare all selected sites one-to-one; allow only projection roundoff (< 0.012 mm).
- for state,layer in [('initial','live_initial_sites'),('revised','live_revised_sites')]:
-  expected=sorted(tuple(x['geometry']['coordinates']) for x in sites if x['properties']['state']==state)
-  actual=sorted(tuple(x['geometry']['coordinates']) for x in run['layers'][layer]['features'])
-  assert len(expected)==len(actual)==5
-  for a,b in zip(expected,actual):
-   assert a==pytest.approx(b,rel=0,abs=1e-10)
+ run=merced_pipeline();assert 'Historical GIS Cloud results are separate' in run['interpretation_boundary']
+ # The frozen publication reference and newly deterministic live variant are distinct.
+ assert run['run_hash']!=d['reference_provenance']['run_hash']
+ p=run['selection_provenance'];assert p['tie_policy']=='score-descending-cell-id-ascending-v1'
+ assert p['initial_cell_ids']==[2119,2446,2128,2646,2694]
+ assert p['revised_cell_ids']==[2381,2646,2056,2706,2441]
+ assert [x['cell_ids'] for x in p['sensitivity']]==[[2381,2901,2504,2200,2056],[2381,2901,2646,2056,2504],[2381,2646,2056,2706,2441],[2381,2646,2056,2706,2441],[2646,2381,2056,2706,2441]]
+ m=run['metrics'];assert (m['analysis_cell_count'],m['negative_cnim2_cells'])==(1524,77)
+ assert m['selected_set_jaccard']==pytest.approx(1/9)
+ assert m['live_initial']['mean_distance_m']==pytest.approx(1539.6295786434819,rel=0,abs=1e-7)
+ assert m['live_revised']['mean_distance_m']==pytest.approx(1724.7085632909436,rel=0,abs=1e-7)
+ assert m['live_initial']['p90_distance_m']==pytest.approx(2835.2209388889855,rel=0,abs=1e-7)
+ assert m['live_revised']['p90_distance_m']==pytest.approx(3332.4956560293112,rel=0,abs=1e-7)
+ assert m['live_initial']['infeasible_assigned_share_pct']==pytest.approx(24.916373673247218)
+ assert m['live_revised']['infeasible_assigned_share_pct']==0
+ assert [x['mean_distance_m'] for x in m['corrected_weight_sensitivity']]==pytest.approx([1514.9308585520787,1626.8838372941852,1724.7085632909436,1724.7085632909436,1724.7085632909436],rel=0,abs=1e-7)
+ assert [x['p90_distance_m'] for x in m['corrected_weight_sensitivity']]==pytest.approx([2706.0681070892856,3234.8446193837,3332.4956560293112,3332.4956560293112,3332.4956560293112],rel=0,abs=1e-7)
+ for layer,key in [('live_initial_sites','initial_cell_ids'),('live_revised_sites','revised_cell_ids')]:
+  assert [f['properties']['cell_id'] for f in run['layers'][layer]['features']]==p[key]
+ assert all(f['properties']['CNIM2']>=0 for f in run['layers']['live_revised_sites']['features'])
+
+def test_explicit_tie_rule_is_independent_of_input_order():
+ import geopandas as gpd
+ from shapely.geometry import Point
+ from backend.gis_engine import _select_spaced
+ df=gpd.GeoDataFrame({'cell_id':[5,2,3,1,4],'score':[1,1,1,1,1]},geometry=[Point(x*1000,0) for x in [5,2,3,1,4]],crs=3310)
+ for seed in range(5):
+  assert list(_select_spaced(df.sample(frac=1,random_state=seed),'score',2,1500,tie_col='cell_id').cell_id)==[1,3]
