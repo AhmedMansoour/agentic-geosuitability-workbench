@@ -1,55 +1,50 @@
-name: Release validation
+name: Immutable RC8 reviewer source preparation
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    branches: [verification/rc8-source-archive]
 permissions:
   contents: read
 jobs:
-  application:
+  archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - name: Install pinned deployment dependencies
-        run: python -m pip install -r requirements-deploy.lock pytest playwright
-      - name: Verify source snapshot
-        run: python verification/verify_manifest.py
-      - name: Regression tests and rule examples
+          ref: dbaf786051ca957192286fa2d60d2667c15530dc
+          persist-credentials: false
+      - name: Verify and package exact deployed revision
+        shell: bash
         run: |
-          python -m pytest -q
-          python evals/run_evals.py
-      - name: Loopback API and deterministic GIS workflows
-        run: |
-          python verification/http_verify.py
-          python verification/workflow_verify.py
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
-      - name: Desktop and mobile browser workflows
-        run: python verification/browser_verify.py
+          set -euo pipefail
+          python verification/verify_manifest.py
+          git archive --format=zip --prefix=agentic-geosuitability-workbench/ HEAD > RC8_deployed_source_PRIVATE.zip
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile,subprocess
+          sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          assert sha=='dbaf786051ca957192286fa2d60d2667c15530dc'
+          m=json.loads(pathlib.Path('SHA256_MANIFEST.json').read_text())
+          p=pathlib.Path('RC8_deployed_source_PRIVATE.zip')
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              files={n.removeprefix('agentic-geosuitability-workbench/') for n in z.namelist() if not n.endswith('/')}
+              assert files==set(m)|{'SHA256_MANIFEST.json'}
+              for f,h in m.items():
+                  assert hashlib.sha256(z.read('agentic-geosuitability-workbench/'+f)).hexdigest()==h,f
+              assert not any(f.endswith(('.pdf','.pem','.key')) or f.startswith(('runtime/','.git/')) or f=='.env' for f in files)
+              skills=sorted(f for f in files if f.startswith('agents/') and f.endswith('/SKILL.md'))
+              assert len(skills)==11
+              with zipfile.ZipFile('RC8_specialist_instructions_PRIVATE.zip','w',zipfile.ZIP_DEFLATED) as a:
+                  for f in skills+['LICENSE']:
+                      a.writestr(f,z.read('agentic-geosuitability-workbench/'+f))
+          report={'commit':sha,'manifest_entries':len(m),'archive_files':len(files),'skills':skills,'archive_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'archive_bytes':p.stat().st_size,'scope':'Private source preparation only; no source distribution or license change authorized. File-path and manifest checks are not a comprehensive secret or rights audit.'}
+          pathlib.Path('RC8_source_archive_receipt.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: release-verification
+          name: rc8-private-source-preparation
           path: |
-            verification/local_http_verification.json
-            workflow_verification.json
-            browser_artifacts/
-          if-no-files-found: warn
-  container:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Build deployment image
-        run: docker build -t geosuitability-candidate .
-      - name: Run container smoke test
-        run: |
-          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
-          python verification/container_smoke.py
-      - name: Stop verification service
-        if: always()
-        run: docker rm -f geosuitability-check || true
+            RC8_deployed_source_PRIVATE.zip
+            RC8_specialist_instructions_PRIVATE.zip
+            RC8_source_archive_receipt.json
