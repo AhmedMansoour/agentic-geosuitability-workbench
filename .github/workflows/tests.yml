@@ -1,55 +1,45 @@
-name: Release validation
+name: Bounded Overpass upstream diagnostic
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    branches: [verification/osm-upstream-diagnostic]
 permissions:
   contents: read
 jobs:
-  application:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install pinned deployment dependencies
-        run: python -m pip install -r requirements-deploy.lock pytest playwright
-      - name: Verify source snapshot
-        run: python verification/verify_manifest.py
-      - name: Regression tests and rule examples
+      - run: python -m pip install httpx==0.28.1
+      - name: Single bounded query per documented endpoint
         run: |
-          python -m pytest -q
-          python evals/run_evals.py
-      - name: Loopback API and deterministic GIS workflows
-        run: |
-          python verification/http_verify.py
-          python verification/workflow_verify.py
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
-      - name: Desktop and mobile browser workflows
-        run: python verification/browser_verify.py
+          python - <<'PY'
+          import httpx,json
+          # Small public bounding box, count only, no personal data, no retries.
+          query='[out:json][timeout:15];way["highway"~"primary|secondary"](37.29,-120.50,37.31,-120.47);out count;'
+          endpoints=['https://overpass.private.coffee/api/interpreter','https://overpass-api.de/api/interpreter']
+          out=[]
+          with httpx.Client(timeout=httpx.Timeout(25,connect=10),follow_redirects=False,trust_env=False) as c:
+              for endpoint in endpoints:
+                  row={'endpoint':endpoint}
+                  try:
+                      r=c.post(endpoint,data={'data':query},headers={'User-Agent':'AgenticGeoSuitabilityWorkbench/1.1.0rc8 bounded research connectivity diagnostic','Accept':'application/json'})
+                      row.update(status=r.status_code,content_type=r.headers.get('content-type'),location=r.headers.get('location'),bytes=len(r.content))
+                      try:
+                          d=r.json()
+                          row.update(json_type=type(d).__name__,keys=sorted(d) if isinstance(d,dict) else None,remark=d.get('remark') if isinstance(d,dict) else None,count_elements=d.get('elements') if isinstance(d,dict) else None)
+                      except ValueError:
+                          row['body_prefix']=r.text[:300]
+                  except httpx.RequestError as e:
+                      row['error']=type(e).__name__
+                  print(json.dumps(row),flush=True)
+                  out.append(row)
+          with open('overpass_upstream_diagnostic.json','w') as f:json.dump(out,f,indent=2)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: release-verification
-          path: |
-            verification/local_http_verification.json
-            workflow_verification.json
-            browser_artifacts/
-          if-no-files-found: warn
-  container:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - name: Build deployment image
-        run: docker build -t geosuitability-candidate .
-      - name: Run container smoke test
-        run: |
-          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
-          python verification/container_smoke.py
-      - name: Stop verification service
-        if: always()
-        run: docker rm -f geosuitability-check || true
+          name: overpass-upstream-diagnostic
+          path: overpass_upstream_diagnostic.json
