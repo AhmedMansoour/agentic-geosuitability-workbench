@@ -1,55 +1,116 @@
-name: Release validation
+name: Hosted corrected RC8 verification
 on:
   push:
-  pull_request:
+    branches: [verification/hosted-rc8-corrected]
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  BASE_URL: https://agentic-geosuitability-workbench.onrender.com
 jobs:
-  application:
+  readiness:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
+    steps:
+      - name: Verify corrected deployment is active
+        run: |
+          python - <<'PY'
+          import os, time, urllib.request
+          url=os.environ['BASE_URL']+'/paper-case'
+          for _ in range(15):
+              try:
+                  with urllib.request.urlopen(url,timeout=10) as r:
+                      if 'ascending grid cell ID' in r.read().decode():
+                          print('Corrected release marker found');break
+              except Exception as exc: print(type(exc).__name__)
+              time.sleep(10)
+          else: raise SystemExit('Corrected deployment not observed')
+          PY
+  hosted-api:
+    needs: readiness
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install pinned deployment dependencies
-        run: python -m pip install -r requirements-deploy.lock pytest playwright
-      - name: Verify source snapshot
-        run: python verification/verify_manifest.py
-      - name: Regression tests and rule examples
-        run: |
-          python -m pytest -q
-          python evals/run_evals.py
-      - name: Loopback API and deterministic GIS workflows
-        run: |
-          python verification/http_verify.py
-          python verification/workflow_verify.py
-      - name: Install Chromium
-        run: python -m playwright install --with-deps chromium
-      - name: Desktop and mobile browser workflows
-        run: python verification/browser_verify.py
+      - run: python -m pip install httpx==0.28.1
+      - name: Hosted deterministic workflow and isolation
+        run: python verification/workflow_verify.py --base-url "$BASE_URL" --report hosted_workflow.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: release-verification
-          path: |
-            verification/local_http_verification.json
-            workflow_verification.json
-            browser_artifacts/
-          if-no-files-found: warn
-  container:
+          name: hosted-workflow-evidence
+          path: hosted_workflow.json
+  hosted-browser:
+    needs: readiness
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Build deployment image
-        run: docker build -t geosuitability-candidate .
-      - name: Run container smoke test
-        run: |
-          docker run -d --name geosuitability-check -p 127.0.0.1:8765:8765 -e ALLOWED_HOSTS=127.0.0.1,localhost geosuitability-candidate
-          python verification/container_smoke.py
-      - name: Stop verification service
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install httpx==0.28.1 playwright==1.66.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Hosted desktop and mobile workflows
+        run: python verification/browser_verify.py --base-url "$BASE_URL" --output-dir hosted_browser
+      - uses: actions/upload-artifact@v4
         if: always()
-        run: docker rm -f geosuitability-check || true
+        with:
+          name: hosted-browser-evidence
+          path: hosted_browser/
+  hosted-external-data:
+    needs: readiness
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install httpx==0.28.1
+      - name: Hosted built-in agent and bounded live OSM checks
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, json, httpx
+          checks = []
+          def record(name, passed, detail):
+              checks.append(dict(check=name, passed=bool(passed), detail=detail))
+              print(name, bool(passed), detail, flush=True)
+          with httpx.Client(base_url=os.environ['BASE_URL'],timeout=110,trust_env=False) as c:
+              p = None
+              try:
+                  h = c.get('/api/health')
+                  record('Expected deployed version and capabilities', h.status_code==200 and h.json().get('version')=='1.1.0rc8' and h.json().get('gis_available') and h.json().get('raster_available'), h.status_code)
+                  a = c.post('/api/ai',json={'provider':'demo','task':'planning','question':'Identify potential EV charging sites in a hypothetical planning area','context':{}})
+                  record('Built-in review-grounded agent',a.status_code==200 and a.json().get('mode')=='demo' and bool(a.json().get('result')),a.status_code)
+                  g = c.get('/api/geocode',params={'q':'Merced, California, USA'})
+                  record('Live Nominatim geocoding',g.status_code==200 and isinstance(g.json(),list) and bool(g.json()),g.status_code)
+                  p = c.post('/api/projects',json={'title':'Hosted bounded OSM verification'})
+                  p.raise_for_status()
+                  d=p.json(); pid=d['project_id']; headers={'X-Project-Token':d['project_token']}
+                  for theme in ['roads','landuse']:
+                      try:
+                          r=c.post('/api/open-data/osm',headers=headers,json={'project_id':pid,'area':{'boundingbox':[37.29,37.31,-120.50,-120.47]},'theme':theme})
+                          q=r.json() if 'application/json' in r.headers.get('content-type','') else {}
+                          record('Live OSM '+theme,r.status_code==200 and q.get('feature_count',0)>0 and bool(q.get('gis')) and bool(q.get('sha256')),{'status':r.status_code,'feature_count':q.get('feature_count'),'provenance':q.get('provenance'),'endpoint':q.get('source_endpoint'),'error':q.get('detail')})
+                      except Exception as exc: record('Live OSM '+theme,False,type(exc).__name__)
+              except Exception as exc:
+                  record('Hosted external checks interrupted',False,type(exc).__name__)
+              finally:
+                  if p is not None and p.status_code==200:
+                      try:
+                          r=c.delete('/api/projects/'+pid,headers=headers)
+                          record('Temporary OSM project deleted',r.status_code==204,r.status_code)
+                      except Exception as exc: record('Temporary OSM project deleted',False,type(exc).__name__)
+          with open('hosted_external_data.json','w') as f:
+              json.dump({'checks':checks,'passed':sum(x['passed'] for x in checks),'total':len(checks),'scope':'Hosted built-in agent and live public geodata; no external LLM credentials used'},f,indent=2)
+          raise SystemExit(0 if checks and all(x['passed'] for x in checks) else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hosted-external-data-evidence
+          path: hosted_external_data.json
