@@ -78,4 +78,10 @@ def test_merced_reference_and_live_engine():
  assert client.get(d['publication_figure']).status_code==200
  if not GIS_AVAILABLE:pytest.skip('GIS unavailable')
  run=merced_pipeline();assert run['run_hash']==d['reference_provenance']['run_hash'];assert 'Historical GIS Cloud results are separate' in run['interpretation_boundary']
- for state,layer in [('initial','live_initial_sites'),('revised','live_revised_sites')]:assert {tuple(x['geometry']['coordinates']) for x in sites if x['properties']['state']==state}=={tuple(x['geometry']['coordinates']) for x in run['layers'][layer]['features']}
+ # Compare all selected sites one-to-one; allow only projection roundoff (< 0.012 mm).
+ for state,layer in [('initial','live_initial_sites'),('revised','live_revised_sites')]:
+  expected=sorted(tuple(x['geometry']['coordinates']) for x in sites if x['properties']['state']==state)
+  actual=sorted(tuple(x['geometry']['coordinates']) for x in run['layers'][layer]['features'])
+  assert len(expected)==len(actual)==5
+  for a,b in zip(expected,actual):
+   assert a==pytest.approx(b,rel=0,abs=1e-10)
