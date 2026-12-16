@@ -337,13 +337,27 @@ async def fetch_osm(req:OpenDataRequest,request:Request):
         fname='osm_landuse.geojson'; source_note='OpenStreetMap land-use screening layer via Overpass'
     else:
         raise HTTPException(400,'Unsupported OSM theme.')
-    async with httpx.AsyncClient(timeout=95) as c:
-        r=await c.post('https://overpass-api.de/api/interpreter',content=q,headers={'User-Agent':f'AgenticGeoSuitabilityWorkbench/{APP_VERSION} public research service'})
+    # Public research applications use the documented Private.coffee instance.
+    # Never automatically retry a rate-limited upstream or substitute data silently.
+    endpoint='https://overpass.private.coffee/api/interpreter'
+    try:
+        async with httpx.AsyncClient(timeout=httpx.Timeout(90.0,connect=10.0)) as c:
+            r=await c.post(endpoint,data={'data':q},headers={'User-Agent':f'AgenticGeoSuitabilityWorkbench/{APP_VERSION} public research service'})
+    except httpx.RequestError as exc:
+        raise HTTPException(503,'OpenStreetMap acquisition is temporarily unavailable. Upload a prepared screening layer instead.') from exc
+    if r.status_code==429:
+        raise HTTPException(503,'The OpenStreetMap provider is rate limiting requests. Upload a prepared screening layer or retry later.')
     if r.status_code>=400:
-        raise HTTPException(502,f'Overpass request failed with status {r.status_code}.')
+        raise HTTPException(502,f'Overpass request failed with status {r.status_code}. Upload a prepared screening layer instead.')
     if len(r.content)>MAX_OPEN_DATA_BYTES:
         raise HTTPException(422,'The returned open-data layer is too large for the public service. Attach a prepared regional dataset instead.')
-    data=r.json(); feats=[]
+    try:
+        data=r.json()
+        if not isinstance(data,dict) or not isinstance(data.get('elements'),list) or data.get('remark'):
+            raise ValueError('Incomplete or invalid Overpass response')
+    except ValueError as exc:
+        raise HTTPException(502,'The OpenStreetMap provider returned an invalid or incomplete response. Upload a prepared screening layer instead.') from exc
+    feats=[]
     for el in data.get('elements',[]):
         if len(feats)>=25000:
             raise HTTPException(422,'The open-data result exceeds the public-service feature limit. Use a smaller study area.')
@@ -358,11 +372,11 @@ async def fetch_osm(req:OpenDataRequest,request:Request):
     fc={'type':'FeatureCollection','features':feats}
     raw=json.dumps(fc,ensure_ascii=False).encode('utf-8')
     pid=req.project_id
-    saved=save_upload(pid,fname,raw,{'extension':'.geojson','planner_supplied':False,'open_data_source':source_note})
+    saved=save_upload(pid,fname,raw,{'extension':'.geojson','planner_supplied':False,'open_data_source':source_note,'open_data_endpoint':endpoint})
     path=ROOT/saved['relative_path']; gis=inspect_vector(path) if GIS_AVAILABLE else None
     if gis: gis.pop('path',None)
     fields=sorted({k for f in feats[:200] for k in (f.get('properties') or {})})
-    return {'project_id':pid,'name':fname,'type':'OpenStreetMap vector data','feature_count':len(feats),'fields':fields,'geojson':fc,'gis':gis,'stored_path':saved['relative_path'],'sha256':saved['sha256'],'provenance':'OpenStreetMap via Overpass','note':source_note+'. Coverage and completeness must be evaluated for the current planning use.'}
+    return {'project_id':pid,'name':fname,'type':'OpenStreetMap vector data','feature_count':len(feats),'fields':fields,'geojson':fc,'gis':gis,'stored_path':saved['relative_path'],'sha256':saved['sha256'],'provenance':'OpenStreetMap via Overpass','source_endpoint':endpoint,'note':source_note+'. Coverage and completeness must be evaluated for the current planning use.'}
 
 @app.post('/api/bindings/propose')
 def binding_proposals(req:BindingRequest):

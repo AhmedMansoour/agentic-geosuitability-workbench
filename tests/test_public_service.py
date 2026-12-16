@@ -85,3 +85,27 @@ def test_user_can_delete_current_project() -> None:
     )
     assert response.status_code == 204
     assert not (RUNTIME / project_id).exists()
+
+
+def test_osm_upstream_connection_failure_is_structured():
+    import httpx
+    from unittest.mock import patch, AsyncMock
+    pid, token = _new_project()
+    try:
+        with patch('httpx.AsyncClient.post', new=AsyncMock(side_effect=httpx.ConnectError('offline'))):
+            response=client.post('/api/open-data/osm',headers={'X-Project-Token':token},json={'project_id':pid,'area':{'boundingbox':[37.29,37.31,-120.50,-120.47]},'theme':'roads'})
+        assert response.status_code==503 and 'Upload a prepared screening layer' in response.json()['detail']
+    finally:
+        delete_project(pid,token)
+
+
+def test_osm_invalid_upstream_payload_is_structured():
+    import httpx
+    from unittest.mock import patch, AsyncMock
+    pid, token = _new_project()
+    try:
+        with patch('httpx.AsyncClient.post', new=AsyncMock(return_value=httpx.Response(200,text='<html>unavailable</html>'))):
+            response=client.post('/api/open-data/osm',headers={'X-Project-Token':token},json={'project_id':pid,'area':{'boundingbox':[37.29,37.31,-120.50,-120.47]},'theme':'landuse'})
+        assert response.status_code==502 and 'invalid or incomplete response' in response.json()['detail']
+    finally:
+        delete_project(pid,token)

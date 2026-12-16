@@ -15,3 +15,7 @@ Do not publish the candidate until the software license, figure ownership, and d
 - SB 1000 low-utilization results (2026): https://data.ca.gov/%40california-energy-commission/sb-1000-low-utilization-results-2026 — Creative Commons Attribution listed.
 
 These catalog records support the general data-sharing route, but the exact originating vintage and utilization scenario for the frozen input extracts are not independently established by the current archive. Keep the approved inputs unchanged; do not substitute a current download for the frozen reference. Confirm the original release identity and applicable attribution before distribution.
+
+## Live OSM acquisition connector
+
+The hosted research application uses the public Private.coffee Overpass endpoint (https://overpass.private.coffee/api/interpreter; operator documentation: https://overpass.private.coffee/). OpenStreetMap attribution and ODbL obligations apply. Upstream errors or incomplete responses are reported without substituting data. Users may instead attach prepared, appropriately licensed screening layers. This connector is not a guaranteed data service.
