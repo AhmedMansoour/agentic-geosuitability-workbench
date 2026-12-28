@@ -18,10 +18,10 @@ def rows(name):
  with (K/name).open(encoding='utf-8') as f:return list(csv.DictReader(f))
 
 def test_canonical_registry_and_every_factor_support():
- c=get('/api/knowledge/core'); fs=c['factors']; f=rows('factor_incidence_matrix.csv'); assert len(f)==199==len({r['key'] for r in f}); assert len(fs)==59
- assert sum(x['review_frequency'] for x in fs)==1447
- assert sum(x['conditional_upper_frequency'] for x in fs)==1824
- health=get('/api/health'); assert health['study_factor_incidences']==1447 and health['study_method_incidences']==458 and health['insufficient_factor_method_cells']==403
+ c=get('/api/knowledge/core'); fs=c['factors']; f=rows('factor_incidence_matrix.csv'); assert len(f)==196==len({r['key'] for r in f}); assert len(fs)==59
+ assert sum(x['review_frequency'] for x in fs)==1424
+ assert sum(x['conditional_upper_frequency'] for x in fs)==1797
+ health=get('/api/health'); assert health['study_factor_incidences']==1424 and health['study_method_incidences']==452 and health['insufficient_factor_method_cells']==399
  support=json.loads((K/'factor_support.json').read_text())['factors']
  for x in fs:
   expected={r['key'] for r in f if int(r[x['name']])}; assert len(expected)==x['review_frequency']
@@ -36,12 +36,12 @@ def test_every_pair_and_six_sectors():
   for a,b in itertools.combinations(labels,2):
    na=sum(int(x[a]) for x in r);nb=sum(int(x[b]) for x in r);ab=sum(int(x[a])*int(x[b]) for x in r)
    if not ab:continue
-   phi=(199*ab-na*nb)/math.sqrt(na*nb*(199-na)*(199-nb));expected[frozenset([a,b])]=(ab,phi,199*ab/(na*nb))
+   phi=(196*ab-na*nb)/math.sqrt(na*nb*(196-na)*(196-nb));expected[frozenset([a,b])]=(ab,phi,196*ab/(na*nb))
   assert len(ps)==len(expected)
   for p in ps:
    ab,phi,lift=expected[frozenset([p[kind+'_a'],p[kind+'_b']])];assert p['n_ab']==ab and abs(p['phi']-phi)<1e-12 and abs(p['lift']-lift)<1e-12
-  if kind=='factor':assert sum(x['n_ab']>=2 for x in ps)==640
- sectors=get('/api/knowledge/sectors')['sectors']; assert len(sectors)==6 and sum(s['study_count'] for s in sectors)==199
+  if kind=='factor':assert sum(x['n_ab']>=2 for x in ps)==631
+ sectors=get('/api/knowledge/sectors')['sectors']; assert len(sectors)==6 and sum(s['study_count'] for s in sectors)==196
  for sec in sectors:
   d=get('/api/knowledge/sector/'+sec['slug']); ks={s['key'] for s in d['review_studies']}; assert len(ks)==sec['study_count']
   for x in d['top_harmonized_factors']:assert x['n']==sum(int(r[x['name']]) for r in f if r['key'] in ks)
@@ -53,10 +53,10 @@ def test_study_evidence_flags_and_uncertainty():
  for p in d:
   k=p['paper_key'];assert set(p['documented_factors'])=={l for l in factors if int(f[k][l])};assert set(p['documented_methods'])=={l for l in methods if int(m[k][l])};assert not set(p['documented_factors'])&set(p['insufficient_factor_evidence']);assert not set(p['documented_methods'])&set(p['insufficient_method_evidence'])
   assert len(p['checking_status'])==4
- assert sum(len(p['insufficient_factor_evidence']) for p in d)==377;assert sum(len(p['insufficient_method_evidence']) for p in d)==26
- checks=get('/api/knowledge/checks')['checks']; assert len(checks)==4 and sum(x['n'] for x in checks)==269 and sum(x['not_established'] for x in checks)==470 and sum(x['insufficient_evidence'] for x in checks)==57
- assert sum(x['n'] for x in c['methods']['methods'])==458
- assert sum(x['conditional_upper_n'] for x in c['methods']['methods'])==484
+ assert sum(len(p['insufficient_factor_evidence']) for p in d)==373;assert sum(len(p['insufficient_method_evidence']) for p in d)==26
+ checks=get('/api/knowledge/checks')['checks']; assert len(checks)==4 and sum(x['n'] for x in checks)==266 and sum(x['not_established'] for x in checks)==461 and sum(x['insufficient_evidence'] for x in checks)==57
+ assert sum(x['n'] for x in c['methods']['methods'])==452
+ assert sum(x['conditional_upper_n'] for x in c['methods']['methods'])==478
  assert 'drive.google.com' not in json.dumps(d)
 
 def test_six_sector_recommendations_and_provider_prompt():
@@ -65,7 +65,7 @@ def test_six_sector_recommendations_and_provider_prompt():
   r=client.post('/api/recommend/factors',json={'question':'Find suitable sites for '+sec['name'],'sector':sec['slug']});assert r.status_code==200
   for x in r.json()['factors']:assert x['review_frequency']==reg[x['code']]['review_frequency'];assert x['sector_counts']==reg[x['code']]['sector_counts'];assert x['suggested_role']=='review with planner'
  async def mock_complete(provider,model,api_key,prompt,base_url):
-  assert '1,447 documented study-factor incidences' in prompt and '458 documented method incidences' in prompt and '403 factor/method mappings' in prompt and '2,653' not in prompt
+  assert '1,424 documented study-factor incidences' in prompt and '452 documented method incidences' in prompt and '399 factor/method mappings' in prompt and '2,653' not in prompt
   return 'Mock only: prompt verified.'
  with patch('backend.app.complete',side_effect=mock_complete):
   r=client.post('/api/ai',json={'provider':'openai','model':'mock','task':'factors','question':'EV charging','context':{'sector':'ev_charging'}});assert r.status_code==200,r.text

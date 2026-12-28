@@ -1,7 +1,7 @@
 {
   "slug": "urban_expansion",
   "name": "Urban expansion and zoning",
-  "study_count": 130,
+  "study_count": 128,
   "review_studies": [
     {
       "key": "dai2001geo",
@@ -84,7 +84,7 @@
       "n_factors": 5,
       "n_methods": 2,
       "location": "Camp Tapico, Kalkaska, Michigan, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -350,7 +350,7 @@
       "n_factors": 7,
       "n_methods": 2,
       "location": "New York City, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -490,7 +490,7 @@
       "n_factors": 10,
       "n_methods": 3,
       "location": "Boulder County, Colorado, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -505,20 +505,6 @@
       "n_methods": 2,
       "location": "Beykoz, Istanbul, Turkey",
       "geographic_group": "Turkey",
-      "source_identity_status": "verified"
-    },
-    {
-      "key": "bwadi2018water",
-      "sector": "Urban_expansion",
-      "sector_short": "UE",
-      "year": 2019,
-      "first_author": "Bwadi",
-      "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-      "doi": "10.1111/sjtg.12250",
-      "n_factors": 4,
-      "n_methods": 2,
-      "location": "Negeri Sembilan, Malaysia",
-      "geographic_group": "Malaysia",
       "source_identity_status": "verified"
     },
     {
@@ -924,21 +910,7 @@
       "n_factors": 7,
       "n_methods": 4,
       "location": "Famagusta, Northern Cyprus",
-      "geographic_group": "Cyprus (northern case)",
-      "source_identity_status": "verified"
-    },
-    {
-      "key": "morales2021establishm",
-      "sector": "Urban_expansion",
-      "sector_short": "UE",
-      "year": 2021,
-      "first_author": "Morales",
-      "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-      "doi": "10.3390/land10030235",
-      "n_factors": 6,
-      "n_methods": 1,
-      "location": "Philippines (expert elicitation, no spatial case execution)",
-      "geographic_group": "No executed spatial case",
+      "geographic_group": "Northern Cyprus",
       "source_identity_status": "verified"
     },
     {
@@ -1829,48 +1801,48 @@
       "code": "T1.10",
       "name": "Slope",
       "domain": "Physical and topographic",
-      "n": 97,
-      "conditional_upper_n": 100,
+      "n": 96,
+      "conditional_upper_n": 99,
       "boundary": "Terrain steepness represented in degrees, percentage, or classes."
     },
     {
       "code": "T1.08",
       "name": "Land use / Land cover",
       "domain": "Physical and topographic",
-      "n": 88,
-      "conditional_upper_n": 97,
+      "n": 87,
+      "conditional_upper_n": 96,
       "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
     },
     {
       "code": "T2.05",
       "name": "Distance to roads",
       "domain": "Infrastructural and accessibility",
-      "n": 82,
-      "conditional_upper_n": 88,
+      "n": 81,
+      "conditional_upper_n": 87,
       "boundary": "Geometric proximity to roads, streets, or highways."
     },
     {
       "code": "T1.09",
       "name": "Proximity to water bodies",
       "domain": "Physical and topographic",
-      "n": 73,
-      "conditional_upper_n": 82,
+      "n": 71,
+      "conditional_upper_n": 80,
       "boundary": "Geometric proximity to inland surface-water features."
     },
     {
       "code": "T1.05",
       "name": "Elevation / DEM",
       "domain": "Physical and topographic",
-      "n": 56,
-      "conditional_upper_n": 59,
+      "n": 55,
+      "conditional_upper_n": 58,
       "boundary": "Ground height represented directly or through a digital elevation model."
     },
     {
       "code": "T1.11",
       "name": "Soil type",
       "domain": "Physical and topographic",
-      "n": 39,
-      "conditional_upper_n": 50,
+      "n": 37,
+      "conditional_upper_n": 48,
       "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
     },
     {
@@ -1910,7 +1882,7 @@
       "name": "Distance to transit stops",
       "domain": "Infrastructural and accessibility",
       "n": 25,
-      "conditional_upper_n": 29,
+      "conditional_upper_n": 28,
       "boundary": "Proximity to public-transport stops, stations, or entrances."
     },
     {
@@ -1918,7 +1890,7 @@
       "name": "Exclusion / buffer zones",
       "domain": "Policy, risk, and regulatory",
       "n": 25,
-      "conditional_upper_n": 59,
+      "conditional_upper_n": 58,
       "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
     },
     {
@@ -1926,7 +1898,7 @@
       "name": "Hospital proximity",
       "domain": "Socioeconomic and demand",
       "n": 25,
-      "conditional_upper_n": 33,
+      "conditional_upper_n": 32,
       "boundary": "Proximity to hospitals or other health-care facilities."
     },
     {
@@ -1997,8 +1969,8 @@
       "code": "T4.14",
       "name": "Temperature / Thermal",
       "domain": "Environmental and ecological",
-      "n": 12,
-      "conditional_upper_n": 13,
+      "n": 11,
+      "conditional_upper_n": 12,
       "boundary": "Ambient or surface-temperature condition relevant to exposure, comfort, or energy performance."
     },
     {
@@ -2010,19 +1982,11 @@
       "boundary": "Potential for soil or coastal erosion."
     },
     {
-      "code": "T1.02",
-      "name": "Coastline proximity",
-      "domain": "Physical and topographic",
-      "n": 10,
-      "conditional_upper_n": 14,
-      "boundary": "Geometric proximity to the coastline or marine edge."
-    },
-    {
       "code": "T2.07",
       "name": "Distance to utilities",
       "domain": "Infrastructural and accessibility",
       "n": 10,
-      "conditional_upper_n": 19,
+      "conditional_upper_n": 18,
       "boundary": "Proximity to utility networks or service infrastructure not represented by a more specific factor."
     },
     {
@@ -2032,6 +1996,14 @@
       "n": 10,
       "conditional_upper_n": 18,
       "boundary": "Expected flood hazard or risk, distinct from mapped floodplain extent."
+    },
+    {
+      "code": "T1.02",
+      "name": "Coastline proximity",
+      "domain": "Physical and topographic",
+      "n": 9,
+      "conditional_upper_n": 13,
+      "boundary": "Geometric proximity to the coastline or marine edge."
     },
     {
       "code": "T2.02",
@@ -2246,13 +2218,13 @@
     {
       "signal": "AHP",
       "workflow_function": "Structured weight derivation",
-      "n": 118,
+      "n": 116,
       "rule": "Applied pairwise comparison weighting or decision calculation; naming AHP, generic expert scores or upstream reuse alone is insufficient."
     },
     {
       "signal": "Overlay/WLC",
       "workflow_function": "Comparative-criterion aggregation",
-      "n": 115,
+      "n": 114,
       "rule": "Executed additive weighted overlay or weighted summation of suitability criteria; fuzzy gamma, TOPSIS, multiplicative WPM and Bayesian inference are distinct. Explicit implemented weighted overlay may be supported without a printed equation; vague layer combination alone is insufficient."
     },
     {
@@ -2379,7 +2351,6 @@
     "Anatolian Istanbul, Turkey",
     "Boulder County, Colorado, USA",
     "Beykoz, Istanbul, Turkey",
-    "Negeri Sembilan, Malaysia",
     "Fuping County, China",
     "Srinagar and Jammu, India",
     "Changzhou illustrative methodology, China",
@@ -2409,7 +2380,6 @@
     "Midnapore, West Bengal, India",
     "Shenzhen reported, China; Wenchuan river/county passages unresolved",
     "Famagusta, Northern Cyprus",
-    "Philippines (expert elicitation, no spatial case execution)",
     "Mersin, Turkey",
     "Pendang, Kedah, Malaysia",
     "Ismailia Governorate, Egypt",

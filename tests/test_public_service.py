@@ -19,7 +19,7 @@ def _new_project() -> tuple[str, str]:
 def test_health_and_paper_route() -> None:
     health = client.get("/api/health")
     assert health.status_code == 200
-    assert health.json()["version"] == APP_VERSION == "1.1.0rc8"
+    assert health.json()["version"] == APP_VERSION == "1.1.0rc9"
     assert health.json()["release_mode"] == "public-source-candidate"
 
     paper = client.get("/paper-case")

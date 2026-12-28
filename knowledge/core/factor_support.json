@@ -1,5 +1,5 @@
 {
-  "source": "R1-Pass11B-Pass12 documented factor incidence matrix",
+  "source": "JEMA R1 — final 196-publication review matrices",
   "factors": {
     "Aspect": [
       {
@@ -97,7 +97,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -423,20 +423,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "song2021railway",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -533,7 +519,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -576,20 +562,6 @@
         "n_methods": 3,
         "location": "Pendik, Istanbul, Turkey",
         "geographic_group": "Turkey",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
         "source_identity_status": "verified"
       },
       {
@@ -660,7 +632,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -802,7 +774,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -944,7 +916,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -972,7 +944,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -1155,20 +1127,6 @@
         "n_methods": 2,
         "location": "Shenzhen reported, China; Wenchuan river/county passages unresolved",
         "geographic_group": "China",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
         "source_identity_status": "verified"
       },
       {
@@ -1564,20 +1522,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "erkan2020combining",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -1740,7 +1684,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -1954,7 +1898,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       }
     ],
@@ -2068,7 +2012,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -2500,7 +2444,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -2614,7 +2558,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -2784,7 +2728,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -2883,20 +2827,6 @@
         "n_methods": 2,
         "location": "Beykoz, Istanbul, Turkey",
         "geographic_group": "Turkey",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "bwadi2018water",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2019,
-        "first_author": "Bwadi",
-        "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-        "doi": "10.1111/sjtg.12250",
-        "n_factors": 4,
-        "n_methods": 2,
-        "location": "Negeri Sembilan, Malaysia",
-        "geographic_group": "Malaysia",
         "source_identity_status": "verified"
       },
       {
@@ -3204,7 +3134,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -3824,20 +3754,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "gumusay2016marina",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -4042,7 +3958,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -4256,7 +4172,7 @@
         "n_factors": 5,
         "n_methods": 2,
         "location": "Camp Tapico, Kalkaska, Michigan, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -4410,7 +4326,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -4425,20 +4341,6 @@
         "n_methods": 2,
         "location": "Beykoz, Istanbul, Turkey",
         "geographic_group": "Turkey",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "bwadi2018water",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2019,
-        "first_author": "Bwadi",
-        "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-        "doi": "10.1111/sjtg.12250",
-        "n_factors": 4,
-        "n_methods": 2,
-        "location": "Negeri Sembilan, Malaysia",
-        "geographic_group": "Malaysia",
         "source_identity_status": "verified"
       },
       {
@@ -4649,20 +4551,6 @@
         "n_methods": 2,
         "location": "Kuala Terengganu, Malaysia",
         "geographic_group": "Malaysia",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
         "source_identity_status": "verified"
       },
       {
@@ -5254,20 +5142,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "erkan2020combining",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -5458,7 +5332,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -5754,7 +5628,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -5994,7 +5868,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -6092,7 +5966,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -6345,20 +6219,6 @@
         "n_methods": 2,
         "location": "Shenzhen reported, China; Wenchuan river/county passages unresolved",
         "geographic_group": "China",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
         "source_identity_status": "verified"
       },
       {
@@ -7076,20 +6936,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "gumusay2016marina",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -7322,7 +7168,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -7520,7 +7366,7 @@
         "n_factors": 5,
         "n_methods": 1,
         "location": "Winchester District, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -7590,7 +7436,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -7732,7 +7578,7 @@
         "n_factors": 5,
         "n_methods": 2,
         "location": "Camp Tapico, Kalkaska, Michigan, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -7817,20 +7663,6 @@
         "n_methods": 2,
         "location": "El Ain El Sokhna, south of Suez, Egypt",
         "geographic_group": "Egypt",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "bwadi2018water",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2019,
-        "first_author": "Bwadi",
-        "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-        "doi": "10.1111/sjtg.12250",
-        "n_factors": 4,
-        "n_methods": 2,
-        "location": "Negeri Sembilan, Malaysia",
-        "geographic_group": "Malaysia",
         "source_identity_status": "verified"
       },
       {
@@ -7984,21 +7816,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -8290,7 +8108,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -8902,7 +8720,7 @@
         "n_factors": 5,
         "n_methods": 2,
         "location": "Camp Tapico, Kalkaska, Michigan, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -9086,20 +8904,6 @@
         "location": "Inegol, Turkey",
         "geographic_group": "Turkey",
         "source_identity_status": "verified"
-      },
-      {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
       },
       {
         "key": "erkan2020combining",
@@ -9704,7 +9508,7 @@
         "n_factors": 5,
         "n_methods": 2,
         "location": "Camp Tapico, Kalkaska, Michigan, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -9970,7 +9774,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -10166,21 +9970,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "morales2021establishm",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2021,
-        "first_author": "Morales",
-        "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-        "doi": "10.3390/land10030235",
-        "n_factors": 6,
-        "n_methods": 1,
-        "location": "Philippines (expert elicitation, no spatial case execution)",
-        "geographic_group": "No executed spatial case",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -10842,20 +10632,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "gumusay2016marina",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -11158,7 +10934,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -11496,7 +11272,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -12004,7 +11780,7 @@
         "n_factors": 5,
         "n_methods": 2,
         "location": "Camp Tapico, Kalkaska, Michigan, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -12454,7 +12230,7 @@
         "n_factors": 5,
         "n_methods": 1,
         "location": "Winchester District, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -12552,7 +12328,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       }
     ],
@@ -12566,7 +12342,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -12686,20 +12462,6 @@
         "source_identity_status": "not established in archived verification"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "nyimbili2020comparativ",
         "sector": "Disaster_shelters",
         "sector_short": "DS",
@@ -12752,7 +12514,7 @@
         "n_factors": 5,
         "n_methods": 1,
         "location": "Winchester District, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -12766,7 +12528,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -12982,7 +12744,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       }
     ],
@@ -13054,7 +12816,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -13124,7 +12886,7 @@
         "n_factors": 3,
         "n_methods": 2,
         "location": "Oahu, Hawaii, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -13716,7 +13478,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -13984,7 +13746,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -14296,7 +14058,7 @@
         "n_factors": 3,
         "n_methods": 2,
         "location": "Oahu, Hawaii, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -14450,7 +14212,7 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
         "source_identity_status": "verified"
@@ -14508,7 +14270,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -14806,20 +14568,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "calskan2023cartograph",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -15026,7 +14774,7 @@
         "n_factors": 5,
         "n_methods": 1,
         "location": "Winchester District, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -15082,7 +14830,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -15096,7 +14844,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -15480,7 +15228,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       }
     ],
@@ -15650,7 +15398,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -15880,7 +15628,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -16098,20 +15846,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "gumusay2016marina",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -16194,7 +15928,7 @@
         "n_factors": 7,
         "n_methods": 2,
         "location": "New York City, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -16404,7 +16138,7 @@
         "n_factors": 7,
         "n_methods": 3,
         "location": "Oklahoma, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       }
     ],
@@ -16476,7 +16210,7 @@
         "n_factors": 10,
         "n_methods": 3,
         "location": "Boulder County, Colorado, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -16588,7 +16322,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -16900,20 +16634,6 @@
         "location": "Kamalamai municipality, Sindhuli, Nepal",
         "geographic_group": "Nepal",
         "source_identity_status": "verified"
-      },
-      {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
       },
       {
         "key": "gumusay2016marina",
@@ -17420,7 +17140,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       }
     ],
@@ -18030,20 +17750,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "zhou2025three",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -18096,23 +17802,9 @@
         "title": "Integrated Evaluation of Urban Development Suitability Based on Remote Sensing and GIS Techniques – A Case Study in Jingjinji Area, China",
         "doi": "10.3390/s8095975",
         "n_factors": 7,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Jingjinji (Beijing–Tianjin–Hebei), China",
         "geographic_group": "China",
-        "source_identity_status": "verified"
-      },
-      {
-        "key": "bwadi2018water",
-        "sector": "Urban_expansion",
-        "sector_short": "UE",
-        "year": 2019,
-        "first_author": "Bwadi",
-        "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-        "doi": "10.1111/sjtg.12250",
-        "n_factors": 4,
-        "n_methods": 2,
-        "location": "Negeri Sembilan, Malaysia",
-        "geographic_group": "Malaysia",
         "source_identity_status": "verified"
       },
       {
@@ -18690,7 +18382,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -18930,7 +18622,7 @@
         "n_factors": 3,
         "n_methods": 2,
         "location": "Oahu, Hawaii, USA",
-        "geographic_group": "USA",
+        "geographic_group": "United States",
         "source_identity_status": "verified"
       },
       {
@@ -19242,7 +18934,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -19400,20 +19092,6 @@
         "source_identity_status": "verified"
       },
       {
-        "key": "husain2012tnb",
-        "sector": "Transport_hubs",
-        "sector_short": "TH",
-        "year": 2022,
-        "first_author": "Mustafa",
-        "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-        "doi": null,
-        "n_factors": 13,
-        "n_methods": 3,
-        "location": "Cameron Highlands, Malaysia",
-        "geographic_group": "Malaysia",
-        "source_identity_status": "not established in archived verification"
-      },
-      {
         "key": "ajman2021environmen",
         "sector": "Transport_hubs",
         "sector_short": "TH",
@@ -19548,7 +19226,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -19620,7 +19298,7 @@
         "n_factors": 5,
         "n_methods": 1,
         "location": "Winchester District, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       },
       {
@@ -19662,7 +19340,7 @@
         "n_factors": 6,
         "n_methods": 2,
         "location": "Birmingham, UK",
-        "geographic_group": "UK",
+        "geographic_group": "United Kingdom",
         "source_identity_status": "verified"
       }
     ],
@@ -19875,7 +19553,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"
@@ -20075,7 +19753,7 @@
         "n_factors": 7,
         "n_methods": 4,
         "location": "Famagusta, Northern Cyprus",
-        "geographic_group": "Cyprus (northern case)",
+        "geographic_group": "Northern Cyprus",
         "source_identity_status": "verified"
       },
       {
@@ -20297,7 +19975,7 @@
         "title": "Delineating suitable site for settlement in potential earthquake vulnerable areas using spatial multi-criteria decision analysis in the Sukabumi regency, indonesia",
         "doi": "10.24425/jwld.2022.140775",
         "n_factors": 10,
-        "n_methods": 1,
+        "n_methods": 2,
         "location": "Sukabumi Regency, Indonesia",
         "geographic_group": "Indonesia",
         "source_identity_status": "verified"

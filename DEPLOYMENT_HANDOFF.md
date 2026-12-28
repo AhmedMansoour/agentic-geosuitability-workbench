@@ -1,11 +1,11 @@
-# Deployment handoff — v1.1.0rc8
+# Deployment handoff — v1.1.0rc9
 
 This package is staged for source publication after license and redistribution approval and target-host verification. Deployment credentials, temporary project files and private scientific evidence are excluded. Source publication does not require the server to expose its source filesystem.
 
 ## Routes
 - `/`: general workspace and synthetic guided example.
 - `/paper-case`: locked Merced reference and live deterministic replay.
-- `/api/health`: must report version `1.1.0rc8`, release mode `public-source-candidate`, and the approved knowledge counts.
+- `/api/health`: must report version `1.1.0rc9`, release mode `public-source-candidate`, and the approved knowledge counts.
 
 ## Installation and verification
 1. Run the local commands in README. Build the provided Dockerfile on a supported host and confirm that the dependency lock resolves.

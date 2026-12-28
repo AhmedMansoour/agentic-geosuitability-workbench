@@ -1,8 +1,8 @@
 {
-  "version": "R1-Pass15Q-Dong-Ambarwulan",
-  "paper_count": 199,
+  "version": "R1-196",
+  "paper_count": 196,
   "harmonized_factors": 59,
-  "study_factor_incidences": 1447,
+  "study_factor_incidences": 1424,
   "domains": [
     "Physical and topographic",
     "Infrastructural and accessibility",
@@ -50,16 +50,16 @@
     "analysis_only_names_not_in_authoritative_glossary": [],
     "authoritative_glossary_names_not_in_analysis_stats": []
   },
-  "study_method_incidences": 458,
-  "conditional_upper_factor_incidences": 1824,
-  "conditional_upper_method_incidences": 484,
-  "insufficient_factor_method_cells": 403,
-  "checking_performed": 269,
-  "checking_not_established": 470,
+  "study_method_incidences": 452,
+  "conditional_upper_factor_incidences": 1797,
+  "conditional_upper_method_incidences": 478,
+  "insufficient_factor_method_cells": 399,
+  "checking_performed": 266,
+  "checking_not_established": 461,
   "checking_insufficient_evidence": 57,
-  "release_status": "local deployment candidate; not live",
+  "release_status": "public-source release; hosting status reported separately",
   "independent_human_coding": "not established",
   "publication_integrity": "partial; not exhaustively cleared",
   "factor_graph_rule": "joint documented incidence >=2",
-  "factor_graph_edges": 640
+  "factor_graph_edges": 631
 }

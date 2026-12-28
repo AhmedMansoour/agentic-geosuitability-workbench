@@ -250,10 +250,6 @@ akbulut2018evaluating,Urban_expansion,2018,Land use / Land cover
 akbulut2018evaluating,Urban_expansion,2018,Proximity to water bodies
 akbulut2018evaluating,Urban_expansion,2018,Slope
 akbulut2018evaluating,Urban_expansion,2018,Protected areas
-bwadi2018water,Urban_expansion,2019,Land use / Land cover
-bwadi2018water,Urban_expansion,2019,Proximity to water bodies
-bwadi2018water,Urban_expansion,2019,Soil type
-bwadi2018water,Urban_expansion,2019,Temperature / Thermal
 li2018green,Urban_expansion,2018,Elevation / DEM
 li2018green,Urban_expansion,2018,Land use / Land cover
 li2018green,Urban_expansion,2018,Proximity to water bodies
@@ -454,12 +450,6 @@ kara2021predict,Urban_expansion,2021,Green space proximity
 kara2021predict,Urban_expansion,2021,Cultural heritage
 kara2021predict,Urban_expansion,2021,Exclusion / buffer zones
 kara2021predict,Urban_expansion,2021,Protected areas
-morales2021establishm,Urban_expansion,2021,Coastline proximity
-morales2021establishm,Urban_expansion,2021,Elevation / DEM
-morales2021establishm,Urban_expansion,2021,Proximity to water bodies
-morales2021establishm,Urban_expansion,2021,Slope
-morales2021establishm,Urban_expansion,2021,Soil type
-morales2021establishm,Urban_expansion,2021,Distance to roads
 okten2021residentia,Urban_expansion,2021,Coastline proximity
 okten2021residentia,Urban_expansion,2021,Land use / Land cover
 okten2021residentia,Urban_expansion,2021,Slope
@@ -934,19 +924,6 @@ subedi2025abuse,Urban_expansion,2023,Landslide risk
 brunner2011analytic,Transport_hubs,2011,Employment / jobs
 brunner2011analytic,Transport_hubs,2011,Population count
 brunner2011analytic,Transport_hubs,2011,Disaster risk zone
-husain2012tnb,Transport_hubs,2022,Aspect
-husain2012tnb,Transport_hubs,2022,Elevation / DEM
-husain2012tnb,Transport_hubs,2022,Land use / Land cover
-husain2012tnb,Transport_hubs,2022,Proximity to water bodies
-husain2012tnb,Transport_hubs,2022,Slope
-husain2012tnb,Transport_hubs,2022,Distance to power grid
-husain2012tnb,Transport_hubs,2022,Distance to roads
-husain2012tnb,Transport_hubs,2022,Service coverage area
-husain2012tnb,Transport_hubs,2022,Population density
-husain2012tnb,Transport_hubs,2022,Erosion risk
-husain2012tnb,Transport_hubs,2022,Landslide risk
-husain2012tnb,Transport_hubs,2022,Solar radiation
-husain2012tnb,Transport_hubs,2022,Exclusion / buffer zones
 gumusay2016marina,Transport_hubs,2016,Geology / Lithology
 gumusay2016marina,Transport_hubs,2016,Land use / Land cover
 gumusay2016marina,Transport_hubs,2016,Slope

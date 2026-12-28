@@ -14,10 +14,10 @@
     <div class="brand">
       <div class="brand-mark"><i class="fa-solid fa-location-crosshairs"></i></div>
       <div><div class="brand-title">Agentic GeoSuitability</div><div class="brand-sub">Research workbench · Reliable, traceable and revisable spatial decisions</div></div>
-      <span class="version">v1.1.0rc8</span>
+      <span class="version">v1.1.0rc9</span>
     </div>
     <div class="top-actions">
-      <div class="knowledge-pill"><b>199</b> studies <span>·</span> <b>59</b> factors <span>·</span> <b>1,447</b> incidences <span>·</span> <b id="projectBadge">PROJECT …</b></div>
+      <div class="knowledge-pill"><b>196</b> studies <span>·</span> <b>59</b> factors <span>·</span> <b>1,424</b> incidences <span>·</span> <b id="projectBadge">PROJECT …</b></div>
       <button class="btn ghost" id="newDecision"><i class="fa-solid fa-plus"></i> New decision</button>
       <button class="btn ghost" id="loadMerced"><i class="fa-solid fa-bolt"></i> Reproduce Merced case</button>
       <button class="btn ghost" id="exportState"><i class="fa-solid fa-file-export"></i> Export decision record</button>
@@ -82,7 +82,7 @@
       <section class="left-view" id="left-evidence">
         <div class="section-head"><div><h2>Evidence basis</h2><p>Curated review knowledge and project provenance.</p></div></div>
         <div class="evidence-card"><span class="badge review">REVIEW</span><b>Authoritative factor glossary</b><p>59 harmonized factors with operational boundaries and principal labels.</p></div>
-        <div class="evidence-card"><span class="badge review">REVIEW</span><b>Study incidence layer</b><p>1,447 documented study–factor incidences across 199 publications; Uncertain classifications are retained separately from documented occurrences.</p></div>
+        <div class="evidence-card"><span class="badge review">REVIEW</span><b>Study incidence layer</b><p>1,424 documented study–factor incidences across 196 publications; Uncertain classifications are retained separately from documented occurrences.</p></div>
         <div class="evidence-card"><span class="badge rule">RULE</span><b>Interpretation boundary</b><p>Frequency supports retrieval and completeness. It is never a weight or proof of importance.</p></div>
         <div class="evidence-card"><span class="badge rule">RULE</span><b>Relationship boundary</b><p>Study co-selection is not spatial correlation, multicollinearity, redundancy, or causation.</p></div>
         <div class="evidence-card"><span class="badge human">HUMAN</span><b>Authority</b><p>Contested requirements, consequential assumptions, and implementation approval remain human decisions.</p></div>
@@ -158,7 +158,7 @@
       <div class="center-view" id="view-results">
         <div class="view-head"><div><h2>Decision results and revision consequences</h2><p>Inspect the output, eligibility and accessibility trade-offs, then export the decision record.</p></div></div>
         <div id="mercedLogic" class="merced-logic" hidden></div><div id="referenceResults" hidden><div class="result-subhead"><b>Verified Merced reference metrics</b><span>Independently checked local reconstruction.</span></div><div class="metrics" id="metrics"></div></div>
-        <div class="result-subhead"><b>Live deterministic execution</b><span>Computed by the deterministic v1.1.0rc8 GIS engine from the accepted project data bindings.</span></div><div class="metrics" id="liveMetrics"><div class="empty-state">Run deterministic GIS execution to populate live metrics.</div></div>
+        <div class="result-subhead"><b>Live deterministic execution</b><span>Computed by the deterministic v1.1.0rc9 GIS engine from the accepted project data bindings.</span></div><div class="metrics" id="liveMetrics"><div class="empty-state">Run deterministic GIS execution to populate live metrics.</div></div>
         <div class="result-layout"><div class="result-card" id="referenceFigureCard" hidden><h3>Publication reference</h3><img id="publicationFigure" alt="Merced demonstration reference figure" /><p>The verified local reference is distinct from historical outputs and fresh live runs. The live engine resolves equal-score candidates by ascending grid cell ID, so its outputs may differ from the frozen reference.</p></div><div class="result-card"><h3>Decision record snapshot</h3><div id="recordSnapshot"></div></div></div>
       </div>
     </section>
@@ -188,7 +188,7 @@
   <div class="modal-actions"><span id="aiTestResult"></span><button class="btn ghost" id="testAi">Test</button><button class="btn primary" id="saveAi">Use connection</button></div>
 </div></div>
 
-<div class="modal" id="aboutModal"><div class="modal-card about-modal"><div class="modal-head"><div><h2>About this research service</h2><p>Agentic GeoSuitability Workbench · v1.1.0rc8</p></div><button class="close" id="closeAbout">×</button></div>
+<div class="modal" id="aboutModal"><div class="modal-card about-modal"><div class="modal-head"><div><h2>About this research service</h2><p>Agentic GeoSuitability Workbench · v1.1.0rc9</p></div><button class="close" id="closeAbout">×</button></div>
   <div class="about-grid">
     <section><h3>Purpose</h3><p>This planner-facing research application operationalizes the suitability-enabled Agentic Generative GeoAI architecture developed in the accompanying manuscript, <i>Agentic Generative GeoAI for Reliable and Revisable Spatial Suitability Decisions</i>.</p></section>
     <section><h3>Public access and source status</h3><p>This version is a release candidate prepared for public source distribution. A verified repository and deployment URL will be provided after release checks and license approval.</p></section>

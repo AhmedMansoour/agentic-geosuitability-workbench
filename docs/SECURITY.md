@@ -1,4 +1,4 @@
-# Public-service security model — v1.1.0rc8
+# Public-service security model — v1.1.0rc9
 
 ## AI key handling
 

@@ -59,7 +59,7 @@ def recommend_factors(registry:list[dict], question:str, sector:str|None, limit:
         if sc: rationale.append(f'observed in {sc} reviewed studies within the selected sector')
         fields=' '.join(available_fields or []).lower()
         if fields and any(tok in fields for tok in re.findall(r'[a-z0-9]+',(f.get('name','')+' '+f.get('labels','')).lower()) if len(tok)>4): rationale.append('compatible terminology detected in planner-supplied data fields')
-        if f.get('review_frequency'): rationale.append(f'{f["review_frequency"]} of 199 reviewed studies overall')
+        if f.get('review_frequency'): rationale.append(f'{f["review_frequency"]} of 196 reviewed studies overall')
         rationale.append(f'operational boundary: {f.get("boundary","")}')
         ranked.append((score,f,rationale))
     out=[]

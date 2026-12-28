@@ -1,5 +1,5 @@
 {
-  "n": 199,
+  "n": 196,
   "studies": [
     {
       "key": "dai2001geo",
@@ -82,7 +82,7 @@
       "n_factors": 5,
       "n_methods": 2,
       "location": "Camp Tapico, Kalkaska, Michigan, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -348,7 +348,7 @@
       "n_factors": 7,
       "n_methods": 2,
       "location": "New York City, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -488,7 +488,7 @@
       "n_factors": 10,
       "n_methods": 3,
       "location": "Boulder County, Colorado, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {
@@ -503,20 +503,6 @@
       "n_methods": 2,
       "location": "Beykoz, Istanbul, Turkey",
       "geographic_group": "Turkey",
-      "source_identity_status": "verified"
-    },
-    {
-      "key": "bwadi2018water",
-      "sector": "Urban_expansion",
-      "sector_short": "UE",
-      "year": 2019,
-      "first_author": "Bwadi",
-      "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-      "doi": "10.1111/sjtg.12250",
-      "n_factors": 4,
-      "n_methods": 2,
-      "location": "Negeri Sembilan, Malaysia",
-      "geographic_group": "Malaysia",
       "source_identity_status": "verified"
     },
     {
@@ -922,21 +908,7 @@
       "n_factors": 7,
       "n_methods": 4,
       "location": "Famagusta, Northern Cyprus",
-      "geographic_group": "Cyprus (northern case)",
-      "source_identity_status": "verified"
-    },
-    {
-      "key": "morales2021establishm",
-      "sector": "Urban_expansion",
-      "sector_short": "UE",
-      "year": 2021,
-      "first_author": "Morales",
-      "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-      "doi": "10.3390/land10030235",
-      "n_factors": 6,
-      "n_methods": 1,
-      "location": "Philippines (expert elicitation, no spatial case execution)",
-      "geographic_group": "No executed spatial case",
+      "geographic_group": "Northern Cyprus",
       "source_identity_status": "verified"
     },
     {
@@ -1832,22 +1804,8 @@
       "n_factors": 3,
       "n_methods": 2,
       "location": "Oahu, Hawaii, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
-    },
-    {
-      "key": "husain2012tnb",
-      "sector": "Transport_hubs",
-      "sector_short": "TH",
-      "year": 2022,
-      "first_author": "Mustafa",
-      "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-      "doi": null,
-      "n_factors": 13,
-      "n_methods": 3,
-      "location": "Cameron Highlands, Malaysia",
-      "geographic_group": "Malaysia",
-      "source_identity_status": "not established in archived verification"
     },
     {
       "key": "gumusay2016marina",
@@ -2518,7 +2476,7 @@
       "n_factors": 5,
       "n_methods": 1,
       "location": "Winchester District, UK",
-      "geographic_group": "UK",
+      "geographic_group": "United Kingdom",
       "source_identity_status": "verified"
     },
     {
@@ -2644,7 +2602,7 @@
       "n_factors": 6,
       "n_methods": 2,
       "location": "Birmingham, UK",
-      "geographic_group": "UK",
+      "geographic_group": "United Kingdom",
       "source_identity_status": "verified"
     },
     {
@@ -2658,7 +2616,7 @@
       "n_factors": 7,
       "n_methods": 3,
       "location": "Oklahoma, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     },
     {

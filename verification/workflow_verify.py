@@ -30,7 +30,7 @@ try:
             try:h=c.get('/api/health');break
             except httpx.TransportError:time.sleep(.1)
         else:raise RuntimeError('Service is unavailable.')
-        check('Candidate health and exact knowledge counts',h.status_code==200 and h.json()['version']=='1.1.0rc8' and h.json()['study_factor_incidences']==1447 and h.json()['study_method_incidences']==458,h.json())
+        check('Candidate health and exact knowledge counts',h.status_code==200 and h.json()['version']=='1.1.0rc9' and h.json()['study_factor_incidences']==1424 and h.json()['study_method_incidences']==452,h.json())
         for path in ['/','/paper-case','/static/app.js','/static/styles.css']:
             r=c.get(path);check('Serve '+path,r.status_code==200 and len(r.content)>100)
         projects=[]

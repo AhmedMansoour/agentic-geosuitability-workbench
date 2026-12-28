@@ -1,12 +1,12 @@
 {
-  "source": "R1-Pass11B-Pass12",
+  "source": "JEMA R1 — final 196-publication review matrices",
   "method_note": "Canonical study-level adjudicated signals, not automated full-text extraction. Not documented is not confirmed absence; insufficient evidence is separate. Public record excludes private source passages and Drive identifiers. Human independent coding and exhaustive current integrity verification remain pending.",
   "coverage": {
-    "paper_count": 199,
-    "documented_factor_incidences": 1447,
-    "documented_method_incidences": 458,
-    "insufficient_factor_method_cells": 403,
-    "performed_checking_incidences": 269,
+    "paper_count": 196,
+    "documented_factor_incidences": 1424,
+    "documented_method_incidences": 452,
+    "insufficient_factor_method_cells": 399,
+    "performed_checking_incidences": 266,
     "insufficient_checking_cells": 57
   },
   "papers": [
@@ -1178,34 +1178,6 @@
       "source_identity_status": "verified"
     },
     {
-      "paper_key": "bwadi2018water",
-      "title": "Spatial analysis of water quality and its suitability in farming giant freshwater prawn (<scp><i>Macrobrachium rosenbergii</i></scp>) in Negeri Sembilan region, Peninsular Malaysia",
-      "year": 2019,
-      "doi": "10.1111/sjtg.12250",
-      "sector": "UE",
-      "documented_factors": [
-        "Land use / Land cover",
-        "Proximity to water bodies",
-        "Soil type",
-        "Temperature / Thermal"
-      ],
-      "documented_methods": [
-        "AHP",
-        "Overlay/WLC"
-      ],
-      "checking_status": {
-        "Consistency assessment": "performed",
-        "Sensitivity/scenario analysis": "not established",
-        "Predictive checking": "not established",
-        "External/field corroboration": "not established"
-      },
-      "insufficient_factor_evidence": [
-        "Exclusion / buffer zones"
-      ],
-      "insufficient_method_evidence": [],
-      "source_identity_status": "verified"
-    },
-    {
       "paper_key": "li2018green",
       "title": "Urban Green Space Suitability Evaluation Based on the AHP-CV Combined Weight Method: A Case Study of Fuping County, China",
       "year": 2018,
@@ -2141,37 +2113,6 @@
       "insufficient_factor_evidence": [
         "Proximity to water bodies",
         "Planning policy"
-      ],
-      "insufficient_method_evidence": [],
-      "source_identity_status": "verified"
-    },
-    {
-      "paper_key": "morales2021establishm",
-      "title": "Establishment of Land Use Suitability Mapping Criteria Using Analytic Hierarchy Process (AHP) with Practitioners and Beneficiaries",
-      "year": 2021,
-      "doi": "10.3390/land10030235",
-      "sector": "UE",
-      "documented_factors": [
-        "Coastline proximity",
-        "Elevation / DEM",
-        "Proximity to water bodies",
-        "Slope",
-        "Soil type",
-        "Distance to roads"
-      ],
-      "documented_methods": [
-        "AHP"
-      ],
-      "checking_status": {
-        "Consistency assessment": "performed",
-        "Sensitivity/scenario analysis": "not established",
-        "Predictive checking": "not established",
-        "External/field corroboration": "not established"
-      },
-      "insufficient_factor_evidence": [
-        "Distance to transit stops",
-        "Distance to utilities",
-        "Hospital proximity"
       ],
       "insufficient_method_evidence": [],
       "source_identity_status": "verified"
@@ -4238,42 +4179,6 @@
       ],
       "insufficient_method_evidence": [],
       "source_identity_status": "verified"
-    },
-    {
-      "paper_key": "husain2012tnb",
-      "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-      "year": 2022,
-      "doi": null,
-      "sector": "TH",
-      "documented_factors": [
-        "Aspect",
-        "Elevation / DEM",
-        "Land use / Land cover",
-        "Proximity to water bodies",
-        "Slope",
-        "Distance to power grid",
-        "Distance to roads",
-        "Service coverage area",
-        "Population density",
-        "Erosion risk",
-        "Landslide risk",
-        "Solar radiation",
-        "Exclusion / buffer zones"
-      ],
-      "documented_methods": [
-        "AHP",
-        "Fuzzy",
-        "Overlay/WLC"
-      ],
-      "checking_status": {
-        "Consistency assessment": "not established",
-        "Sensitivity/scenario analysis": "not established",
-        "Predictive checking": "not established",
-        "External/field corroboration": "performed"
-      },
-      "insufficient_factor_evidence": [],
-      "insufficient_method_evidence": [],
-      "source_identity_status": "not established in archived verification"
     },
     {
       "paper_key": "gumusay2016marina",

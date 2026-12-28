@@ -43,7 +43,7 @@ from .raster_engine import RASTER_AVAILABLE, RasterExecutionError, inspect_raste
 
 ROOT=Path(__file__).resolve().parents[1]
 K=ROOT/'knowledge'/'core'
-APP_VERSION='1.1.0rc8'
+APP_VERSION='1.1.0rc9'
 MAX_UPLOAD_BYTES=max(1,int(os.getenv('MAX_UPLOAD_MB','25')))*1024*1024
 MAX_ARCHIVE_BYTES=max(MAX_UPLOAD_BYTES,int(os.getenv('MAX_ARCHIVE_UNCOMPRESSED_MB','200'))*1024*1024)
 MAX_OPEN_DATA_BYTES=max(1,int(os.getenv('MAX_OPEN_DATA_MB','20')))*1024*1024
@@ -188,7 +188,7 @@ async def add_public_service_headers(request:Request,call_next):
 
 
 @app.get('/api/health')
-def health(): return {'ok':True,'version':APP_VERSION,'release_mode':'public-source-candidate','paper_count':199,'harmonized_factors':59,'study_factor_incidences':MANIFEST['study_factor_incidences'],'study_method_incidences':MANIFEST['study_method_incidences'],'knowledge_version':MANIFEST['version'],'insufficient_factor_method_cells':MANIFEST['insufficient_factor_method_cells'],'knowledge_mode':'curated-review','gis_available':GIS_AVAILABLE,'raster_available':RASTER_AVAILABLE,'execution_mode':'typed-deterministic-with-explicit-bindings','anonymous_project_retention_hours':PROJECT_TTL_HOURS,'max_upload_mb':MAX_UPLOAD_BYTES//(1024*1024)}
+def health(): return {'ok':True,'version':APP_VERSION,'release_mode':'public-source-candidate','paper_count':MANIFEST['paper_count'],'harmonized_factors':59,'study_factor_incidences':MANIFEST['study_factor_incidences'],'study_method_incidences':MANIFEST['study_method_incidences'],'knowledge_version':MANIFEST['version'],'insufficient_factor_method_cells':MANIFEST['insufficient_factor_method_cells'],'knowledge_mode':'curated-review','gis_available':GIS_AVAILABLE,'raster_available':RASTER_AVAILABLE,'execution_mode':'typed-deterministic-with-explicit-bindings','anonymous_project_retention_hours':PROJECT_TTL_HOURS,'max_upload_mb':MAX_UPLOAD_BYTES//(1024*1024)}
 
 @app.post('/api/projects')
 def new_project(req:ProjectCreateRequest,request:Request):
@@ -270,11 +270,11 @@ def methods(): return {'methods':METHODS['methods'],'relationships':METHOD_REL}
 def checks(): return CHECKS
 
 @app.get('/api/knowledge/evidence-signals')
-def evidence_signals(limit:int=199):
+def evidence_signals(limit:int=MANIFEST['paper_count']):
     return {'method_note':EVIDENCE_SIGNALS.get('method_note'),'coverage':EVIDENCE_SIGNALS.get('coverage'),'papers':EVIDENCE_SIGNALS.get('papers',[])[:limit]}
 
 @app.get('/api/knowledge/studies')
-def studies(sector:str|None=None,limit:int=199):
+def studies(sector:str|None=None,limit:int=MANIFEST['paper_count']):
     ss=STUDIES['studies']
     if sector: ss=[s for s in ss if s['sector'].lower()==sector.lower() or s['sector_short'].lower()==sector.lower()]
     return {'n':len(ss),'studies':ss[:limit]}
@@ -299,7 +299,7 @@ def sector(slug:str):
 def rec_factors(req:ContextRequest):
     sector=req.sector or infer_sector(req.question)
     fields=[x for u in req.uploads for x in (u.get('fields') or [])]
-    return {'sector':sector,'factors':recommend_factors(REGISTRY,req.question,sector,12,fields),'basis':['authoritative 59-factor glossary','199-study documented incidence matrix','selected sector profile','current planner question'],'boundary':'Suggestions support retrieval and completeness. They do not establish local necessity, weights, thresholds, or criterion and constraint roles.'}
+    return {'sector':sector,'factors':recommend_factors(REGISTRY,req.question,sector,12,fields),'basis':['authoritative 59-factor glossary',f"{MANIFEST['paper_count']}-study documented incidence matrix",'selected sector profile','current planner question'],'boundary':'Suggestions support retrieval and completeness. They do not establish local necessity, weights, thresholds, or criterion and constraint roles.'}
 
 @app.post('/api/recommend/workflow')
 def rec_workflow(req:ContextRequest):
@@ -532,7 +532,7 @@ async def ai(req:AIRequest,request:Request):
     fields=[x for u in req.context.get('uploads',[]) for x in (u.get('fields') or [])]
     factors=recommend_factors(REGISTRY,req.question,sector,8,fields)
     method_subset=METHODS['methods'][:16]
-    prompt=f'''You are a specialist component inside the Agentic GeoSuitability Workbench.\n\nFOLLOW THIS SKILL:\n{skill_text}\n\nCURATED REVIEW FACTS:\n- 199 GIS-based studies across six planning groups.\n- 59 authoritative harmonized factors across five domains.\n- {MANIFEST['study_factor_incidences']:,} documented study-factor incidences; {MANIFEST['study_method_incidences']:,} documented method incidences. {MANIFEST['insufficient_factor_method_cells']} factor/method mappings remain insufficiently evidenced. A zero flag is not proof of absence.\n- Review frequency is NEVER importance, necessity, superiority, or a numerical weight.\n- Study co-selection is NOT spatial correlation, multicollinearity, redundancy, or causation.\n- Mandatory constraints are non-compensatory when the current planning specification or authoritative requirement makes them mandatory.\n- Method selection follows analytical function.\n- Successful computation does not establish substantive reliability.\n- Final consequential and contested decisions remain under human authority.\n\nSECTOR: {sector or 'not resolved'}\nTOP CONTEXTUAL FACTOR CANDIDATES: {json.dumps(factors,ensure_ascii=False)}\nMETHOD FUNCTION REGISTRY: {json.dumps(method_subset,ensure_ascii=False)}\nCURRENT PLANNER QUESTION: {req.question}\nCURRENT DECISION STATE: {json.dumps(req.context,ensure_ascii=False)}\n\nReturn concise professional text and, where useful, a short structured list. Explain WHY. Clearly distinguish current planner requirements, current data, review-derived knowledge, and your inference. Do not invent GIS execution results, legal requirements, stakeholder preferences, thresholds, weights, or local data.'''
+    prompt=f'''You are a specialist component inside the Agentic GeoSuitability Workbench.\n\nFOLLOW THIS SKILL:\n{skill_text}\n\nCURATED REVIEW FACTS:\n- {MANIFEST['paper_count']} GIS-based studies across six planning groups.\n- 59 authoritative harmonized factors across five domains.\n- {MANIFEST['study_factor_incidences']:,} documented study-factor incidences; {MANIFEST['study_method_incidences']:,} documented method incidences. {MANIFEST['insufficient_factor_method_cells']} factor/method mappings remain insufficiently evidenced. A zero flag is not proof of absence.\n- Review frequency is NEVER importance, necessity, superiority, or a numerical weight.\n- Study co-selection is NOT spatial correlation, multicollinearity, redundancy, or causation.\n- Mandatory constraints are non-compensatory when the current planning specification or authoritative requirement makes them mandatory.\n- Method selection follows analytical function.\n- Successful computation does not establish substantive reliability.\n- Final consequential and contested decisions remain under human authority.\n\nSECTOR: {sector or 'not resolved'}\nTOP CONTEXTUAL FACTOR CANDIDATES: {json.dumps(factors,ensure_ascii=False)}\nMETHOD FUNCTION REGISTRY: {json.dumps(method_subset,ensure_ascii=False)}\nCURRENT PLANNER QUESTION: {req.question}\nCURRENT DECISION STATE: {json.dumps(req.context,ensure_ascii=False)}\n\nReturn concise professional text and, where useful, a short structured list. Explain WHY. Clearly distinguish current planner requirements, current data, review-derived knowledge, and your inference. Do not invent GIS execution results, legal requirements, stakeholder preferences, thresholds, weights, or local data.'''
     try:
         text=await complete(req.provider,req.model,req.api_key,prompt,req.base_url)
         return {'mode':'external','result':{'title':f'{req.provider} · {skill}','text':text,'sector':sector}}

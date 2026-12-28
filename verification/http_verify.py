@@ -13,16 +13,16 @@ with tempfile.TemporaryDirectory() as d, open(pathlib.Path(__file__).parent/'loc
     try:h=c.get('/api/health');break
     except httpx.TransportError:time.sleep(.1)
    else:raise RuntimeError('Server failed to start')
-   j=h.json();check('Health version and knowledge',h.status_code==200 and all(j.get(k)==v for k,v in dict(version='1.1.0rc8',paper_count=199,harmonized_factors=59,study_factor_incidences=1447,study_method_incidences=458,insufficient_factor_method_cells=403,gis_available=True,raster_available=True).items()),j)
+   j=h.json();check('Health version and knowledge',h.status_code==200 and all(j.get(k)==v for k,v in dict(version='1.1.0rc9',paper_count=196,harmonized_factors=59,study_factor_incidences=1424,study_method_incidences=452,insufficient_factor_method_cells=399,gis_available=True,raster_available=True).items()),j)
    for path in ['/','/paper-case']:
-    r=c.get(path);check(path,r.status_code==200 and '1.1.0rc8' in r.text and r.headers.get('x-frame-options','').upper()=='DENY' and bool(r.headers.get('content-security-policy')),r.status_code)
-   r=c.get('/static/app.js');check('Frontend version',r.status_code==200 and "version:'1.1.0rc8'" in r.text,r.status_code)
+    r=c.get(path);check(path,r.status_code==200 and '1.1.0rc9' in r.text and r.headers.get('x-frame-options','').upper()=='DENY' and bool(r.headers.get('content-security-policy')),r.status_code)
+   r=c.get('/static/app.js');check('Frontend version',r.status_code==200 and "version:'1.1.0rc9'" in r.text,r.status_code)
    r=c.get('/static/vendor/leaflet/leaflet.js');check('Local map library',r.status_code==200 and len(r.content)>1000,r.status_code)
    for path in ['/backend/app.py','/.git/config','/knowledge/core/factor_relationships.json']:
     r=c.get(path);check('Blocked '+path,r.status_code==404,r.status_code)
-   r=c.get('/api/knowledge/studies');check('Study registry',r.status_code==200 and r.json()['n']==199,r.status_code)
-   r=c.get('/api/knowledge/core');j=r.json();check('Core factors and methods',r.status_code==200 and len(j['factors'])==59 and sum(x['review_frequency'] for x in j['factors'])==1447 and sum(x['n'] for x in j['methods']['methods'])==458)
-   r=c.get('/api/knowledge/sectors');ss=r.json()['sectors'];check('Six sectors',r.status_code==200 and len(ss)==6 and sum(s['study_count'] for s in ss)==199)
+   r=c.get('/api/knowledge/studies');check('Study registry',r.status_code==200 and r.json()['n']==196,r.status_code)
+   r=c.get('/api/knowledge/core');j=r.json();check('Core factors and methods',r.status_code==200 and len(j['factors'])==59 and sum(x['review_frequency'] for x in j['factors'])==1424 and sum(x['n'] for x in j['methods']['methods'])==452)
+   r=c.get('/api/knowledge/sectors');ss=r.json()['sectors'];check('Six sectors',r.status_code==200 and len(ss)==6 and sum(s['study_count'] for s in ss)==196)
    for s in ss:
     r=c.get('/api/knowledge/sector/'+s['slug']);check('Sector '+s['slug'],r.status_code==200 and r.json()['study_count']==s['study_count'])
    r=c.get('/api/demo/merced');j=r.json();check('Merced reference',r.status_code==200 and j['reference_provenance']['run_hash']=='30d89fc26f1b3071' and len(j['sites']['features'])==10)

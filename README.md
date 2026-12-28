@@ -1,8 +1,8 @@
 # Agentic GeoSuitability Workbench
 
-**Version 1.1.0rc8 · public-source release candidate**
+**Version 1.1.0rc9 · public-source release candidate**
 
-A browser-based research environment for reliable, traceable and revisable spatial suitability decisions. The review-derived knowledge base comprises 199 publications, 59 harmonized factors, 1,447 documented study–factor incidences and 458 study–method incidences.
+A browser-based research environment for reliable, traceable and revisable spatial suitability decisions. The review-derived knowledge base comprises 196 publications, 59 harmonized factors, 1,424 documented study–factor incidences and 452 study–method incidences.
 
 ## Start here
 

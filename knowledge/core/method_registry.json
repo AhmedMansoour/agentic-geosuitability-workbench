@@ -1,58 +1,58 @@
 {
-  "source": "R1-Pass11B-Pass12 documented method matrix and operational crosswalk",
+  "source": "JEMA R1 — final 196-publication review matrices and operational crosswalk",
   "methods": [
     {
       "signal": "AHP",
       "workflow_function": "Structured weight derivation",
       "minimum_qualifying_rule": "Applied pairwise comparison weighting or decision calculation; naming AHP, generic expert scores or upstream reuse alone is insufficient.",
-      "n": 176,
-      "share": "88.4%",
+      "n": 173,
+      "share": "88.3%",
       "sector_counts": {
-        "UE": 118,
-        "TH": 16,
+        "UE": 116,
+        "TH": 15,
         "DS": 20,
         "EV": 13,
         "RN": 8,
         "MU": 1
       },
       "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation.",
-      "conditional_upper_n": 181,
+      "conditional_upper_n": 178,
       "insufficient_evidence_count": 5
     },
     {
       "signal": "Overlay/WLC",
       "workflow_function": "Comparative-criterion aggregation",
       "minimum_qualifying_rule": "Executed additive weighted overlay or weighted summation of suitability criteria; fuzzy gamma, TOPSIS, multiplicative WPM and Bayesian inference are distinct. Explicit implemented weighted overlay may be supported without a printed equation; vague layer combination alone is insufficient.",
-      "n": 175,
-      "share": "87.9%",
+      "n": 173,
+      "share": "88.3%",
       "sector_counts": {
-        "UE": 115,
-        "TH": 20,
+        "UE": 114,
+        "TH": 19,
         "DS": 19,
         "EV": 14,
         "RN": 7,
         "MU": 0
       },
       "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation.",
-      "conditional_upper_n": 191,
+      "conditional_upper_n": 189,
       "insufficient_evidence_count": 16
     },
     {
       "signal": "Fuzzy",
       "workflow_function": "Preference or uncertainty representation",
       "minimum_qualifying_rule": "Executed fuzzy membership, fuzzy numbers, fuzzy inference or aggregation; describing AHP as fuzzy without an operation is insufficient.",
-      "n": 45,
-      "share": "22.6%",
+      "n": 44,
+      "share": "22.4%",
       "sector_counts": {
         "UE": 27,
-        "TH": 5,
+        "TH": 4,
         "DS": 4,
         "EV": 8,
         "RN": 1,
         "MU": 0
       },
       "interpretive_boundary": "Review prevalence is descriptive experience, not evidence of superiority or automatic recommendation.",
-      "conditional_upper_n": 46,
+      "conditional_upper_n": 45,
       "insufficient_evidence_count": 1
     },
     {
@@ -60,7 +60,7 @@
       "workflow_function": "Alternative ranking",
       "minimum_qualifying_rule": "Executed ideal-distance ranking or suitability scoring.",
       "n": 13,
-      "share": "6.5%",
+      "share": "6.6%",
       "sector_counts": {
         "UE": 3,
         "TH": 2,
@@ -78,7 +78,7 @@
       "workflow_function": "Predictive modeling",
       "minimum_qualifying_rule": "Implemented learning in suitability, weighting, diagnostic surrogate, transition prediction or decision-relevant candidate allocation; input-only classification, conventional statistical fitting alone and cosmetic class bins not sufficient.",
       "n": 11,
-      "share": "5.5%",
+      "share": "5.6%",
       "sector_counts": {
         "UE": 8,
         "TH": 1,
@@ -96,7 +96,7 @@
       "workflow_function": "Data-derived or hybrid weight derivation",
       "minimum_qualifying_rule": "Executed entropy or MIF weighting; other objective or expert weighting is not interchangeable.",
       "n": 10,
-      "share": "5.0%",
+      "share": "5.1%",
       "sector_counts": {
         "UE": 3,
         "TH": 3,
@@ -114,7 +114,7 @@
       "workflow_function": "Spatial simulation",
       "minimum_qualifying_rule": "Executed cellular-automata or Markov change simulation; background citation alone excluded.",
       "n": 7,
-      "share": "3.5%",
+      "share": "3.6%",
       "sector_counts": {
         "UE": 7,
         "TH": 0,
@@ -132,7 +132,7 @@
       "workflow_function": "Structured weight derivation",
       "minimum_qualifying_rule": "Applied best-worst criterion comparisons for weighting.",
       "n": 5,
-      "share": "2.5%",
+      "share": "2.6%",
       "sector_counts": {
         "UE": 1,
         "TH": 1,

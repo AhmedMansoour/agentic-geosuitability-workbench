@@ -1,7 +1,7 @@
 {
   "slug": "transport_hubs",
   "name": "Transport hubs",
-  "study_count": 22,
+  "study_count": 21,
   "review_studies": [
     {
       "key": "brunner2011analytic",
@@ -14,22 +14,8 @@
       "n_factors": 3,
       "n_methods": 2,
       "location": "Oahu, Hawaii, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
-    },
-    {
-      "key": "husain2012tnb",
-      "sector": "Transport_hubs",
-      "sector_short": "TH",
-      "year": 2022,
-      "first_author": "Mustafa",
-      "title": "Network suitability study for transmission line slope monitoring using GIS-based technique",
-      "doi": null,
-      "n_factors": 13,
-      "n_methods": 3,
-      "location": "Cameron Highlands, Malaysia",
-      "geographic_group": "Malaysia",
-      "source_identity_status": "not established in archived verification"
     },
     {
       "key": "gumusay2016marina",
@@ -317,48 +303,48 @@
       "code": "T2.05",
       "name": "Distance to roads",
       "domain": "Infrastructural and accessibility",
-      "n": 15,
-      "conditional_upper_n": 19,
+      "n": 14,
+      "conditional_upper_n": 18,
       "boundary": "Geometric proximity to roads, streets, or highways."
     },
     {
       "code": "T1.10",
       "name": "Slope",
       "domain": "Physical and topographic",
-      "n": 14,
-      "conditional_upper_n": 15,
+      "n": 13,
+      "conditional_upper_n": 14,
       "boundary": "Terrain steepness represented in degrees, percentage, or classes."
     },
     {
       "code": "T1.08",
       "name": "Land use / Land cover",
       "domain": "Physical and topographic",
-      "n": 12,
-      "conditional_upper_n": 15,
+      "n": 11,
+      "conditional_upper_n": 14,
       "boundary": "Existing surface use or cover class used to characterize compatibility or development condition."
     },
     {
       "code": "T1.09",
       "name": "Proximity to water bodies",
       "domain": "Physical and topographic",
-      "n": 10,
-      "conditional_upper_n": 12,
+      "n": 9,
+      "conditional_upper_n": 11,
       "boundary": "Geometric proximity to inland surface-water features."
     },
     {
       "code": "T1.05",
       "name": "Elevation / DEM",
       "domain": "Physical and topographic",
-      "n": 9,
-      "conditional_upper_n": 9,
+      "n": 8,
+      "conditional_upper_n": 8,
       "boundary": "Ground height represented directly or through a digital elevation model."
     },
     {
       "code": "T5.04",
       "name": "Exclusion / buffer zones",
       "domain": "Policy, risk, and regulatory",
-      "n": 9,
-      "conditional_upper_n": 15,
+      "n": 8,
+      "conditional_upper_n": 14,
       "boundary": "Noncompensatory spatial exclusion or buffer imposed around incompatible or hazardous features."
     },
     {
@@ -394,14 +380,6 @@
       "boundary": "Proximity to airports or aviation facilities."
     },
     {
-      "code": "T2.03",
-      "name": "Distance to power grid",
-      "domain": "Infrastructural and accessibility",
-      "n": 5,
-      "conditional_upper_n": 6,
-      "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
-    },
-    {
       "code": "T2.07",
       "name": "Distance to utilities",
       "domain": "Infrastructural and accessibility",
@@ -424,6 +402,14 @@
       "n": 5,
       "conditional_upper_n": 11,
       "boundary": "Legally or administratively protected environmental area."
+    },
+    {
+      "code": "T2.03",
+      "name": "Distance to power grid",
+      "domain": "Infrastructural and accessibility",
+      "n": 4,
+      "conditional_upper_n": 5,
+      "boundary": "Proximity to electricity-generation, transmission, distribution, or transformation infrastructure."
     },
     {
       "code": "T5.02",
@@ -450,20 +436,20 @@
       "boundary": "Policy direction or planning designation guiding preferred development."
     },
     {
-      "code": "T3.09",
-      "name": "Population density",
-      "domain": "Socioeconomic and demand",
-      "n": 4,
-      "conditional_upper_n": 6,
-      "boundary": "Population concentration per unit area."
-    },
-    {
       "code": "T4.15",
       "name": "Wind conditions",
       "domain": "Environmental and ecological",
       "n": 4,
       "conditional_upper_n": 4,
       "boundary": "Wind resource, exposure, or directional condition."
+    },
+    {
+      "code": "T3.09",
+      "name": "Population density",
+      "domain": "Socioeconomic and demand",
+      "n": 3,
+      "conditional_upper_n": 5,
+      "boundary": "Population concentration per unit area."
     },
     {
       "code": "T5.01",
@@ -474,28 +460,12 @@
       "boundary": "Presence or protection of cultural, historic, or archaeological assets."
     },
     {
-      "code": "T4.06",
-      "name": "Erosion risk",
-      "domain": "Environmental and ecological",
-      "n": 3,
-      "conditional_upper_n": 4,
-      "boundary": "Potential for soil or coastal erosion."
-    },
-    {
       "code": "T1.07",
       "name": "Geology / Lithology",
       "domain": "Physical and topographic",
       "n": 3,
       "conditional_upper_n": 6,
       "boundary": "Underlying geological or lithological conditions relevant to construction, stability, or hazard."
-    },
-    {
-      "code": "T4.09",
-      "name": "Landslide risk",
-      "domain": "Environmental and ecological",
-      "n": 3,
-      "conditional_upper_n": 5,
-      "boundary": "Potential for slope failure or landslide occurrence."
     },
     {
       "code": "T2.09",
@@ -522,12 +492,20 @@
       "boundary": "Soil characteristics relevant to stability, drainage, construction, agriculture, or infiltration."
     },
     {
-      "code": "T1.01",
-      "name": "Aspect",
-      "domain": "Physical and topographic",
+      "code": "T4.06",
+      "name": "Erosion risk",
+      "domain": "Environmental and ecological",
       "n": 2,
-      "conditional_upper_n": 2,
-      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+      "conditional_upper_n": 3,
+      "boundary": "Potential for soil or coastal erosion."
+    },
+    {
+      "code": "T4.09",
+      "name": "Landslide risk",
+      "domain": "Environmental and ecological",
+      "n": 2,
+      "conditional_upper_n": 4,
+      "boundary": "Potential for slope failure or landslide occurrence."
     },
     {
       "code": "T4.03",
@@ -594,11 +572,19 @@
       "boundary": "Earthquake-related hazard, ground-motion, fault, or site-response condition."
     },
     {
+      "code": "T1.01",
+      "name": "Aspect",
+      "domain": "Physical and topographic",
+      "n": 1,
+      "conditional_upper_n": 1,
+      "boundary": "Direction faced by the terrain surface, retained separately from slope steepness."
+    },
+    {
       "code": "T4.13",
       "name": "Solar radiation",
       "domain": "Environmental and ecological",
-      "n": 2,
-      "conditional_upper_n": 4,
+      "n": 1,
+      "conditional_upper_n": 3,
       "boundary": "Availability or intensity of solar energy."
     },
     {
@@ -674,14 +660,6 @@
       "boundary": "Existing or anticipated environmental noise."
     },
     {
-      "code": "T2.10",
-      "name": "Service coverage area",
-      "domain": "Infrastructural and accessibility",
-      "n": 1,
-      "conditional_upper_n": 6,
-      "boundary": "Spatial extent that can be served by a facility or network under a stated rule."
-    },
-    {
       "code": "T5.09",
       "name": "Zoning regulations",
       "domain": "Policy, risk, and regulatory",
@@ -694,19 +672,19 @@
     {
       "signal": "Overlay/WLC",
       "workflow_function": "Comparative-criterion aggregation",
-      "n": 20,
+      "n": 19,
       "rule": "Executed additive weighted overlay or weighted summation of suitability criteria; fuzzy gamma, TOPSIS, multiplicative WPM and Bayesian inference are distinct. Explicit implemented weighted overlay may be supported without a printed equation; vague layer combination alone is insufficient."
     },
     {
       "signal": "AHP",
       "workflow_function": "Structured weight derivation",
-      "n": 16,
+      "n": 15,
       "rule": "Applied pairwise comparison weighting or decision calculation; naming AHP, generic expert scores or upstream reuse alone is insufficient."
     },
     {
       "signal": "Fuzzy",
       "workflow_function": "Preference or uncertainty representation",
-      "n": 5,
+      "n": 4,
       "rule": "Executed fuzzy membership, fuzzy numbers, fuzzy inference or aggregation; describing AHP as fuzzy without an operation is insufficient."
     },
     {
@@ -792,7 +770,6 @@
   "observed_method_labels": [],
   "study_locations": [
     "Oahu, Hawaii, USA",
-    "Cameron Highlands, Malaysia",
     "Istanbul, Turkey",
     "Turkey",
     "Turkey",

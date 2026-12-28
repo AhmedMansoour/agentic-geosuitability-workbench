@@ -16,7 +16,7 @@ with open(out/'server.log','w') as log:
     if httpx.get(url+'/api/health',timeout=.5,trust_env=False).status_code==200:break
    except Exception:time.sleep(.1)
   h=httpx.get(url+'/api/health',timeout=15,trust_env=False);h.raise_for_status()
-  assert h.json().get('version')=='1.1.0rc8', "Unexpected Workbench version"
+  assert h.json().get('version')=='1.1.0rc9', "Unexpected Workbench version"
   assert h.json().get('gis_available') and h.json().get('raster_available'), "GIS capabilities unavailable"
   def mark(name,detail=None):records.append({'check':name,'passed':True,'detail':detail});print('PASS',name,flush=True)
   with sync_playwright() as pw:

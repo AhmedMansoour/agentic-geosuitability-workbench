@@ -1,4 +1,4 @@
-# Public release checklist — v1.1.0rc8
+# Public release checklist — v1.1.0rc9
 
 ## Before publishing source
 - Confirm copyright ownership and author approval of the repository contents and choose the software license; retain third-party notices.

@@ -98,7 +98,7 @@
       "n_factors": 5,
       "n_methods": 1,
       "location": "Winchester District, UK",
-      "geographic_group": "UK",
+      "geographic_group": "United Kingdom",
       "source_identity_status": "verified"
     },
     {
@@ -224,7 +224,7 @@
       "n_factors": 6,
       "n_methods": 2,
       "location": "Birmingham, UK",
-      "geographic_group": "UK",
+      "geographic_group": "United Kingdom",
       "source_identity_status": "verified"
     },
     {
@@ -238,7 +238,7 @@
       "n_factors": 7,
       "n_methods": 3,
       "location": "Oklahoma, USA",
-      "geographic_group": "USA",
+      "geographic_group": "United States",
       "source_identity_status": "verified"
     }
   ],

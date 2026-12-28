@@ -1,11 +1,11 @@
 {
-  "source": "R1-Pass11B-Pass12 796-cell checking register",
+  "source": "JEMA R1 — final 196-publication review matrices; 784 checking decisions",
   "checks": [
     {
       "broad_practice": "Consistency assessment",
       "subtype": "Broad category (subtype counts not re-estimated)",
-      "n": 128,
-      "not_established": 48,
+      "n": 126,
+      "not_established": 47,
       "insufficient_evidence": 23,
       "workflow_stage_checked": "Judgments, weights or analytical coherence",
       "comparison_or_reference": "Reported consistency or coherence assessment",
@@ -16,7 +16,7 @@
       "broad_practice": "Sensitivity/scenario analysis",
       "subtype": "Broad category (subtype counts not re-estimated)",
       "n": 82,
-      "not_established": 111,
+      "not_established": 108,
       "insufficient_evidence": 6,
       "workflow_stage_checked": "Parameters, assumptions or workflow",
       "comparison_or_reference": "Explicit alternative scenario or method comparison",
@@ -27,7 +27,7 @@
       "broad_practice": "Predictive checking",
       "subtype": "Broad category (subtype counts not re-estimated)",
       "n": 14,
-      "not_established": 174,
+      "not_established": 171,
       "insufficient_evidence": 11,
       "workflow_stage_checked": "Decision-relevant model or spatial output",
       "comparison_or_reference": "Documented predictive or observed-reference evaluation satisfying the coding rule",
@@ -37,8 +37,8 @@
     {
       "broad_practice": "External/field corroboration",
       "subtype": "Broad category (subtype counts not re-estimated)",
-      "n": 45,
-      "not_established": 137,
+      "n": 44,
+      "not_established": 135,
       "insufficient_evidence": 17,
       "workflow_stage_checked": "Data, candidate or decision output",
       "comparison_or_reference": "Documented external or field corroboration within its reported scope",
